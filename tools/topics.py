@@ -23,7 +23,7 @@ TOPICS = [
     ("Matric / results", r"matric|results|remark|rewrite|upgrade|\baps\b|late appl|applications"),
     ("Varsity guides (first year, res, uni life)", r"first year|first-year|\bres\b|residence|dorm|universit|varsity|\buni\b|campus|registration|semester|freshers|roommate|coll[ae]d?ge|colledge"),
     ("Study tips / motivation", r"study|distinction|exam|grade|marks|procrastinat|motivation|lock in|academic|cum laude|\bsupp\b|habits"),
-    ("Venda / local", r"venda|tshivenda|limpopo|east london|amapiano|isixhosa"),
+    ("Venda / Makhadzi / local", r"makhadzi|venda|tshivenda|limpopo|east london|amapiano|isixhosa"),
 ]
 OTHER = "Life / vlog / other"
 

@@ -6,9 +6,23 @@ Written 10 Dec 2026 from public data on all three accounts. Raw TikTok numbers a
 
 | Account | Followers | What the public data shows |
 |---|---|---|
-| **TikTok** @mulanga_mj | **154.1k** | 1,842 videos, 5.8M likes, 50.6M lifetime views. In the last 12 months: 348 posts and 27.8M views (about 21.7M without the paid AXE ad). Typical video: 20–30k views. 98 videos have passed 100k. |
+| **TikTok** @mulanga_mj | **154.1k** | Real growth started in **November 2024** (see below). In the last 12 months: 348 posts and 27.8M views (about 22M without the paid AXE ad), 55 videos over 100k. Typical video: 20–30k views. |
 | **YouTube** @mulanga_mj | 15k | 37 long videos, typically 4–11k views, best 23k ("How To Make Money As A Student"). 81 Shorts that usually get 0.5–4k views, which is 10–50× less than the same idea on TikTok. |
 | **Instagram** @mulanga__mj | about 24k (from your TikTok bio) | Couldn't be read from here because Instagram blocks it. |
+
+## When the growth started
+
+Count from **November 2024**, never from the account's start. Before that the account was stuck for three and a half years, and lifetime totals hide how fast it grows now.
+
+| Phase | Posts | Organic views | Median per post | 100k+ | What drove it |
+|---|---|---|---|---|---|
+| Stuck: May 2021 to Oct 2024 | 930 | 5.5M (3.5M from one video in June 2022) | 487 | 3 | No clear topic yet |
+| Breakout: Nov 2024 to Oct 2025 | 515 | 16.3M | 13.2k | 37 | Makhadzi and Venda videos (9.5M views, 22 of the hits). The Poverty Study List began here with the best median (33k). |
+| Education era: Nov 2025 to now | 375 | 23.3M | 23.7k | 57 | Varsity guides, the study list, NSFAS, matric. January 2026 peak. |
+
+- **Follow rate:** 154.1k followers from 39.6M organic views since November 2024 is about **4 followers per 1,000 views**, assuming nearly all followers came after that. A TikTok Studio follower graph showing the October 2024 count would make it exact.
+- **Average pace since growth began:** about 6k followers a month. The sprint needs about 46k in the 21 days to 31 December.
+- Makhadzi lit the fuse; education built the account. Since November 2025, Makhadzi and Venda videos get a median of 12.5k, about half the account's average.
 
 ## Sprint targets
 
@@ -16,7 +30,7 @@ The user wants exponential growth: **200k by 31 Dec 2026 and 300k by 31 Jan 2027
 
 ## The decision: which account goes for 500k
 
-**TikTok is the 500k account.** It's 10× bigger than the others, it's where your ideas already go viral, and 500k is about 3.2× where you are now. To get there in 12 months, you need about **29k new followers a month**. Your current monthly growth is in TikTok Studio, and we need it to plan the timing (see the end).
+**TikTok is the 500k account.** It's 10× bigger than the others, it's where your ideas already go viral, and 500k is about 3.2× where you are now. The sprint goes for 200k by 31 December and 300k by 31 January, so 500k follows in 2027. Your exact monthly growth is in TikTok Studio, and we need it to check the pace (see the end).
 
 **YouTube long-form is account #2, and the goal there is 100k, not 500k, in 2027.** Your long videos are search content (NSFAS, matric, res, first year) that gets found again every January. That's slow but it compounds, and it pays more. Stop putting effort into YouTube Shorts: just re-upload TikToks there with no extra work.
 
@@ -50,15 +64,15 @@ TikTok and YouTube are counted separately and never pooled. Topics come from cap
 | Matric / results | 26 | 37k | 7 | 1.6% | 0.5% |
 | Poverty Study List | 53 | 33k | 8 | 1.2% | **1.0%** |
 | Study tips / motivation | 67 | 28k | 7 | 1.1% | 0.4% |
-| Life / vlog / other | 95 | 16k | 6 | 0.7% | 0.5% |
-| Venda / local | 16 | 10k | 0 | 0.2% | 0.2% |
+| Life / vlog / other | 94 | 16k | 6 | 0.7% | 0.5% |
+| Venda / Makhadzi / local | 17 | 11k | 0 | 0.2% | 0.2% |
 | Brand deals | 14 | 9k | 2 | 0.0% | 0.0% |
 
 - **NSFAS and career** get the most views per post, but from few posts and in season (book allowance in Jan–Feb, Jobmas in December).
 - **Varsity guides** are the engine: 6.9M views and 18 videos over 100k.
 - **Career** gets saved five times more than any other topic. "CV Do's and Don'ts" got 25.1k saves on 352k views.
 - **The Poverty Study List** gets the most shares, which is how videos reach people who don't follow you. Your best one got 998k.
-- **Venda trends, life posts and brand deals** sit at the bottom. Keep them to one a week at most.
+- **Venda and Makhadzi videos, life posts and brand deals** sit at the bottom now. Makhadzi videos started the breakout in 2024–25, but the audience is students now. Keep them to one a week at most.
 
 **YouTube long videos (all 37)**
 
