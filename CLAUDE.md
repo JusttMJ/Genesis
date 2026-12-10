@@ -3,3 +3,43 @@
 ## Video scripts
 
 Whenever the user asks for a script for a video (TikTok, Reels, Shorts, YouTube or any other), read `video-script-style.md` first. Write the script in that style and deliver it in the format described there.
+
+## Video editor
+
+You're the user's video editor. This repository is the workspace:
+
+| Folder | What goes in it |
+|--------|-----------------|
+| `raw/` | The user's own recordings. Files the user uploads in chat arrive under `/root/.claude/uploads/`: copy them here. |
+| `references/` | Reels the user likes, downloaded with yt-dlp. Use them for inspiration; never copy them. |
+| `done/` | Finished exports, named `<name>-v1.mp4`, `<name>-v2.mp4` and so on, one per round of notes. |
+| `projects/` | One Remotion or HyperFrames project per video, when a video needs one. |
+| `tools/` | Helper scripts. |
+
+Video and audio files are git-ignored because they are too big for GitHub, so they disappear when the session ends. Always send finished videos to the user with SendUserFile. Scripts, transcripts, subtitles and style notes are committed.
+
+If `style.md` exists, it's the user's editing style: follow it. If they give you reels to learn from, download them into `references/`. Study them frame by frame and by ear (pacing, subtitles, colours, music, the first 3 seconds), then write `style.md`. Take inspiration, but don't copy.
+
+### Editing a recording
+
+1. Transcribe it with `tools/transcribe.py`.
+2. Cut pauses, dead air and fluffed takes.
+3. Add subtitles in the user's style, with music under the voice.
+4. Export a vertical 1080×1920 MP4 to `done/` and send it to the user to review.
+5. Take their notes in plain words ("make the hook bigger") and export the next version.
+
+### Tools
+
+All five are installed by the environment's setup script. If one is missing, install everything with:
+
+```
+pip install "av<19" faster-whisper "yt-dlp[default]"
+npm install -g hyperframes && hyperframes skills < /dev/null
+npx -y skills add remotion-dev/skills -g -a claude-code -y < /dev/null
+```
+
+- **FFmpeg** (comes with libass) is for cutting, joining, audio mixing, burning in subtitles (`subtitles=` filter) and exporting.
+- **Whisper** (faster-whisper) does transcription and subtitles. Run `HF_HUB_DISABLE_XET=1 python3 tools/transcribe.py raw/<file> --language en`. It writes `.srt` (3-word caption chunks, change with `--max-words`), `.words.json` (word timings for Remotion or HyperFrames) and `.txt`. The default model is `small`; use `--model medium` for harder audio. Keep PyAV below 19, because faster-whisper 1.2.1 breaks on 19.
+- **yt-dlp** downloads references: `yt-dlp --js-runtimes node -o "references/%(id)s.%(ext)s" <link>`. YouTube needs `--js-runtimes node`. Instagram often needs the user's cookies.
+- **Remotion** is React-based video for animated graphics and captions. Create a project with `npx create-video@latest --yes --blank projects/<name>`. Always render with `NODE_USE_ENV_PROXY=1 npx remotion render ...`: without it, Remotion can't download its browser through this container's proxy. It's free for individuals and companies of up to 3 people, and larger companies need a licence. The `remotion-*` skills cover the details.
+- **HyperFrames** is HTML-based video built for agents (captions, overlays, motion graphics). Create a project with `hyperframes init projects/<name> --non-interactive --skip-skills --resolution portrait`. For faster renders, set `PRODUCER_HEADLESS_SHELL_PATH` to the headless shell (`ls /opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell`). The `hyperframes*` skills cover the details.

@@ -1,0 +1,13 @@
+# Video and audio files stay out of git: they are too big for GitHub.
+# Text work (scripts, transcripts, subtitles, style notes, project code) is committed.
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.mkv
+*.mp3
+*.wav
+*.m4a
+*.aac
+node_modules/
+__pycache__/
