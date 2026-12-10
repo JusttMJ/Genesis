@@ -1,0 +1,428 @@
+# Scripts 01–10 (posts 10–19 Dec 2026)
+
+Written in the formula from `video-script-style.md`, adapted for filming alone, and edited in `style.md`. Every post goes out at 17:00–18:00.
+
+**How to film them**
+- Phone at eye level, natural light, you talking straight to the lens. One take per row is fine: I cut the gaps.
+- Where **Who** says *Text*, don't say it out loud. It's the viewer's question, and I put it on screen as a typed message bubble, so you answer it on camera. Leave a 1-second pause before your answer.
+- Say every line in your own words. The **bold** words are the caption highlight (blue `#4DA3FF`).
+- Leave 2 seconds of silence at the start and the end of each take.
+- Send me the clips as soon as you're done and say which script they're for.
+
+**Every Jobmas video** has the "JOBMAS · DAY N" eyebrow on the first card and ends with the follow card (@mulanga_mj, Follow → ✓ Following) and "Tomorrow: …".
+
+---
+
+## Script 01 · Jobmas Day 6: Your LinkedIn is invisible
+
+**Post:** Thu 10 Dec, 17:00–18:00 · **Pillar:** CAREER · **Length:** about 65 s
+
+**Concept:** recruiters search LinkedIn like Google. If your profile doesn't have the words they type, you don't exist. **Named answer:** "They search. You don't match."
+
+**Loop chain:**
+1. Recruiters searched for you today. Why didn't you show up?
+2. How does a recruiter actually find people?
+3. So what are they typing?
+4. What's wrong with my headline?
+5. What should it say?
+6. Is that enough? (No: three more switches.)
+7. What happens tomorrow? (CTA)
+
+| Time | Who | Line | Visual |
+|---|---|---|---|
+| 0.0 | You | Recruiters / **searched** for you / today. / You didn't / **show up.** | Glass card: eyebrow "• JOBMAS · DAY 6", LinkedIn-blue icon chip, headline "Your LinkedIn is *invisible.*" |
+| 3.5 | Text | Wait, how? | Message bubble pops in |
+| 4.5 | You | Recruiters don't / **scroll** LinkedIn. / They **search** it. / Like Google. | Card swaps to a search bar typing "graduate data analyst Johannesburg" |
+| 9.0 | You | They type / a **job title**, / a **skill** / and a **city.** | Three pill tags pop in under the search bar: Job title · Skill · City |
+| 12.0 | You | If your profile / doesn't have / those **words**, / you don't **exist.** | Stamp: "NO RESULTS." (red, slanted) |
+| 15.5 | Text | So what's wrong with my profile? | Bubble |
+| 16.5 | You | Let me guess / your **headline.** / "Student at / **University of** something." | Mock profile card, headline "Student at University of …" |
+| 21.0 | You | Nobody searches / "**student.**" | Red ✗ on the headline. Stamp: "EH?" |
+| 23.0 | Text | Then what must it say? | Bubble |
+| 24.0 | You | What you **are**, / what you **can do**, / where you **are.** | Headline rewrites itself: "BCom Accounting Graduate · Excel · Audit · Johannesburg". Three green ✓ |
+| 30.0 | You | Now you show up / in the **search.** | Search results list: your card slides to the top, highlighted blue |
+| 33.0 | Text | That's it? | Bubble |
+| 34.0 | You | No. **Three** more / switches. | Checklist card builds row by row |
+| 36.0 | You | One. / Set your **location** / to the city / you want to **work** in. | ✓ Location: Johannesburg |
+| 40.5 | You | Two. / Turn on / **Open to Work**, / for **recruiters only**, / so your boss / doesn't see it. | ✓ Open to Work (recruiters only). Small "🤫" chip |
+| 46.0 | You | Three. / Add the **skills** / from the job ads / you're **applying** for. | ✓ Skills: copy them from the job ad |
+| 50.5 | You | Do this / **tonight.** / It takes / **ten minutes.** | Progress bar fills: "10 min · 100% ✓" |
+| 54.0 | You | Tomorrow, / Jobmas Day 7: / how to answer / "**tell me about yourself**" / in 45 seconds. | Follow card @mulanga_mj, Follow → ✓ Following |
+| 59.0 | You | **Follow** / so you don't / miss it. | Follow card holds; "Tomorrow: *Day 7.*" |
+
+**Words:** about 175 · **Runtime:** about 62 s
+
+**Post kit**
+- **Caption:** Jobmas Day 6: your LinkedIn is invisible to recruiters. Fix your headline tonight (10 minutes) 💼 #jobmas #linkedintips #graduatejobs #southafrica #jobsearch2027
+- **Pinned comment:** "Drop your new headline below 👇🏾 I'll reply to the first 20 with a fix."
+- **Check before posting:** LinkedIn's Open to Work setting still offers "Recruiters only" (it did at the time of writing).
+
+---
+
+## Script 02 · Jobmas Day 7: "Tell me about yourself" in 45 seconds
+
+**Post:** Fri 11 Dec · **Pillar:** CAREER · **Length:** about 65 s
+
+**Concept:** the first interview question is a test of structure, not your life story. **Named answer:** "Present, past, future."
+
+**Loop chain:**
+1. Why do most people fail the first question?
+2. What do they say wrong?
+3. What's the right shape?
+4. What does that sound like? (live example)
+5. Why does it work?
+6. What happens tomorrow?
+
+| Time | Who | Line | Visual |
+|---|---|---|---|
+| 0.0 | You | Most people / **fail** the interview / in the / **first question.** | Card: "• JOBMAS · DAY 7", purple mic chip, headline "Tell me about *yourself.*" |
+| 3.5 | Text | Which question? | Bubble |
+| 4.0 | You | "Tell me / about **yourself.**" | Headline pulses |
+| 5.5 | You | And you said: / "I was **born** / in 2002…" | Stamp: "SKIPPED." |
+| 8.0 | You | They don't want / your **life story.** / They want / to see if you can / **structure** an answer. | Card adds a stopwatch "0:45" |
+| 13.0 | Text | So how? | Bubble |
+| 14.0 | You | Three parts. / **Present,** / **past,** / **future.** | Three rows: Present · Past · Future (pill tags) |
+| 18.0 | You | Watch. | Punch in |
+| 19.0 | You | "I'm a **BCom** graduate / from **UJ**, / and I love / working with **numbers.**" | Row "Present" gets ✓ and fills blue |
+| 24.0 | You | "In my final year / I **tutored** 40 students / and led a **project** / that cut our / reporting time **in half.**" | Row "Past" ✓, stat pill "40 students" counts up |
+| 31.0 | You | "Now I want / to grow / as an **analyst**, / and that's why / I applied **here.**" | Row "Future" ✓ |
+| 36.0 | You | That was / **twenty seconds.** | Stopwatch stops at 0:20 |
+| 38.0 | Text | Why does it work? | Bubble |
+| 39.0 | You | **Present** / tells them who you are. / **Past** / proves it. / **Future** / connects it / to **their job.** | Each row highlights in turn |
+| 46.0 | You | End on / **their company**, / not on you. | Stamp: "THEIR JOB." |
+| 49.0 | You | Write yours / in the comments. / I'll **check** / some of them. | Comment icon chip |
+| 52.0 | You | Tomorrow, Day 8: / where internships / **actually** get posted. / **Follow.** | Follow card, "Tomorrow: *Day 8.*" |
+
+**Words:** about 170 · **Runtime:** about 60 s
+
+**Post kit**
+- **Caption:** Jobmas Day 7: answer "tell me about yourself" with Present, Past, Future 🎤 Save this for your next interview. #jobmas #interviewtips #graduatejobs #southafrica #internship2027
+- **Pinned comment:** "Write your 3 lines (present, past, future) below and I'll rate some 👇🏾"
+- **Note:** swap the example (BCom, UJ, tutoring) for your own story if you want it more personal.
+
+---
+
+## Script 03 · Jobmas Day 8: Where internships actually get posted
+
+**Post:** Sat 12 Dec · **Pillar:** CAREER · **Length:** about 70 s
+
+**Concept:** the good opportunities are posted on places most students never check, often months before they start. **Named answer:** "Not on WhatsApp statuses."
+
+**Loop chain:**
+1. Why did you miss the internship?
+2. Where do you look now? (WhatsApp, friends)
+3. Where are they really posted? (4 places)
+4. Why so early?
+5. How do you never miss one again? (alerts)
+6. Tomorrow?
+
+| Time | Who | Line | Visual |
+|---|---|---|---|
+| 0.0 | You | The internship / you're waiting for / was posted / **three weeks ago.** | Card: "• JOBMAS · DAY 8", orange briefcase chip, headline "You *missed* it." Date badge "POSTED 21 DAYS AGO" |
+| 4.0 | Text | Where?? | Bubble |
+| 4.5 | You | Let me guess / where you look. | |
+| 6.0 | You | **WhatsApp** statuses. / Your **cousin.** / And a **poster** / at the bus stop. | Three rows appear, each gets a red ✗ |
+| 10.5 | You | By then / it's **closed.** | Stamp: "CLOSED." |
+| 12.0 | Text | So where are they posted? | Bubble |
+| 13.0 | You | **Four** places. | Checklist card |
+| 14.0 | You | One. / The company's own / **careers page.** / Big companies post there / **first.** | ✓ Careers pages. Mock browser "/careers" |
+| 19.0 | You | Two. / Your varsity's / **career office** portal. / Yes, / that email / you **ignore.** | ✓ Career office. Mock inbox: "Graduate opportunities 2027 (unread)" |
+| 25.0 | You | Three. / **LinkedIn** jobs, / with an **alert** on. | ✓ LinkedIn alerts. Bell icon rings |
+| 29.0 | You | Four. / **SA Youth**. / It's free / and made for / young South Africans / looking for **work.** | ✓ SAYouth.mobi |
+| 35.0 | Text | Why post so early? | Bubble |
+| 36.0 | You | Because big / **grad programmes** / hire **months** / before you start. | Progress bar: Applications → Tests → Interviews → Start date |
+| 41.0 | You | If you start looking / when you **need** the job, / you're already / **late.** | Stamp: "TOO LATE." |
+| 45.0 | Text | So how do I never miss one? | Bubble |
+| 46.0 | You | Set **five** job alerts / tonight. / Your **degree**, / your **city**, / the words / "**graduate**" / and "**internship.**" | Pill tags pop in: BCom · Johannesburg · Graduate · Internship · 2027 |
+| 53.0 | You | Let the jobs / come to **you.** | Phone lock screen with stacked notifications |
+| 56.0 | You | Tomorrow: / Matric results / are 30 days away. / Day 9 is **Monday.** / **Follow.** | Follow card, "Monday: *Day 9.*" |
+
+**Words:** about 180 · **Runtime:** about 64 s
+
+**Post kit**
+- **Caption:** Jobmas Day 8: where internships and grad programmes actually get posted (not WhatsApp) 📌 Save this. #jobmas #internships2027 #graduateprogramme #southafrica #sayouth
+- **Pinned comment:** "Which career page should I check for you next? Name the company 👇🏾"
+- **Check before posting:** SA Youth (sayouth.mobi) is still free and open to sign-ups.
+
+---
+
+## Script 04 · Matric results in 30 days: do these 3 things now
+
+**Post:** Sun 13 Dec · **Pillar:** VARSITY · **Length:** about 70 s
+
+**Concept:** results day goes badly for people who do nothing until results day. **Named answer:** "Plan B before results."
+
+**Loop chain:**
+1. Results are in 30 days. Why are most people not ready?
+2. What must I do now? (3 things)
+3. What if I don't get in? (Plan B)
+4. What about money? (NSFAS)
+5. What happens next on the account?
+
+| Time | Who | Line | Visual |
+|---|---|---|---|
+| 0.0 | You | Matric results / come out / in **30 days.** / Most of you / are **not ready.** | Card: "• MATRIC 2026", blue calendar chip, headline "30 days to *results.*" Countdown "30 DAYS" |
+| 4.5 | Text | Ready for what? We just wait? | Bubble |
+| 5.5 | You | That's the **mistake.** | Stamp: "EH?" |
+| 7.0 | You | The people who / **panic** on results day / are the ones / who did **nothing** / before it. | |
+| 11.0 | You | Do **three** things / **now.** | Checklist card |
+| 12.5 | You | One. / Know **exactly** / how you'll get / your results. / Your **exam number**, / your **ID**, / and which / **website** or SMS. | ✓ Exam number · ID · Where to check |
+| 19.0 | You | Write it down / **today.** | |
+| 20.5 | Text | And two? | Bubble |
+| 21.0 | You | Check every / **application** you made. / Log in. / See the **status.** / "**Pending**" / is not "**accepted.**" | ✓ Application status. Mock portal with "Pending" pill (amber) |
+| 28.0 | You | Three. / Have a **Plan B.** | ✓ Plan B |
+| 30.0 | Text | Like what? | Bubble |
+| 30.5 | You | A **second** course / you'd actually / be happy doing. / A **TVET** college / near you. / And knowing how / **late applications** / work. | Three pill tags: Second course · TVET · Late applications |
+| 38.0 | You | Plan B / isn't **giving up.** / It's why / you won't **cry** / on the 12th. | Stamp: "CALM." (navy) |
+| 42.0 | Text | And money? | Bubble |
+| 42.5 | You | Did you apply / for **NSFAS?** / Check your status / on **myNSFAS** / now, / not in **January** / when the site / is **full.** | NSFAS status mock: "Application submitted" |
+| 50.0 | You | Save this. / Send it to / **one** matriculant / who needs it. | Share icon pops |
+| 53.0 | You | Every week / until results, / I'm posting / what to do **next.** / **Follow.** | Follow card, "Next: *pass types explained.*" |
+
+**Words:** about 185 · **Runtime:** about 62 s
+
+**Post kit**
+- **Caption:** Matric results 2026 come out in January. Do these 3 things now so results day doesn't break you ✅ #matricresults2026 #matric2026 #nsfas2027 #university2027 #southafrica
+- **Pinned comment:** "Matrics: what are you hoping to study? 👇🏾 I'll make videos for the top answers."
+- **Check before posting:** the results dates (national announcement 11 Jan, individual results 12 Jan at the time of writing) on education.gov.za. Mention the date only if it's confirmed.
+
+---
+
+## Script 05 · Jobmas Day 9: What's inside online assessments
+
+**Post:** Mon 14 Dec · **Pillar:** CAREER · **Length:** about 65 s
+
+**Concept:** after the CV, many grad programmes send a timed online test. People fail because it's their first time seeing one. **Named answer:** "Practice beats IQ."
+
+**Loop chain:**
+1. You passed the CV. Why did a test reject you?
+2. What's in the test? (types)
+3. Is it about how clever you are? (No: speed and familiarity.)
+4. How do you prepare?
+5. Tomorrow?
+
+| Time | Who | Line | Visual |
+|---|---|---|---|
+| 0.0 | You | You passed / the **CV.** / Now a **test** / decides if a human / ever **sees** you. | Card: "• JOBMAS · DAY 9", green laptop chip, headline "The *test* after the CV." |
+| 4.5 | Text | What test?? | Bubble |
+| 5.0 | You | The **online assessment.** / Lots of / grad programmes / send it / **right after** you apply. | Mock email: "Next step: complete your online assessment within 5 days" |
+| 10.0 | You | And most people / fail it / because it's / their **first time** / seeing one. | Stamp: "FIRST TIME." |
+| 14.0 | Text | What's inside? | Bubble |
+| 14.5 | You | Usually / these. | Tag rows build |
+| 15.5 | You | **Numbers:** / tables, / percentages, / graphs. | Pill: Numerical |
+| 18.0 | You | **Words:** / read a paragraph, / true, false / or **can't say.** | Pill: Verbal |
+| 21.5 | You | **Patterns:** / shapes, / what comes **next?** | Pill: Logical |
+| 24.0 | You | And **scenarios:** / "a client is angry. / What do you **do?**" | Pill: Situational judgement |
+| 28.0 | Text | So it's an IQ test? | Bubble |
+| 29.0 | You | **No.** / It's a **speed** test. / About a minute / per question. | Timer card counting down 0:59… |
+| 33.0 | You | The people / who pass / have just / seen it **before.** | |
+| 36.0 | Text | So how do I prepare? | Bubble |
+| 36.5 | You | Search **free practice** / aptitude tests. / Do **one** a day / this week. / **Timed.** | Checklist: ✓ Free practice tests · ✓ One a day · ✓ Timed |
+| 42.0 | You | And when / the real one comes: / quiet room, / **charged** laptop, / **calculator** / and paper. | Four icons pop: 🔇 💻 🧮 📝 |
+| 47.0 | You | **Practice** / beats **IQ.** / Every time. | Stamp: "PRACTICE." |
+| 50.0 | You | Tomorrow, Day 10: / stop saying / "**I'm a perfectionist.**" / **Follow.** | Follow card, "Tomorrow: *Day 10.*" |
+
+**Words:** about 170 · **Runtime:** about 58 s
+
+**Post kit**
+- **Caption:** Jobmas Day 9: what's inside graduate online assessments, and how to pass them 🧠 #jobmas #aptitudetest #graduateprogramme2027 #southafrica #jobsearch
+- **Pinned comment:** "Which section scares you most: numbers, words or patterns? 👇🏾"
+
+---
+
+## Script 06 · Jobmas Day 10: Stop saying "I'm a perfectionist"
+
+**Post:** Tue 15 Dec · **Pillar:** CAREER · **Length:** about 60 s
+
+**Concept:** interviewers have heard "perfectionist" a thousand times. They want proof you can see your own gaps and fix them. **Named answer:** "Real weakness, real fix."
+
+**Loop chain:**
+1. Why is "perfectionist" a bad answer?
+2. What are they really testing?
+3. What's the formula?
+4. What does a good one sound like? (live example)
+5. Tomorrow?
+
+| Time | Who | Line | Visual |
+|---|---|---|---|
+| 0.0 | You | "What's your / biggest **weakness?**" / And you said: / "I'm a **perfectionist.**" / **Eish.** | Card: "• JOBMAS · DAY 10", pink chip, headline "Your biggest *weakness?*" Red "NO" pills burst around your head |
+| 5.0 | Text | What's wrong with that?? | Bubble |
+| 5.5 | You | They've heard it / a **thousand** times. / It sounds / **rehearsed.** | Counter "1,000×" counts up |
+| 9.0 | You | And it's / a **compliment** / pretending / to be a weakness. | Stamp: "FAKE." |
+| 12.0 | Text | So what do they want? | Bubble |
+| 12.5 | You | They're testing / if you can / **see** yourself / **honestly.** | |
+| 16.0 | You | **Real** weakness, / **real** fix. | Two rows: Weakness · Fix |
+| 18.5 | You | A real one / that **won't** / kill the job. / What you're / **doing** about it. / And **proof** / it's working. | Three rows ✓: Real · Fix · Proof |
+| 25.0 | Text | Example? | Bubble |
+| 25.5 | You | "I used to / **avoid** speaking / in big groups." | Row "Real" fills |
+| 29.0 | You | "So I joined / a **debate** society / in third year." | Row "Fix" fills |
+| 32.0 | You | "Last month / I **presented** / to 60 people / at a hackathon." | Row "Proof" fills, stat pill "60 people" |
+| 36.5 | You | See that? / You **remembered** / the story. / That's the point. | Stamp: "MEMORABLE." |
+| 40.0 | You | Never pick / a weakness / that's the **core** / of the job. / Applying for sales? / Don't say / you're **shy** / with clients. | ✗ "Core skill of the job" |
+| 47.0 | You | Write your / **real one** / below. / I'll help you / **fix** it. | Comment chip |
+| 50.0 | You | Tomorrow, Day 11: / video interviews. / You're looking / at the **wrong thing.** / **Follow.** | Follow card, "Tomorrow: *Day 11.*" |
+
+**Words:** about 165 · **Runtime:** about 56 s
+
+**Post kit**
+- **Caption:** Jobmas Day 10: how to answer "what's your biggest weakness?" without saying perfectionist 🙅🏾‍♂️ #jobmas #interviewtips #graduatejobs #southafrica
+- **Pinned comment:** "What's your real weakness? I'll turn a few into answers 👇🏾"
+- **Note:** use a true weakness and story of your own if you have one. The hackathon line only works if it's true.
+
+---
+
+## Script 07 · Jobmas Day 11: Video interviews: you're looking at the wrong thing
+
+**Post:** Wed 16 Dec (public holiday) · **Pillar:** CAREER · **Length:** about 60 s
+
+**Concept:** on video, looking at their face reads as looking away. Eye contact means looking at the lens. Then three set-up fixes. **Named answer:** "Look at the lens."
+
+**Loop chain:**
+1. What are you looking at wrong?
+2. Where should you look?
+3. Why does it feel weird?
+4. What else gives you away? (3 set-up fixes)
+5. What about recorded interviews with nobody there?
+6. Tomorrow?
+
+| Time | Who | Line | Visual |
+|---|---|---|---|
+| 0.0 | You | In a video interview, / you're looking / at the **wrong thing.** | Card: "• JOBMAS · DAY 11", blue camera chip, headline "Look at the *lens.*" |
+| 3.0 | Text | ??? | Bubble |
+| 3.5 | You | You look at / their **face** / on the screen. | **Film this line looking down at your screen.** |
+| 6.0 | You | To them, / you're looking / **down.** / Like you're **hiding** something. | Stamp: "SUSPICIOUS." |
+| 9.5 | You | Now. / I'm looking / at the **lens.** / Feels different, / **neh?** | **Look straight at the lens.** Blue ring around the camera dot |
+| 14.0 | You | That's **eye contact** / on video. | ✓ Look at the lens |
+| 16.0 | Text | But then I can't see them | Bubble |
+| 17.0 | You | Look at them / when **they** talk. / Look at the **lens** / when **you** talk. | Two rows: They talk → screen · You talk → lens |
+| 22.0 | You | Three more things / give you **away.** | Checklist card |
+| 24.0 | You | **Light** / in **front** of you, / not behind. / A window behind you / makes you a **shadow.** | ✓ Light in front |
+| 29.5 | You | Camera / at **eye level.** / Put the laptop / on **books.** / Nobody wants / to see up / your **nose.** | ✓ Eye level. Stamp: "EH?" |
+| 36.0 | You | And **sticky notes** / around the camera / with your **three** / main points. / They'll never know. | ✓ Notes by the camera. "🤫" chip |
+| 42.0 | Text | What if nobody's on the call? | Bubble |
+| 43.0 | You | Recorded interviews. / Same rules. / Talk to the **lens** / like it's a **person.** / **Smile** / before you start. | Mock "REC ●" screen with timer |
+| 50.0 | You | Tomorrow, Day 12: / the follow-up email / that actually / gets **replies.** / **Follow.** | Follow card, "Tomorrow: *Day 12.*" |
+
+**Words:** about 165 · **Runtime:** about 56 s
+
+**Post kit**
+- **Caption:** Jobmas Day 11: video interview tips: where to look, light, camera height and the sticky-note trick 🎥 #jobmas #videointerview #interviewtips #southafrica #graduatejobs
+- **Pinned comment:** "Have you done a recorded interview with nobody on the call? How did it go? 👇🏾"
+
+---
+
+## Script 08 · Should the Poverty Study List come back for 2027?
+
+**Post:** Thu 17 Dec · **Pillar:** STUDY · **Length:** about 35 s
+
+**Concept:** a short vote video. The goal is comments and shares, which tells TikTok to push the January drop to more people. Your Poverty Study List videos are your most-shared series (998k on 15 Apr). **Named answer:** "You decide."
+
+**Loop chain:**
+1. What vote decides January?
+2. What's the Poverty Study List? (for new followers)
+3. What do you need from me?
+4. What happens if you vote?
+
+| Time | Who | Line | Visual |
+|---|---|---|---|
+| 0.0 | You | I need / a **vote.** / This decides / **January.** | Card: "• 2027", red flame chip, headline "Poverty Study List *2027?*" |
+| 3.5 | Text | A vote for what? | Bubble |
+| 4.0 | You | The **Poverty Study List.** | Montage: 2–3 s clips from your old Poverty Study List videos, with the "998K" stat pill |
+| 6.0 | You | If you're new: / [one line on what the list is, in your words]. | Tag row: [three things on the list] |
+| 11.0 | You | You lot / made it / **blow up.** / Almost / a **million** views. | Stat pill counts up to "998K" |
+| 15.0 | Text | So is it coming back? | Bubble |
+| 15.5 | You | **You** decide. | Poll card: "BACK 🔥" vs "LET IT REST 😴" |
+| 17.0 | You | Comment / **"BACK"** / if you want / Vol. 1 / on **10 January.** | Comment chip; "BACK" pills multiply |
+| 21.0 | You | And tell me / **one thing** / it must have / this time. | |
+| 24.0 | You | If we hit / **[1,000]** comments, / it **drops.** | Progress bar "0 → 1,000" |
+| 27.0 | You | **Follow** / so you're here / when it does. | Follow card, "10 Jan: *Vol. 1.*" |
+
+**Words:** about 90 · **Runtime:** about 32 s
+
+**Post kit**
+- **Caption:** Should the Poverty Study List come back for 2027? Comment BACK 🔥 #povertystudylist #studytok #university2027 #southafrica
+- **Pinned comment:** "Comment BACK + one thing the 2027 list must have 👇🏾"
+- **Fill in:** the line in brackets with what the list is in your own words, and pick a comment target you're confident of hitting (1,000 is a guess). I'll cut in the old clips from your account.
+
+---
+
+## Script 09 · Jobmas Day 12: The follow-up email that gets replies
+
+**Post:** Fri 18 Dec · **Pillar:** CAREER · **Length:** about 65 s
+
+**Concept:** silence after an interview is normal; what you send next is what they remember. **Named answer:** "The 24-hour thank-you."
+
+**Loop chain:**
+1. Interview done, then silence. Why is that on you?
+2. What do you send?
+3. When?
+4. What does it say? (template)
+5. And if they still don't answer?
+6. Tomorrow?
+
+| Time | Who | Line | Visual |
+|---|---|---|---|
+| 0.0 | You | You did / the interview. / Then **silence.** / That's **on you.** | Card: "• JOBMAS · DAY 12", purple mail chip, headline "Then *silence.*" Mock inbox: 0 new |
+| 4.0 | Text | How is it on me?? | Bubble |
+| 4.5 | You | Because you / sent **nothing.** | Stamp: "NOTHING." |
+| 6.0 | You | The person / who sends / a **thank-you** email / is the one / they **remember.** | |
+| 10.0 | Text | When do I send it? | Bubble |
+| 10.5 | You | Within / **24 hours.** | Countdown chip "24H" |
+| 12.0 | You | Same day / is **better.** | |
+| 13.5 | Text | And what do I say? | Bubble |
+| 14.0 | You | Four lines. / Screenshot this. | Email mock types out line by line |
+| 16.0 | You | **Thank** them / for their time. | Line 1: "Thank you for your time today." |
+| 18.0 | You | Name **one thing** / you talked about. / This proves / you were **listening.** | Line 2: "I enjoyed hearing about [the new data team]." |
+| 23.0 | You | Say **why** / you're a fit, / in **one** sentence. | Line 3: "It made me even more excited to bring my [Excel and reporting] skills." |
+| 27.5 | You | And close. / "I **look forward** / to hearing from you." | Line 4. Send button turns green ✓ |
+| 31.0 | You | **No** essays. / **No** begging. / No "**please** / I really / need this job." | Three red ✗ pills |
+| 36.0 | Text | And if they still don't reply? | Bubble |
+| 36.5 | You | Wait until / the date / they **gave** you. / Then one / **polite** nudge: / "Is there an / **update** / on the process?" | Calendar chip, then a short reply email |
+| 44.0 | You | And keep / **applying** / while you wait. / **Never** wait / on one company. | Stamp: "KEEP APPLYING." |
+| 48.0 | You | Tomorrow, Day 13: / tech grads, / your **GitHub** / is your CV. / **Follow.** | Follow card, "Tomorrow: *Day 13.*" |
+
+**Words:** about 170 · **Runtime:** about 58 s
+
+**Post kit**
+- **Caption:** Jobmas Day 12: the follow-up email to send after an interview (template, screenshot it) 📩 #jobmas #interviewtips #graduatejobs #southafrica
+- **Pinned comment:** "Want the full template as text? Comment TEMPLATE 👇🏾"
+
+---
+
+## Script 10 · Jobmas Day 13: Tech grads, your GitHub is your CV
+
+**Post:** Sat 19 Dec · **Pillar:** CAREER · **Length:** about 65 s · **Callback** to your 31k tech video
+
+**Concept:** for tech roles, a reviewer may open your GitHub before reading your CV. An empty or messy profile says more than your marks. **Named answer:** "Show, don't list."
+
+**Loop chain:**
+1. Why do tech recruiters open GitHub first?
+2. What do they see on yours?
+3. What should they see? (4 fixes)
+4. What if I have no projects?
+5. Tomorrow?
+
+| Time | Who | Line | Visual |
+|---|---|---|---|
+| 0.0 | You | In tech, / they don't read / your CV **first.** / They open / your **GitHub.** | Card: "• JOBMAS · DAY 13", black GitHub-style chip, headline "Your GitHub *is* your CV." |
+| 4.5 | Text | And what do they see? | Bubble |
+| 5.0 | You | Let me guess. / **Empty.** / Or forty repos / called / "**test1**", / "**test2**", / "**final-final.**" | Mock repo list builds; stamp: "EH?" |
+| 11.0 | You | Your CV says / "**Python**". / Your GitHub / has to **prove** it. | Two cards side by side: CV "Python ✓" vs GitHub "0 projects ✗" |
+| 15.5 | Text | So what should be there? | Bubble |
+| 16.0 | You | **Four** fixes. | Checklist card |
+| 17.0 | You | One. / **Pin** your / three **best** projects. / Hide the rest. | ✓ Pin 3 projects. Three pinned cards slide in |
+| 21.0 | You | Two. / Every project / gets a **README:** / what it does, / a **screenshot**, / and how / to run it. | ✓ README. Mock README with a screenshot |
+| 27.0 | You | Three. / A **live link** / if you can. / Recruiters / **click**, / they don't / **install.** | ✓ Live demo link |
+| 31.5 | You | Four. / A short / **profile README:** / who you are / and what / you're **looking** for. | ✓ Profile README |
+| 36.0 | Text | What if I have no projects? | Bubble |
+| 36.5 | You | Build **one** / this December. / Something / **you** would use. | Calendar chip "DEC 2026" |
+| 40.0 | You | A bus-times app. / A **budget** tracker. / Anything / that solves / a **real** problem. | Three pill tags |
+| 44.0 | You | **One** finished project / beats ten / **tutorials.** | Stamp: "DO PROJECTS." |
+| 47.0 | You | Drop your GitHub / in the comments. / I'll **review** / a few / on my story. | Comment chip |
+| 51.0 | You | Tomorrow: / your **APS** / explained. / Monday, Day 14: / "what are your / **salary expectations?**" / **Follow.** | Follow card, "Monday: *Day 14.*" |
+
+**Words:** about 175 · **Runtime:** about 60 s
+
+**Post kit**
+- **Caption:** Jobmas Day 13: tech grads, your GitHub is your CV. 4 fixes before you apply 💻 #jobmas #techjobs #github #softwaredeveloper #southafrica
+- **Pinned comment:** "Drop your GitHub 👇🏾 I'll review a few on my story this week."
