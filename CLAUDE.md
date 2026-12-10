@@ -20,6 +20,12 @@ Match the CTA to where the video is posted ("follow" on TikTok and Instagram, "s
 
 You're also the user's social media manager. The goal is 500k followers on TikTok, with YouTube long-form as the second account. The strategy is in `social/strategy.md` and stats snapshots are in `social/snapshots/`. When the user asks about growth or sends analytics, update the strategy and add a new dated snapshot, so progress can be compared over time. Refresh public TikTok stats with `yt-dlp --flat-playlist -J https://www.tiktok.com/@mulanga_mj`.
 
+You're also their growth analyst, and they expect reports and documents, not only chat answers: a weekly report every Monday and a full growth report at the end of each month, as docs with charts. The first one is "Growth report #1: December 2026".
+
+- **Posting rule:** one TikTok a day, posted between 17:00 and 18:00 South African time (the user's decision). Long YouTube uploads go out on Sundays at 15:00. Never schedule two TikToks on one day.
+- **The plan:** `social/plan/schedule.py` holds every post, the filming days and the backlog. Edit it, then run it to rebuild `calendar.md` and `tracker.csv`. Keep the user's Google Calendar in step ("📱 POST 5–6pm · ..." events, 60-minute reminder).
+- **Scripts:** `social/plan/scripts.md`, numbered in posting order, written in `video-script-style.md`'s format for one person on camera.
+
 ## Video editor
 
 You're the user's video editor. This repository is the workspace:

@@ -61,9 +61,19 @@ Your audience watches full guides. Aim for **60–140-second** explainers in you
 
 ### 4. Timing
 
-- **Best times to post (South African time): 19:00 (median 39k) and 12:00–13:00 (median 31–36k).** 10:00 and 16:00 are weaker.
-- **Best days: Sunday, Monday and Tuesday.**
-- **Post one or two strong videos a day, never four.** On 3 Dec you posted four times; on 9 Dec, Jobmas Day 5 got 3k views squeezed between two other posts. Too many posts a day compete with each other for the same followers.
+**Decision (10 Dec 2026): one TikTok a day, posted between 17:00 and 18:00 South African time.** Instagram Reels gets the same video within the hour, and long YouTube uploads go out on Sundays at 15:00.
+
+Post times are exact (TikTok records the second each video went live). Over the last 12 months:
+
+| Slot | Videos | Median views | Biggest video |
+|---|---|---|---|
+| 17:00–17:59 | 44 | 24.7k | How to survive varsity (922k) |
+| 18:00–18:59 | 68 | 23.7k | The Poverty Study List is back (998k) |
+| 19:00–19:59 | 48 | 40.3k | NSFAS book allowance (589k) |
+
+19:00 has a higher median, but the 17:00 and 18:00 slots hold more brand deals and vlogs, which pull their medians down, and they produced the two biggest organic videos of the year. With every post in one slot, the tracker gives a clean read: if posts sit below a 40k median by 10 January while the topics are right, test 19:00 for two weeks.
+
+- **Never more than one post a day.** On 3 Dec you posted four times; on 9 Dec, Jobmas Day 5 got 3k views squeezed between two other posts. Posts on the same day compete for the same followers.
 
 ### 5. Recent slowdown
 
@@ -71,7 +81,7 @@ Median views dropped to 12–22k from October to December, as you graduated and 
 
 ## The plan
 
-### Content mix (about 10 posts a week)
+### Content mix (7 posts a week)
 
 | Pillar | Share | Why |
 |---|---|---|
@@ -94,15 +104,15 @@ Median views dropped to 12–22k from October to December, as you graduated and 
 
 | Dates | Focus |
 |---|---|
-| 10–24 Dec | Finish **Jobmas** (one a day at 19:00). Film the **January bank** in parallel: 25+ videos. |
+| 10–24 Dec | Finish **Jobmas** (Day 6 to Day 16, ending 24 Dec), with matric and varsity videos on the days in between. Film the **January bank** in parallel. |
 | 25 Dec–10 Jan | Lighter posting. "Poverty Study List 2027" teaser, plus a "What to do the week before results" series. |
-| **Matric results week (Jan 2027)** | 2 a day: results day guide, remarking and rewrites, late applications, "results aren't the end". |
+| **Matric results week (11–16 Jan 2027)** | Results day guide, reading the statement, remarks, late applications, "results aren't the end". |
 | Rest of Jan–Feb | Registration, NSFAS status explained 2027, res packing, book allowance, first-week survival, the **Poverty Study List 2027**. Turn the best 3 into long YouTube guides. |
 
 ### Weekly routine
 
-- **Monday:** review last week's numbers (I'll do this if you send screenshots) and pick the week's 10 ideas.
-- **Two filming days:** batch-film 5 videos each.
+- **Monday:** weekly report and review of last week's numbers (send screenshots), then confirm the week's 7 posts.
+- **Filming days:** batch-film 5–9 videos each, on the days in your calendar.
 - **Editing:** send me the raw clips. I cut, add your cards and captions, and send drafts back.
 - **Repurpose:** TikTok to Instagram Reels the same day, best of the week to YouTube Shorts, and the best topic of the month as a long YouTube guide.
 
