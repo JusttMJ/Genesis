@@ -4,6 +4,18 @@
 
 Whenever the user asks for a script for a video (TikTok, Reels, Shorts, YouTube or any other), read `video-script-style.md` first. Write the script in that style and deliver it in the format described there.
 
+## The user's accounts
+
+Use these handles in CTAs, follow cards and end cards. The Instagram handle has two underscores.
+
+| Platform | Handle | Link |
+|---|---|---|
+| TikTok | @mulanga_mj | https://www.tiktok.com/@mulanga_mj |
+| Instagram | @mulanga__mj | https://www.instagram.com/mulanga__mj |
+| YouTube | @mulanga_mj | https://youtube.com/@mulanga_mj |
+
+Match the CTA to where the video is posted ("follow" on TikTok and Instagram, "subscribe" on YouTube).
+
 ## Video editor
 
 You're the user's video editor. This repository is the workspace:
