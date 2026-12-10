@@ -32,22 +32,41 @@ Written 10 Dec 2026 from public data on all three accounts. Raw TikTok numbers a
 
 January is your biggest month by far, and **it's 3 weeks away.** The most important thing you can do right now is have 25–30 back-to-varsity videos ready to post before the matric results come out.
 
-### 2. Topics ranked (last 12 months)
+### 2. Topics ranked, per platform
 
-| Topic | Posts | Median views | 100k+ hits | Saves | Shares |
+TikTok and YouTube are counted separately and never pooled. Topics come from caption keywords; rebuild these tables with `tools/topics.py`.
+
+**TikTok (348 videos posted 10 Dec 2025 to 10 Dec 2026)**
+
+| Topic | Posts | Median views | 100k+ hits | Saved | Shared |
 |---|---|---|---|---|---|
-| NSFAS / money | 14 | **74k** | 5 | 0.7% | 0.3% |
-| First-year / res / uni guides | 44 | **59k** | **15** | 1.1% | 0.4% |
-| Jobmas / CV / career | 12 | 53k | 4 | **4.7%** | 0.4% |
-| Poverty study list | 54 | 34k | 9 | 1.1% | **0.9%** |
-| Study tips / distinctions | 87 | 28k | 12 | 1.6% | 0.7% |
-| Venda / local trends / music | 17 | 14k | **0** | 0.3% | 0.3% |
-| Life / vlog / tech founder | 10 | 12k | **0** | 0.5% | 0.1% |
+| NSFAS / money | 10 | **89k** | 4 | 0.8% | 0.4% |
+| Career / Jobmas / CV | 11 | 66k | 3 | **6.1%** | 0.5% |
+| Varsity guides (first year, res, uni life) | 56 | 43k | **18** | 1.2% | 0.7% |
+| Matric / results | 26 | 37k | 7 | 1.6% | 0.5% |
+| Poverty Study List | 53 | 33k | 8 | 1.2% | **1.0%** |
+| Study tips / motivation | 67 | 28k | 7 | 1.1% | 0.4% |
+| Life / vlog / other | 95 | 16k | 6 | 0.7% | 0.5% |
+| Venda / local | 16 | 10k | 0 | 0.2% | 0.2% |
+| Brand deals | 14 | 9k | 2 | 0.0% | 0.0% |
 
-- **Uni guides and NSFAS** bring in new people, especially in January.
-- **The poverty study list** is your franchise. It gets the most shares (0.9%), which is how videos reach people who don't follow you. Your best one got 998k.
-- **Jobmas / career** gets the most saves (4.7%). "CV Do's and Don'ts" got 352k views and **25.1k saves (7%)**. That's TikTok's strongest "this is valuable" signal, and it opens up a new, older audience (graduates and job seekers) as you grow up out of varsity yourself.
-- **Venda trends and life posts** never broke 41k. They're fine for your personality, but they take up feed slots and train the algorithm on the wrong audience. Keep them to one a week at most, or move them to Instagram Stories.
+- **NSFAS and career** get the most views per post, but from few posts and in season (book allowance in Jan–Feb, Jobmas in December).
+- **Varsity guides** are the engine: 6.9M views and 18 videos over 100k.
+- **Career** gets saved five times more than any other topic. "CV Do's and Don'ts" got 25.1k saves on 352k views.
+- **The Poverty Study List** gets the most shares, which is how videos reach people who don't follow you. Your best one got 998k.
+- **Venda trends, life posts and brand deals** sit at the bottom. Keep them to one a week at most.
+
+**YouTube long videos (all 37)**
+
+| Topic | Videos | Median views | Best |
+|---|---|---|---|
+| Matric / results | 2 | 15k | How To Ace Matric Finals (19k) |
+| NSFAS / money | 8 | 9.1k | How To Make Money As A Student (23k) |
+| Varsity guides | 20 | 6.0k | Things they don't tell you about University (19k) |
+| Study tips / motivation | 5 | 2.7k | Don't study Hard, Study Smart (13k) |
+| Career / CV | 2 | 2.0k | Job Hunting? Don't Put This On Your CV (3.2k) |
+
+**The platforms grow on different things.** The study list Shorts got 0.6–4.0k views on YouTube against a 33k median on TikTok, so the Poverty Study List stays on TikTok. YouTube gets long, searchable guides (matric, NSFAS, money, first year).
 
 ### 3. Longer explainers beat short clips
 
