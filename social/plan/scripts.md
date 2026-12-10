@@ -13,6 +13,27 @@ Written in the formula from `video-script-style.md`, adapted for filming alone, 
 
 ---
 
+## Script 00 · Burst reply: what to put on your CV with no experience
+
+**Post:** Thu 10 Dec, 12:00–13:00 · **Pillar:** CAREER · **Length:** about 35 s · **Format:** TikTok "Reply to comment" on CV Do's and Don'ts (352k, 25.1k saves)
+
+**Why now:** the Jobmas CV videos are bringing about 1,800 followers a day. A same-topic sequel within 72 hours is what makes a burst last (see "How you burst" in `social/strategy.md`).
+
+**Before filming:** open the comments on CV Do's and Don'ts and pick a real comment asking about no experience (there's usually one near the top). Use TikTok's "Reply with video" so the comment sticker shows. One take, phone in hand, TikTok's own captions are fine: speed matters more than polish for this one.
+
+| Time | Who | Line | Visual |
+|---|---|---|---|
+| 0.0 | You | No **experience?** / Your CV / still has / **3 things** to say. | Comment sticker on screen |
+| 3.5 | You | One: / **projects.** / School, varsity, / or your **own.** | Point to the camera on "own" |
+| 7.5 | You | A group project / where **you** led? / That's **experience.** | |
+| 11.0 | You | Two: / anything where / people **trusted** you. / Class rep, / res committee, / **tutoring**, / a part-time job. | Count on fingers |
+| 18.0 | You | Three: / **skills** / you can **prove.** / A free / **certificate** / proves them. | |
+| 23.0 | You | Tomorrow at **12**, / I'm giving you / **5 free courses** / with certificates. | |
+| 28.0 | You | **Follow** / so you / don't **miss it.** | |
+
+**Caption:** No experience? Put these 3 on your CV instead 📄 #jobmas #cvtips #graduate #southafrica #internship
+**Pinned comment:** Part 1 is "CV Do's and Don'ts" on my page. Tomorrow 12pm: 5 free courses with certificates.
+
 ## Script 01 · Jobmas Day 6: Your LinkedIn is invisible
 
 **Post:** Thu 10 Dec, 17:00–18:00 · **Pillar:** CAREER · **Length:** about 65 s

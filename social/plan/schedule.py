@@ -83,6 +83,7 @@ POSTS = [
 # FOUNDER DIARIES (weekly day in the life). (date, series, title, hook, notes)
 MIDDAY_TIME = "12:00-13:00"
 MIDDAY = [
+    ("2026-12-10", "CAREER", "Burst reply: what to put on your CV with no experience", "No experience? Your CV still has 3 things to say.", "Reply-to-comment on CV Do's and Don'ts (352k). Keeps the Jobmas burst going"),
     ("2026-12-11", "TECH PLUG", "Tech Plug #1: 5 free courses with certificates that look good on your CV", "These 5 courses are free. Your CV won't know that.", "Check each course is still free with a certificate"),
     ("2026-12-12", "TECH PLUG", "AI reads your CV first: how to get past the robot", "Before a human reads your CV, a robot decides if they ever will.", "Sequel to Jobmas Day 1 (145k)"),
     ("2026-12-13", "TECH JOBS EXPLAINED", "Tech Jobs Explained #1: what does a data analyst actually do?", "Everyone wants to be a data analyst. Nobody knows what they do all day.", ""),

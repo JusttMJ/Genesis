@@ -174,3 +174,13 @@ Only you can see these. Screenshots are fine; send them here and I'll fill in th
 4. **YouTube Studio → Analytics** (last 365 days): subscribers, traffic sources and top search terms.
 5. **Instagram → Professional dashboard:** accounts reached, follower growth and top reels.
 6. **Brand deals:** which brands, what they paid, and whether the AXE video (5.5M views) was paid promotion.
+
+## How you burst (and how to make bursts last)
+
+Studied from every TikTok over 250k views in the last 12 months and the TikTok Studio follower graph.
+
+1. **A burst starts with one hit on a topic students urgently need that week.** Every follower burst followed a video of 300k–1M on varsity survival, NSFAS, the study list, results or CVs, posted in its season. Hits are longer (median 96 s against 35 s for videos under 20k) and get saved and shared about three times more.
+2. **A burst lasts only if you chain sequels within 72 hours.** After the 3 Jan varsity guide (922k) you posted same-topic follow-ups straight away: the posts in the next 72 hours got a median of 180k, 12× normal, and January became the biggest month (+11.5k, then +15.5k). After "The Poverty Study List is back" (998k, 15 Apr) the next five posts were on other topics, got a median of 20k, and the burst died after one day (about 5.7k followers).
+3. **Season multiplies everything.** January (results, registration, NSFAS) turns a hit into weeks of growth. December (Jobmas) and July (results) are the next best.
+
+**Burst mode (the rule from now on):** when a post passes 50k views in its first 24 hours, or 2% of viewers save it, both slots post sequels on that exact topic for the next 72 hours: Part 2, replies to its top comments, "you asked for this". Pin a comment pointing to the next part. Every planned big swing gets Parts 2 and 3 filmed in the same session, ready to post.
