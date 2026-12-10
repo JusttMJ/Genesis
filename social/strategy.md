@@ -20,8 +20,9 @@ Count from **November 2024**, never from the account's start. Before that the ac
 | Breakout: Nov 2024 to Oct 2025 | 515 | 16.3M | 13.2k | 37 | Makhadzi and Venda videos (9.5M views, 22 of the hits). The Poverty Study List began here with the best median (33k). |
 | Education era: Nov 2025 to now | 375 | 23.3M | 23.7k | 57 | Varsity guides, the study list, NSFAS, matric. January 2026 peak. |
 
-- **Follow rate:** 154.1k followers from 39.6M organic views since November 2024 is about **4 followers per 1,000 views**, assuming nearly all followers came after that. A TikTok Studio follower graph showing the October 2024 count would make it exact.
-- **Average pace since growth began:** about 6k followers a month. The sprint needs about 46k in the 21 days to 31 December.
+- **Follow rate (from TikTok Studio, last 365 days):** +89K followers from 31.9M views, so **3.4 followers per 1,000 organic views** (2.8 counting the AXE ad, which brought no followers). The follower count went from about 65K on 9 Dec 2025 to 154K. Details in `snapshots/2026-12-10-tiktok-studio.md`.
+- **Pace:** about 7.4K followers a month over the last year, in bursts: five videos (the varsity guide, NSFAS book allowance, the study list's return, its results videos and University life) drove most of it. Normal days bring 100–300. The sprint needs 2,200 a day; the best day of the year was about 5,700.
+- **Discovery:** 92.7% of views come from For You, 2.5% from search and 4.1% from your profile. Searchable captions and on-screen keywords are an untapped lever.
 - Makhadzi lit the fuse; education built the account. Since November 2025, Makhadzi and Venda videos get a median of 12.5k, about half the account's average.
 
 ## Sprint targets
