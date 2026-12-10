@@ -4,7 +4,8 @@ Run `python3 social/plan/schedule.py` to rebuild calendar.md and tracker.csv fro
 The same schedule is in the user's Google Calendar ("📱 POST 5–6pm · ..." events).
 
 Rules (decided with the user on 10 Dec 2026):
-- One TikTok a day, posted between 17:00 and 18:00. Instagram Reels gets the same video within the hour.
+- Two TikToks a day (growth sprint, decided 10 Dec): the tech series at 12:00-13:00 (MIDDAY) and the
+  main post at 17:00-18:00 (POSTS). Instagram Reels gets the same videos within the hour.
 - Long YouTube uploads go out at 15:00 on Sundays, so they never clash with the TikTok.
 - Ideas that don't fit go to BACKLOG. Use them to replace a weak idea or fill a gap.
 
@@ -77,6 +78,65 @@ POSTS = [
     ("2027-01-31", "STUDY", "Poverty Study List 2027: Vol. 4", "Vol. 4. The last one this month.", "Sunday"),
 ]
 
+# Second daily post, 12:00-13:00: the tech branch (added 10 Dec for the growth sprint).
+# Series: TECH PLUG (free skills, tools and resources), TECH JOBS EXPLAINED (one role per episode),
+# FOUNDER DIARIES (weekly day in the life). (date, series, title, hook, notes)
+MIDDAY_TIME = "12:00-13:00"
+MIDDAY = [
+    ("2026-12-11", "TECH PLUG", "Tech Plug #1: 5 free courses with certificates that look good on your CV", "These 5 courses are free. Your CV won't know that.", "Check each course is still free with a certificate"),
+    ("2026-12-12", "TECH PLUG", "AI reads your CV first: how to get past the robot", "Before a human reads your CV, a robot decides if they ever will.", "Sequel to Jobmas Day 1 (145k)"),
+    ("2026-12-13", "TECH JOBS EXPLAINED", "Tech Jobs Explained #1: what does a data analyst actually do?", "Everyone wants to be a data analyst. Nobody knows what they do all day.", ""),
+    ("2026-12-14", "TECH PLUG", "Get into tech without a degree: 3 free SA programmes", "No degree? These programmes train you for free.", "e.g. WeThinkCode_, ALX, CAPACITI. Check intake dates and costs first"),
+    ("2026-12-15", "TECH PLUG", "ChatGPT prompts that write a cover letter that doesn't sound like ChatGPT", "Recruiters can tell your cover letter was written by AI. Here's how to fix that.", ""),
+    ("2026-12-16", "FOUNDER DIARIES", "Founder Diaries #1: a day running a tech startup in Joburg", "I run a tech startup. Here's what a Wednesday looks like.", ""),
+    ("2026-12-17", "TECH PLUG", "Harvard's free coding course every student should take (CS50)", "Harvard has a coding course. It's free. You can do it from your phone.", "Check CS50's current certificate rules"),
+    ("2026-12-18", "TECH JOBS EXPLAINED", "Tech Jobs Explained #2: software developer vs software engineer", "Developer or engineer? It's not the same job.", ""),
+    ("2026-12-19", "TECH PLUG", "Build a portfolio website in one afternoon, for free", "No portfolio, no tech job. Let's build yours today.", ""),
+    ("2026-12-20", "TECH PLUG", "5 AI tools that save students hours (2027 edition)", "These 5 AI tools do in minutes what takes you hours.", "Callback to AI in University (43k)"),
+    ("2026-12-21", "FOUNDER DIARIES", "How I won a hackathon (and why you should enter one)", "I won a hackathon. Here's what nobody tells you.", ""),
+    ("2026-12-22", "TECH JOBS EXPLAINED", "Tech Jobs Explained #3: cybersecurity", "Hackers get paid to break in. Legally.", ""),
+    ("2026-12-23", "TECH PLUG", "LinkedIn for tech: 3 posts that make recruiters message you", "Post these 3 things and recruiters come to you.", ""),
+    ("2026-12-24", "FOUNDER DIARIES", "My tech setup on a student budget", "Everything I use to build, film and study, on a budget.", ""),
+    ("2026-12-25", "TECH PLUG", "Free tech skills to learn over the holidays", "You've got 3 weeks off. Learn one of these.", "Christmas: short"),
+    ("2026-12-26", "TECH JOBS EXPLAINED", "Tech Jobs Explained #4: UX/UI designer", "Every app you love was designed by someone. That could be you.", ""),
+    ("2026-12-27", "TECH PLUG", "Free certificates from Microsoft, Google and AWS worth your time", "Big tech is giving away training. Most of you don't know.", "Check which are free"),
+    ("2026-12-28", "TECH PLUG", "AI won't take your job. Someone using AI will.", "AI won't take your job. The person next to you using it will.", ""),
+    ("2026-12-29", "TECH JOBS EXPLAINED", "Tech Jobs Explained #5: cloud engineer", "Netflix doesn't run on Netflix's computers. Here's who keeps it up.", ""),
+    ("2026-12-30", "FOUNDER DIARIES", "Founder Diaries #2: planning 2027 for the startup", "Here's how I'm planning 2027. Steal it.", ""),
+    ("2026-12-31", "TECH PLUG", "My 2027 tech roadmap: learn with me", "In 2027 I'm learning one skill a month. Come with me.", "Series starter: monthly check-ins"),
+    ("2027-01-01", "TECH PLUG", "Learn to code in 2027: where to start (free)", "New year, new skill. Here's exactly where to start coding.", ""),
+    ("2027-01-02", "TECH JOBS EXPLAINED", "Tech Jobs Explained #6: data scientist vs data analyst", "Same data, different job, very different salary.", ""),
+    ("2027-01-03", "TECH PLUG", "Laptop for varsity and coding: what to buy on a budget", "Don't buy a laptop for varsity until you watch this.", "Callback to the iPad videos (87k, 199k)"),
+    ("2027-01-04", "TECH PLUG", "5 Excel skills that get graduates hired", "Every job ad says 'Excel'. These are the 5 they mean.", ""),
+    ("2027-01-05", "TECH JOBS EXPLAINED", "Tech Jobs Explained #7: IT support, the easiest door into tech", "The easiest way into tech isn't coding.", ""),
+    ("2027-01-06", "TECH PLUG", "AI tools for first years: study smarter, not harder", "First years: these AI tools are your unfair advantage.", ""),
+    ("2027-01-07", "TECH PLUG", "How to use ChatGPT for studying without cheating", "Use ChatGPT wrong and you fail. Use it right and you get distinctions.", ""),
+    ("2027-01-08", "TECH PLUG", "Tech internships and learnerships in SA: where to find them", "Tech companies pay you to learn. Here's where they post it.", "Check each source"),
+    ("2027-01-09", "FOUNDER DIARIES", "Founder Diaries #3: building in public", "This is what we're building this week.", ""),
+    ("2027-01-10", "TECH PLUG", "GitHub for beginners in 60 seconds", "Every tech recruiter will ask for your GitHub. Set it up in 60 seconds.", ""),
+    ("2027-01-11", "TECH JOBS EXPLAINED", "Tech Jobs Explained #8: product manager", "They don't code, they don't design, and they run the product.", ""),
+    ("2027-01-12", "VARSITY", "RESULTS ARE OUT: how to check yours in 2 minutes", "Results are out. Here's how to check yours right now.", "Results day: post at 12:00 sharp. Confirm channels on education.gov.za"),
+    ("2027-01-13", "TECH PLUG", "Want tech but bad at maths? Your options", "Bad at maths? You can still work in tech.", ""),
+    ("2027-01-14", "TECH PLUG", "Not going to varsity? 3 tech paths that don't need a degree", "No varsity this year? These 3 paths still pay.", ""),
+    ("2027-01-15", "TECH PLUG", "Free coding bootcamps in SA: 2027 intakes", "These bootcamps are free and opening now.", "Check intake dates"),
+    ("2027-01-16", "FOUNDER DIARIES", "How I'd learn to code if I started again", "If I started coding today, I'd do this.", ""),
+    ("2027-01-17", "TECH JOBS EXPLAINED", "Tech Jobs Explained #9: business analyst", "The job between the business and the tech team.", ""),
+    ("2027-01-18", "TECH PLUG", "Notion setup for first years (free template)", "Your whole semester in one free template.", "Link the template in bio"),
+    ("2027-01-19", "TECH PLUG", "5 free websites every student should know", "These 5 websites feel illegal to know.", ""),
+    ("2027-01-20", "TECH JOBS EXPLAINED", "Tech Jobs Explained #10: QA tester", "Paid to break apps before you do.", ""),
+    ("2027-01-21", "TECH PLUG", "AI for your CV: before and after", "Same person, same CV. One got interviews.", ""),
+    ("2027-01-22", "FOUNDER DIARIES", "Founder Diaries #4: a week in the startup", "Startup life, honestly.", ""),
+    ("2027-01-23", "TECH PLUG", "Choosing a degree if you want to work in tech", "Want tech? Your degree choice matters less than you think.", ""),
+    ("2027-01-24", "TECH JOBS EXPLAINED", "Tech Jobs Explained #11: DevOps engineer", "The job that keeps apps from crashing at midnight.", ""),
+    ("2027-01-25", "TECH PLUG", "Build an app with AI in a weekend (no experience)", "I built an app this weekend with AI. You can too.", ""),
+    ("2027-01-26", "TECH PLUG", "Remote tech jobs from SA: real or scam?", "Earn in dollars from Joburg? Here's how to spot the scams.", ""),
+    ("2027-01-27", "TECH JOBS EXPLAINED", "Tech Jobs Explained #12: data engineer", "Data scientists get the credit. Data engineers do the work.", ""),
+    ("2027-01-28", "FOUNDER DIARIES", "My first tech job: what nobody tells you", "My first tech job taught me what varsity didn't.", ""),
+    ("2027-01-29", "FOUNDER DIARIES", "Founder Diaries #5: month one of 2027", "One month into 2027. Here's the scoreboard.", ""),
+    ("2027-01-30", "TECH JOBS EXPLAINED", "Tech salaries in SA: what graduates actually earn", "What does a tech graduate earn in SA? Real numbers.", "Use a named salary survey; cite it on screen"),
+    ("2027-01-31", "TECH PLUG", "Tech recap: January's best tools and tips + vote on February's series", "Here's everything from January in 60 seconds.", "Vote: pin a comment"),
+]
+
 # Long YouTube uploads (Sundays 15:00): built from the best TikToks of the weeks before.
 YOUTUBE = [
     ("2026-12-20", "15:00", "Jobmas: the complete graduate job-hunt guide 2027 (CV, LinkedIn, interviews)"),
@@ -135,17 +195,19 @@ def main():
 
     with open(os.path.join(here, "calendar.md"), "w") as f:
         f.write("# Posting calendar, 10 Dec 2026 to 31 Jan 2027\n\n")
-        f.write("One TikTok a day, posted between 17:00 and 18:00 South African time. "
+        f.write("Two TikToks a day, South African time: the tech series at 12:00-13:00 and the main post at 17:00-18:00. "
                 "Post to TikTok first, then the same video to Instagram Reels within the hour.\n")
         f.write("Long YouTube uploads go out at 15:00 on Sundays. The same schedule is in your Google Calendar.\n")
         f.write("Generated by `schedule.py`; edit that file, not this one.\n")
+        both = sorted([(d, MIDDAY_TIME, p, t, h, n) for d, p, t, h, n in MIDDAY] +
+                      [(d, POST_TIME, p, t, h, n) for d, p, t, h, n in POSTS])
         month = None
-        for date, pillar, title, hook, notes in POSTS:
+        for date, time, pillar, title, hook, notes in both:
             if date[:7] != month:
                 month = date[:7]
                 f.write(f"\n## {'December 2026' if month == '2026-12' else 'January 2027'}\n\n")
-                f.write("| Date | Pillar | Video | Hook (first line) | Notes |\n|---|---|---|---|---|\n")
-            f.write(f"| {date} | {pillar} | {title} | {hook} | {notes} |\n")
+                f.write("| Date | Time | Pillar / series | Video | Hook (first line) | Notes |\n|---|---|---|---|---|---|\n")
+            f.write(f"| {date} | {time} | {pillar} | {title} | {hook} | {notes} |\n")
         f.write("\n## Long YouTube uploads\n\n| Date | Time | Video |\n|---|---|---|\n")
         for date, time, title in YOUTUBE:
             f.write(f"| {date} | {time} | {title} |\n")
@@ -161,10 +223,10 @@ def main():
         w = csv.writer(f)
         w.writerow(["date", "time", "pillar", "video", "posted", "views_24h", "views_7d", "avg_watch_s",
                     "watched_full_pct", "likes", "comments", "shares", "saves", "new_followers", "notes"])
-        for date, pillar, title, _, _ in POSTS:
-            w.writerow([date, POST_TIME, pillar, title] + [""] * 11)
+        for row in sorted([(d, MIDDAY_TIME, p, t) for d, p, t, _, _ in MIDDAY] + [(d, POST_TIME, p, t) for d, p, t, _, _ in POSTS]):
+            w.writerow(list(row) + [""] * 11)
 
-    print(f"{len(POSTS)} posts, {len(YOUTUBE)} YouTube uploads, {len(FILMING)} filming days, {len(BACKLOG)} backlog ideas")
+    print(f"{len(POSTS)} main posts, {len(MIDDAY)} midday posts, {len(YOUTUBE)} YouTube uploads, {len(FILMING)} filming days, {len(BACKLOG)} backlog ideas")
 
 
 if __name__ == "__main__":

@@ -10,6 +10,10 @@ Written 10 Dec 2026 from public data on all three accounts. Raw TikTok numbers a
 | **YouTube** @mulanga_mj | 15k | 37 long videos, typically 4–11k views, best 23k ("How To Make Money As A Student"). 81 Shorts that usually get 0.5–4k views, which is 10–50× less than the same idea on TikTok. |
 | **Instagram** @mulanga__mj | about 24k (from your TikTok bio) | Couldn't be read from here because Instagram blocks it. |
 
+## Sprint targets
+
+The user wants exponential growth: **200k by 31 Dec 2026 and 300k by 31 Jan 2027**, which is 1.3% more followers a day, compounding. The plan for it (two posts a day, the tech branch, series, follower-magnet ideas) is in the doc "Growth sprint: 200k by 31 December, 300k by 31 January". Each weekly report compares the real follower count with this curve.
+
 ## The decision: which account goes for 500k
 
 **TikTok is the 500k account.** It's 10× bigger than the others, it's where your ideas already go viral, and 500k is about 3.2× where you are now. To get there in 12 months, you need about **29k new followers a month**. Your current monthly growth is in TikTok Studio, and we need it to plan the timing (see the end).
@@ -80,7 +84,7 @@ Your audience watches full guides. Aim for **60–140-second** explainers in you
 
 ### 4. Timing
 
-**Decision (10 Dec 2026): one TikTok a day, posted between 17:00 and 18:00 South African time.** Instagram Reels gets the same video within the hour, and long YouTube uploads go out on Sundays at 15:00.
+**Decision (10 Dec 2026, growth sprint): two TikToks a day, South African time: the tech series at 12:00–13:00 and the main post at 17:00–18:00.** Lunchtime posts had a median of 31–36k views over the last 12 months. Instagram Reels gets the same videos within the hour, and long YouTube uploads go out on Sundays at 15:00.
 
 Post times are exact (TikTok records the second each video went live). Over the last 12 months:
 
@@ -92,7 +96,7 @@ Post times are exact (TikTok records the second each video went live). Over the 
 
 19:00 has a higher median, but the 17:00 and 18:00 slots hold more brand deals and vlogs, which pull their medians down, and they produced the two biggest organic videos of the year. With every post in one slot, the tracker gives a clean read: if posts sit below a 40k median by 10 January while the topics are right, test 19:00 for two weeks.
 
-- **Never more than one post a day.** On 3 Dec you posted four times; on 9 Dec, Jobmas Day 5 got 3k views squeezed between two other posts. Posts on the same day compete for the same followers.
+- **Never more than two posts a day, 5 hours apart.** On 3 Dec you posted four times; on 9 Dec, Jobmas Day 5 got 3k views squeezed between two other posts. Posts on the same day compete for the same followers.
 
 ### 5. Recent slowdown
 
@@ -100,7 +104,7 @@ Median views dropped to 12–22k from October to December, as you graduated and 
 
 ## The plan
 
-### Content mix (7 posts a week)
+### Content mix (14 posts a week: 7 main posts and 7 tech posts at lunchtime)
 
 | Pillar | Share | Why |
 |---|---|---|

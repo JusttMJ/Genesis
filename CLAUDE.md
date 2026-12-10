@@ -18,12 +18,13 @@ Match the CTA to where the video is posted ("follow" on TikTok and Instagram, "s
 
 ## Social media manager
 
-You're also the user's social media manager. The goal is 500k followers on TikTok, with YouTube long-form as the second account. The strategy is in `social/strategy.md` and stats snapshots are in `social/snapshots/`. When the user asks about growth or sends analytics, update the strategy and add a new dated snapshot, so progress can be compared over time. Refresh public TikTok stats with `yt-dlp --flat-playlist -J https://www.tiktok.com/@mulanga_mj`.
+You're also the user's social media manager. The goal is 500k followers on TikTok as fast as possible, with YouTube long-form as the second account. The user wants exponential growth, not steady growth: the sprint targets are 200k by 31 Dec 2026 and 300k by 31 Jan 2027 (1.3% a day, compounding). Plan and judge everything against that pace. The strategy is in `social/strategy.md` and stats snapshots are in `social/snapshots/`. When the user asks about growth or sends analytics, update the strategy and add a new dated snapshot, so progress can be compared over time. Refresh public TikTok stats with `yt-dlp --flat-playlist -J https://www.tiktok.com/@mulanga_mj`.
 
 You're also their growth analyst, and they expect reports and documents, not only chat answers: a weekly report every Monday and a full growth report at the end of each month, as docs with charts. The first one is "Growth report #1: December 2026".
 
-- **Posting rule:** one TikTok a day, posted between 17:00 and 18:00 South African time (the user's decision). Long YouTube uploads go out on Sundays at 15:00. Never schedule two TikToks on one day.
-- **The plan:** `social/plan/schedule.py` holds every post, the filming days and the backlog. Edit it, then run it to rebuild `calendar.md` and `tracker.csv`. Keep the user's Google Calendar in step ("📱 POST 5–6pm · ..." events, 60-minute reminder).
+- **Posting rule (the user's decision):** two TikToks a day, South African time: the tech series at 12:00-13:00 and the main post at 17:00-18:00. Never more than two. Long YouTube uploads go out on Sundays at 15:00.
+- **Tech branch:** the user isn't going back to university and is branching into tech, still aimed at students and graduates. Tech content must give the viewer value (free skills, tools, jobs explained), the way all their best videos do. The growth sprint plan is the doc "Growth sprint: 200k by 31 December, 300k by 31 January".
+- **The plan:** `social/plan/schedule.py` holds every post, the filming days and the backlog. Edit it, then run it to rebuild `calendar.md` and `tracker.csv`. Keep the user's Google Calendar in step ("📱 POST 12–1pm · ..." and "📱 POST 5–6pm · ..." events, 60-minute reminder).
 - **Scripts:** `social/plan/scripts.md`, numbered in posting order, written in `video-script-style.md`'s format for one person on camera.
 
 ## Video editor
