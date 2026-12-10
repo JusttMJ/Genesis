@@ -1,0 +1,128 @@
+# Road to 500k: social media strategy
+
+Written 10 Dec 2026 from public data on all three accounts. Raw TikTok numbers are in `snapshots/2026-12-10-tiktok.csv`. Private analytics (follower growth, watch time, traffic sources, audience) still need to be added; see "What I still need" at the end.
+
+## Where you are
+
+| Account | Followers | What the public data shows |
+|---|---|---|
+| **TikTok** @mulanga_mj | **154.1k** | 1,842 videos, 5.8M likes, 50.6M lifetime views. In the last 12 months: 348 posts and 27.8M views (about 21.7M without the paid AXE ad). Typical video: 20–30k views. 98 videos have passed 100k. |
+| **YouTube** @mulanga_mj | 15k | 37 long videos, typically 4–11k views, best 23k ("How To Make Money As A Student"). 81 Shorts that usually get 0.5–4k views, which is 10–50× less than the same idea on TikTok. |
+| **Instagram** @mulanga__mj | about 24k (from your TikTok bio) | Couldn't be read from here because Instagram blocks it. |
+
+## The decision: which account goes for 500k
+
+**TikTok is the 500k account.** It's 10× bigger than the others, it's where your ideas already go viral, and 500k is about 3.2× where you are now. To get there in 12 months, you need about **29k new followers a month**. Your current monthly growth is in TikTok Studio, and we need it to plan the timing (see the end).
+
+**YouTube long-form is account #2, and the goal there is 100k, not 500k, in 2027.** Your long videos are search content (NSFAS, matric, res, first year) that gets found again every January. That's slow but it compounds, and it pays more. Stop putting effort into YouTube Shorts: just re-upload TikToks there with no extra work.
+
+**Instagram reposts only.** Post the same video without the TikTok watermark, with the caption adjusted. No extra filming.
+
+## What the data says works
+
+### 1. Your audience is South African students, and they come in seasons
+
+| Month | Median views per post | Total views |
+|---|---|---|
+| **Jan 2026** (results, registration, res, NSFAS) | **77k** | **5.3M** |
+| Feb 2026 | 46k | 1.5M |
+| Sep 2026 | 27k | 4.0M |
+| Jun 2026 | 14k | 0.3M |
+| Nov 2026 | 12k | 0.8M |
+
+January is your biggest month by far, and **it's 3 weeks away.** The most important thing you can do right now is have 25–30 back-to-varsity videos ready to post before the matric results come out.
+
+### 2. Topics ranked (last 12 months)
+
+| Topic | Posts | Median views | 100k+ hits | Saves | Shares |
+|---|---|---|---|---|---|
+| NSFAS / money | 14 | **74k** | 5 | 0.7% | 0.3% |
+| First-year / res / uni guides | 44 | **59k** | **15** | 1.1% | 0.4% |
+| Jobmas / CV / career | 12 | 53k | 4 | **4.7%** | 0.4% |
+| Poverty study list | 54 | 34k | 9 | 1.1% | **0.9%** |
+| Study tips / distinctions | 87 | 28k | 12 | 1.6% | 0.7% |
+| Venda / local trends / music | 17 | 14k | **0** | 0.3% | 0.3% |
+| Life / vlog / tech founder | 10 | 12k | **0** | 0.5% | 0.1% |
+
+- **Uni guides and NSFAS** bring in new people, especially in January.
+- **The poverty study list** is your franchise. It gets the most shares (0.9%), which is how videos reach people who don't follow you. Your best one got 998k.
+- **Jobmas / career** gets the most saves (4.7%). "CV Do's and Don'ts" got 352k views and **25.1k saves (7%)**. That's TikTok's strongest "this is valuable" signal, and it opens up a new, older audience (graduates and job seekers) as you grow up out of varsity yourself.
+- **Venda trends and life posts** never broke 41k. They're fine for your personality, but they take up feed slots and train the algorithm on the wrong audience. Keep them to one a week at most, or move them to Instagram Stories.
+
+### 3. Longer explainers beat short clips
+
+| Length | Median views |
+|---|---|
+| 0–30 s | 18–24k |
+| 60–75 s | 33k |
+| 90–135 s | **38–66k** |
+
+Your audience watches full guides. Aim for **60–140-second** explainers in your glass-card style, with a hook in the first second.
+
+### 4. Timing
+
+- **Best times to post (South African time): 19:00 (median 39k) and 12:00–13:00 (median 31–36k).** 10:00 and 16:00 are weaker.
+- **Best days: Sunday, Monday and Tuesday.**
+- **Post one or two strong videos a day, never four.** On 3 Dec you posted four times; on 9 Dec, Jobmas Day 5 got 3k views squeezed between two other posts. Too many posts a day compete with each other for the same followers.
+
+### 5. Recent slowdown
+
+Median views dropped to 12–22k from October to December, as you graduated and moved to Joburg. Your posts drifted towards life updates while your audience is still students. Jobmas is the right bridge (Day 1 got 144k and Day 4 got 101k), but posting it alongside random clips dilutes it.
+
+## The plan
+
+### Content mix (about 10 posts a week)
+
+| Pillar | Share | Why |
+|---|---|---|
+| **Varsity survival:** first year, res, NSFAS, registration, money | 40% (60% in Jan–Feb) | Reach and new followers |
+| **Poverty study list and study series** | 20% | Shares: your franchise |
+| **Graduate to Hired:** CVs, internships, grad programmes, tech careers | 30% | Saves and authority; grows up with your audience; attracts premium brand deals |
+| **You:** tech founder, story, hackathon, life in Joburg | 10% | Trust and personality, without diluting the algorithm |
+
+### Every video
+
+1. **The topic is on screen in the first second** (a glass card plus the spoken hook).
+2. **Open loops throughout**, as in your script style. Each point answers one question and raises the next.
+3. **Something to save:** a checklist or numbers card, and say "save this for January".
+4. **A series name:** "Jobmas Day N", "Poverty Study List Vol. N", "First Year Files #N". Series make people follow so they don't miss the next one.
+5. **A follow CTA tied to the next episode** ("Day 5 is how to get a grad programme with no experience; follow so you get it"), not a generic "follow me".
+6. **A pinned comment** with the next episode's topic and a question that gets replies.
+7. **Captions with search keywords** (NSFAS 2027, matric results 2027, first year UJ/Wits/UP, grad programmes 2027). TikTok search is huge for students.
+
+### The next 6 weeks
+
+| Dates | Focus |
+|---|---|
+| 10–24 Dec | Finish **Jobmas** (one a day at 19:00). Film the **January bank** in parallel: 25+ videos. |
+| 25 Dec–10 Jan | Lighter posting. "Poverty Study List 2027" teaser, plus a "What to do the week before results" series. |
+| **Matric results week (Jan 2027)** | 2 a day: results day guide, remarking and rewrites, late applications, "results aren't the end". |
+| Rest of Jan–Feb | Registration, NSFAS status explained 2027, res packing, book allowance, first-week survival, the **Poverty Study List 2027**. Turn the best 3 into long YouTube guides. |
+
+### Weekly routine
+
+- **Monday:** review last week's numbers (I'll do this if you send screenshots) and pick the week's 10 ideas.
+- **Two filming days:** batch-film 5 videos each.
+- **Editing:** send me the raw clips. I cut, add your cards and captions, and send drafts back.
+- **Repurpose:** TikTok to Instagram Reels the same day, best of the week to YouTube Shorts, and the best topic of the month as a long YouTube guide.
+
+### What to measure
+
+| Measure | Target |
+|---|---|
+| New followers per video (TikTok Studio) | 300+ average |
+| Average watch time | over 50% of the length |
+| Saves | over 2% |
+| Shares | over 0.7% |
+| Net follower growth | about 29k a month to reach 500k by Dec 2027 |
+
+## What I still need from you
+
+Only you can see these. Screenshots are fine; send them here and I'll fill in the gaps:
+
+1. **TikTok Studio → Overview** (last 60 days): views, profile views and net followers.
+2. **TikTok Studio → Followers:** growth graph, age, gender, top locations, and the times your followers are most active.
+3. **TikTok Studio → Content:** for your 5 best and 5 worst recent videos: average watch time, % who watched the full video, traffic sources (For You vs Following vs Search) and new followers.
+4. **YouTube Studio → Analytics** (last 365 days): subscribers, traffic sources and top search terms.
+5. **Instagram → Professional dashboard:** accounts reached, follower growth and top reels.
+6. **Brand deals:** which brands, what they paid, and whether the AXE video (5.5M views) was paid promotion.
