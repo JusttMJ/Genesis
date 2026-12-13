@@ -184,3 +184,7 @@ Studied from every TikTok over 250k views in the last 12 months and the TikTok S
 3. **Season multiplies everything.** January (results, registration, NSFAS) turns a hit into weeks of growth. December (Jobmas) and July (results) are the next best.
 
 **Burst mode (the rule from now on):** when a post passes 50k views in its first 24 hours, or 2% of viewers save it, both slots post sequels on that exact topic for the next 72 hours: Part 2, replies to its top comments, "you asked for this". Pin a comment pointing to the next part. Every planned big swing gets Parts 2 and 3 filmed in the same session, ready to post.
+
+## Borrow formats that already won (outlier hunting)
+
+Each week, rank recent videos from 10–20 accounts in your niche (SA student, varsity, career and tech creators) plus the niche next door, by how far each beat its own creator's median: `python3 tools/outliers.py <handles> --days 7`. Never sort by raw views. A format is real when several unrelated creators land outliers with it. Take the format, never the video, and only if you can film it this week with what you have. Pick three at most, and turn your own outliers into new versions, never re-posts.
