@@ -188,3 +188,7 @@ Studied from every TikTok over 250k views in the last 12 months and the TikTok S
 ## Borrow formats that already won (outlier hunting)
 
 Each week, rank recent videos from 10–20 accounts in your niche (SA student, varsity, career and tech creators) plus the niche next door, by how far each beat its own creator's median: `python3 tools/outliers.py <handles> --days 7`. Never sort by raw views. A format is real when several unrelated creators land outliers with it. Take the format, never the video, and only if you can film it this week with what you have. Pick three at most, and turn your own outliers into new versions, never re-posts.
+
+### Outlier report #1 (13 Dec 2026)
+
+Doc: "Outlier report #1: 13 December 2026". Formats that won for several unrelated creators: "you're doing it wrong" + a named list, bad-results rescue, money reveals, relatable POV (only with value inside). Picks: Script 11 (14 Dec, 12pm), Script 05's new POV opening (14 Dec, 5pm), Script 12 (28 Dec). Your week: double down on CV and Jobmas (5–26× your median), change the hook on useful posts that started weak, and keep Venda, December-mood, teaser and brand posts out of the two main slots (0.3–0.9% saves).

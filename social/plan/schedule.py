@@ -25,7 +25,7 @@ POSTS = [
     ("2026-12-11", "CAREER", "Jobmas Day 7: 'Tell me about yourself' in 45 seconds", "Most people fail the interview in the first question.", "Script 02"),
     ("2026-12-12", "CAREER", "Jobmas Day 8: Where internships actually get posted", "The internship you're waiting for was posted 3 weeks ago.", "Script 03"),
     ("2026-12-13", "VARSITY", "Matric results in 30 days: do these 3 things now", "Matric results come out in 30 days. Most of you are not ready.", "Script 04. Sunday"),
-    ("2026-12-14", "CAREER", "Jobmas Day 9: What's inside online assessments", "You passed the CV. Now a test decides if a human ever sees you.", "Script 05"),
+    ("2026-12-14", "CAREER", "Jobmas Day 9: What's inside online assessments", "POV: you finally hear back from a grad programme... and it's a timed online test.", "Script 05. Wide-lane POV opening; comment word TEST"),
     ("2026-12-15", "CAREER", "Jobmas Day 10: Stop saying 'I'm a perfectionist'", "'What's your biggest weakness?' and you said perfectionist. Eish.", "Script 06"),
     ("2026-12-16", "CAREER", "Jobmas Day 11: Video interviews: you're looking at the wrong thing", "In a video interview, you're looking at the wrong thing.", "Script 07. Public holiday"),
     ("2026-12-17", "STUDY", "Should the Poverty Study List come back for 2027?", "I need a vote. This decides January.", "Script 08. Pin a comment asking for votes"),
@@ -40,7 +40,7 @@ POSTS = [
     ("2026-12-25", "YOU", "Christmas at home", "Christmas in Venda hits different.", "Short and personal. Film on the day"),
     ("2026-12-26", "YOU", "My 2026 in 60 seconds", "This year I graduated, moved provinces and won a hackathon.", "Story with open loops"),
     ("2026-12-27", "VARSITY", "Bachelor vs diploma vs higher certificate pass", "Your matric certificate says 'pass'. But which one?", "Sunday"),
-    ("2026-12-28", "VARSITY", "Didn't pass, or missed the pass you needed? All your options", "Your results aren't out yet. But just in case, here's plan B.", ""),
+    ("2026-12-28", "VARSITY", "Bad matric results? You can still get in (6 ways)", "Scared your matric results won't be enough? You can still get in.", "Script 12. Rescue format; comment word COURSE"),
     ("2026-12-29", "VARSITY", "Remark vs recheck vs viewing your script", "If your mark looks wrong, you have three options.", ""),
     ("2026-12-30", "VARSITY", "Choosing a degree: the question nobody asks", "Everyone asks what you want to study. Wrong question.", ""),
     ("2026-12-31", "STUDY", "Student new year resolutions that actually work", "Your 2026 resolutions failed. Here's why.", ""),
@@ -87,7 +87,7 @@ MIDDAY = [
     ("2026-12-11", "TECH PLUG", "Tech Plug #1: 5 free courses with certificates that look good on your CV", "These 5 courses are free. Your CV won't know that.", "Check each course is still free with a certificate"),
     ("2026-12-12", "TECH PLUG", "AI reads your CV first: how to get past the robot", "Before a human reads your CV, a robot decides if they ever will.", "Sequel to Jobmas Day 1 (145k)"),
     ("2026-12-13", "TECH JOBS EXPLAINED", "Tech Jobs Explained #1: what does a data analyst actually do?", "Everyone wants to be a data analyst. Nobody knows what they do all day.", ""),
-    ("2026-12-14", "TECH PLUG", "Get into tech without a degree: 3 free SA programmes", "No degree? These programmes train you for free.", "e.g. WeThinkCode_, ALX, CAPACITI. Check intake dates and costs first"),
+    ("2026-12-14", "TECH PLUG", "You're learning to code the wrong way: 4 free sites that teach it as a game", "You're learning to code the wrong way.", "Script 11. Comment word CODE; film Parts 2-3 same day"),
     ("2026-12-15", "TECH PLUG", "ChatGPT prompts that write a cover letter that doesn't sound like ChatGPT", "Recruiters can tell your cover letter was written by AI. Here's how to fix that.", ""),
     ("2026-12-16", "FOUNDER DIARIES", "Founder Diaries #1: a day running a tech startup in Joburg", "I run a tech startup. Here's what a Wednesday looks like.", ""),
     ("2026-12-17", "TECH PLUG", "Harvard's free coding course every student should take (CS50)", "Harvard has a coding course. It's free. You can do it from your phone.", "Check CS50's current certificate rules"),
@@ -162,6 +162,7 @@ FILMING = [
 # Ideas dropped from the calendar when it moved to one post a day. Swap one in when an idea
 # feels weak, or when a topic is trending. (pillar, title, hook)
 BACKLOG = [
+    ("TECH PLUG", "Get into tech without a degree: 3 free SA programmes", "No degree? These programmes train you for free."),
     ("CAREER", "Rejected? Do this within 24 hours", "The rejection email is not the end. It's a door."),
     ("CAREER", "No reply after 2 weeks? The polite nudge", "Two weeks, no reply. Do you wait or do you nudge?"),
     ("CAREER", "Your first 90 days at a new job", "Getting the job is level one. Here's level two."),

@@ -1,6 +1,8 @@
-# Scripts 01–10 (posts 10–19 Dec 2026)
+# Scripts
 
-Written in the formula from `video-script-style.md`, adapted for filming alone, and edited in `style.md`. Every post goes out at 17:00–18:00.
+Written in the formula from `video-script-style.md`, adapted for filming alone, and edited in `style.md`. Main posts go out at 17:00–18:00 and the tech series at 12:00–13:00; each script says which.
+
+**Openings to test:** scripts from 11 on (and Script 05) have two openings. Film both, about 5 seconds each. I post A; if it's under 10k views after 24 hours, B goes out later as a new version.
 
 **How to film them**
 - Phone at eye level, natural light, you talking straight to the lens. One take per row is fine: I cut the gaps.
@@ -213,6 +215,8 @@ Written in the formula from `video-script-style.md`, adapted for filming alone, 
 
 **Post:** Mon 14 Dec · **Pillar:** CAREER · **Length:** about 65 s
 
+**Openings to test:** A: "POV: you finally hear back from a grad programme… and it's a timed online test." (relatable, from Outlier report #1) · B: "You passed the CV. Now a test decides if a human ever sees you."
+
 **Concept:** after the CV, many grad programmes send a timed online test. People fail because it's their first time seeing one. **Named answer:** "Practice beats IQ."
 
 **Loop chain:**
@@ -224,7 +228,8 @@ Written in the formula from `video-script-style.md`, adapted for filming alone, 
 
 | Time | Who | Line | Visual |
 |---|---|---|---|
-| 0.0 | You | You passed / the **CV.** / Now a **test** / decides if a human / ever **sees** you. | Card: "• JOBMAS · DAY 9", green laptop chip, headline "The *test* after the CV." |
+| 0.0 | Text | POV: you finally hear back / from a **grad programme…** | Full-screen you, smiling at your phone. Text on screen only (wide-lane opening) |
+| 2.0 | You | …and it's a **timed** / **online test.** / Now a test decides / if a human / ever **sees** you. | Face drops. Card: "• JOBMAS · DAY 9", green laptop chip, headline "The *test* after the CV." |
 | 4.5 | Text | What test?? | Bubble |
 | 5.0 | You | The **online assessment.** / Lots of / grad programmes / send it / **right after** you apply. | Mock email: "Next step: complete your online assessment within 5 days" |
 | 10.0 | You | And most people / fail it / because it's / their **first time** / seeing one. | Stamp: "FIRST TIME." |
@@ -247,7 +252,8 @@ Written in the formula from `video-script-style.md`, adapted for filming alone, 
 
 **Post kit**
 - **Caption:** Jobmas Day 9: what's inside graduate online assessments, and how to pass them 🧠 #jobmas #aptitudetest #graduateprogramme2027 #southafrica #jobsearch
-- **Pinned comment:** "Which section scares you most: numbers, words or patterns? 👇🏾"
+- **Pinned comment:** "Comment TEST and I'll post one practice question of each type 👇🏾 Which section scares you most?"
+- **Comment word:** TEST. Reward: a reply video with one practice question of each type (numbers, words, patterns, scenarios).
 
 ---
 
@@ -447,3 +453,100 @@ Written in the formula from `video-script-style.md`, adapted for filming alone, 
 **Post kit**
 - **Caption:** Jobmas Day 13: tech grads, your GitHub is your CV. 4 fixes before you apply 💻 #jobmas #techjobs #github #softwaredeveloper #southafrica
 - **Pinned comment:** "Drop your GitHub 👇🏾 I'll review a few on my story this week."
+
+---
+
+## Script 11 · Tech Plug: You're learning to code the wrong way
+
+**Post:** Mon 14 Dec, 12:00–13:00 · **Pillar:** TECH PLUG · **Length:** about 55 s · **Lane:** niche (from Outlier report #1: the "you're doing it wrong" + named list format)
+
+**Openings to test:** A: "You're learning to code the wrong way." · B: "Stop watching coding tutorials. Play these instead."
+
+**Concept:** most beginners watch hours of tutorials, then freeze at a blank screen. Sites that make you type the code to win teach faster. **Named answer:** "Play, don't watch."
+
+**Loop chain:**
+1. Why am I learning wrong?
+2. What's the right way? (play)
+3. Which sites? (four, each one raises the next)
+4. I don't know SQL yet? (start with SQLBolt)
+5. Why did you stay to number four? (that's the point)
+6. Where do I start? (comment CODE)
+
+**Before filming:** open each site on your phone and screen-record 5–8 seconds of it: SQL Murder Mystery (mystery.knightlab.com), SQLBolt (sqlbolt.com), Codédex (codedex.io), CodeCombat (codecombat.com). All four loaded on 13 December. Codédex and CodeCombat have paid extras, so the line says "free to start", never "completely free".
+
+| Time | Who | Line | Visual |
+|---|---|---|---|
+| 0.0 | You | You're learning / to code / the **wrong** way. | Card: "• TECH PLUG", purple code chip, headline "You're learning code the *wrong* way." |
+| 2.5 | Text | What's the right way?? | Bubble |
+| 3.0 | You | **Play,** / don't **watch.** | Stamp: "PLAY." |
+| 4.5 | Text | What does that mean? | Bubble |
+| 5.0 | You | You watch / a 3-hour **tutorial**, / nod along, / open a **blank** screen / and **freeze.** | Mock video progress bar "3:00:00", then an empty code editor. Stamp: "FROZEN." |
+| 11.0 | You | These sites / make you **type** the code / to win. / Like a **game.** / All four / are **free** to start. | Tag row: four site chips |
+| 16.5 | Text | Show me | Bubble |
+| 17.0 | You | One: / **SQL Murder Mystery.** / There's been / a **murder.** / You find the killer / by writing **SQL.** | Card with crime-tape chip + your screen recording |
+| 23.0 | You | And SQL / is what **data analysts** / use **every day.** | Pill: "Data analyst skill" |
+| 26.0 | Text | But I don't know SQL 😭 | Bubble |
+| 26.5 | You | Then start / with two: / **SQLBolt.** / Short lessons, / you type the answer / **in your browser.** | Card + screen recording |
+| 32.0 | You | Three: / **Codédex.** / Python, / with **levels** / and **XP**, / like a game. | Card + screen recording, XP bar chip |
+| 37.0 | You | Four: / **CodeCombat.** / Your character / only **moves** / if your code / **works.** | Card + screen recording |
+| 42.0 | Text | Wait, I stayed for all four 👀 | Bubble |
+| 42.5 | You | See? / You stayed / for **number four.** / Games do that. / Tutorials **don't.** | Stamp: "PLAY, DON'T WATCH." |
+| 47.0 | You | Comment **CODE** / and I'll post / a free / **4-week** starter plan. / **Follow** / for more / free **tech.** | Comment chip "CODE", then the follow card |
+
+**Words:** about 150 · **Runtime:** about 55 s
+
+**Post kit**
+- **Caption:** Stop watching, start playing: 4 sites that teach code like a game 🎮 #learntocode #sql #python #techtok #southafrica
+- **Pinned comment:** "Comment CODE for the free 4-week starter plan 👇🏾 Which one are you trying first?"
+- **Comment word:** CODE. Reward: Part 2, a reply video with the plan (week 1 SQLBolt, week 2 SQL Murder Mystery, week 3 Codédex Python, week 4 CodeCombat). On Instagram, FewChat DMs the four links once it's set up.
+
+**Film Parts 2 and 3 on the same day** (they're ready if this bursts):
+- **Part 2 · The 4-week plan:** reply to the best CODE comment. One week per site, 15 minutes a day.
+- **Part 3 · I tried SQL Murder Mystery:** screen-record yourself solving the first steps. Hook: "I tried to solve a murder with code. Here's how far I got."
+
+---
+
+## Script 12 · Bad matric results? You can still get in
+
+**Post:** Mon 28 Dec, 17:00–18:00 · **Pillar:** VARSITY · **Length:** about 60 s · **Lane:** niche (from Outlier report #1: the bad-results rescue format). Replaces the hook of "Didn't pass, or missed the pass you needed? All your options"; the topic is the same.
+
+**Openings to test:** A: "Scared your matric results won't be enough? You can still get in." · B: "Bad matric results don't end your varsity plans. Here's every way in."
+
+**Concept:** results aren't out yet, so this is plan B before results day. Every student who is scared needs to know there are six ways in. **Named answer:** "There's always a way in."
+
+**Loop chain:**
+1. How can I still get in?
+2. What are the ways? (six, counted down)
+3. And if my APS is too low? (extended programme, higher certificate)
+4. So it's not over? (no: plan B before results day)
+5. What's my way in? (comment your course)
+
+**Before filming:** the Department of Basic Education sets the dates for remarks, rechecks and the Second Chance Matric Programme each year, and the Central Applications Clearing House (CACH) opens after results. Check the 2026 dates when they're announced and put them in the pinned comment, not the video, so the video stays true.
+
+| Time | Who | Line | Visual |
+|---|---|---|---|
+| 0.0 | You | Scared your / matric results / won't be **enough?** / You can still / get **in.** | Card: "• RESULTS SEASON", green graduation-cap chip, headline "There's always a *way in*." |
+| 4.0 | Text | How?? | Bubble |
+| 4.5 | You | There's **always** / a way in. / Here are **six.** | Checklist card, six empty rows |
+| 7.0 | You | One: / failed a **subject?** / Rewrite it / for **free** / with the / **Second Chance** / Matric Programme. | ✓ Second Chance Matric Programme |
+| 13.0 | You | Two: / mark looks **wrong?** / Ask for a **remark** / or a **recheck.** / I explain both / **tomorrow.** | ✓ Remark or recheck. Chip: "Tomorrow" |
+| 18.0 | Text | And if my APS is too low? | Bubble |
+| 18.5 | You | Three: / an **extended** programme. / Same degree, / one **extra year,** / often a / **lower APS.** | ✓ Extended programme |
+| 24.0 | You | Four: / a **higher certificate.** / Pass it well / and you can often / **move** / into a degree. | ✓ Higher certificate, arrow to "Degree" |
+| 30.0 | You | Five: / a **TVET** college. / Practical, / cheaper, / and **NSFAS** / covers it. | ✓ TVET college |
+| 35.0 | You | Six: / **CACH.** / After results, / it matches you / to colleges and unis / with **space left.** | ✓ CACH. Mock screen: "Space available" |
+| 41.0 | Text | Wait, so it's not over? | Bubble |
+| 41.5 | You | It's **not** over. / You just need / **plan B** ready / **before** results day. | Stamp: "PLAN B." |
+| 46.0 | You | **Save** this / for results day. / **Send** it / to someone / who's **stressing.** | Save and send icons pop |
+| 50.0 | You | Comment / the **course** you want / and I'll reply / with your **way in.** / **Follow.** | Comment chip "COURSE", then the follow card |
+
+**Words:** about 160 · **Runtime:** about 60 s
+
+**Post kit**
+- **Caption:** Scared of your matric results? 6 ways you can still get in 🎓 Save this for results day. #matric2026 #matricresults #varsity #nsfas #southafrica
+- **Pinned comment:** "Comment the course you want 👇🏾 I'll reply with your way in. (Dates for remarks and CACH go here once they're announced.)"
+- **Comment word:** COURSE. Reward: reply videos with the route into that course.
+
+**Film Parts 2 and 3 on the same day:**
+- **Part 2 · Results week: "Comment your APS, I'll tell you your options."** Post on results day. Every comment can become a reply video, so the sequels never run out.
+- **Part 3 · Replies to COURSE comments:** three of the most common courses, one reply video each.
