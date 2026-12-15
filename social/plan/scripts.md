@@ -627,7 +627,7 @@ What is it? It's the language of business. You buy a R30 kota. Someone records t
 
 But here's the catch nobody tells you. The degree is 3 years. Becoming a CA is about 7. 3 years of degree, 1 year of CTA, that's like honours, then about 3 years of articles, plus two board exams. And remember Day 2? I said feel sorry for BSc people. Accounting people? Feel sorry for 7 years.
 
-So why do people do it? Because CA is a title that opens every door. Auditor, tax consultant, financial manager, and one day, CFO, the person who controls the company's money. And companies fight over CAs.
+So why do people do it? Because CA is a title that opens every door. Auditor, tax consultant, financial manager, and one day, CFO, the person who controls the company's money.
 
 Don't want 7 years? There are shorter routes: professional accountant, management accounting or tax. Still accounting, still good money.
 
