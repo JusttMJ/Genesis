@@ -607,3 +607,30 @@ Written in the formula from `video-script-style.md`, adapted for filming alone, 
 - **Pinned comment:** "Comment the degree you want next 👇🏾 Accountants in the comments: what did nobody tell you?"
 - **Comment word:** DEGREE. Reward: the most-asked degrees become Days 8–10.
 - **Paste only the TikTok caption.** No "Title:", "Description:" or #shorts (that's for the YouTube Short).
+
+### Script 13, version 2 (replaces the table above): with salaries
+
+The user's notes: version 1 was too bare, with no money hooks like Day 2's salary line. Version 2 uses the numbers below.
+
+- Trainee (articles) pay: advertised R11k–R17k a month, e.g. R16,000 a month with a completed degree ([Careers24](https://www.careers24.com/jobs/adverts/2326020-2-x-saica-trainee-accountants-pretoria-east), [Careers24](https://careers24.com/jobs/adverts/2240222-saica-trainee-pretoria)).
+- Newly qualified CA(SA): about R50,000 a month (R600k a year) with 0–2 years' experience, Robert Walters 2025 survey ([BusinessTech](https://businesstech.co.za/news/wealth/809351/19-entry-level-jobs-in-south-africa-that-pay-over-r400000/)); an advert shows R45k part-qualified to R55k CA(SA) ([Careers24](https://www.careers24.com/jobs/adverts/2332573-chartered-accountant-ca-fn25-pretoria)).
+
+Lines:
+
+While you train to be a CA, you'll earn about R15,000 a month. The day you qualify? Around R50,000. Same person. Same desk. Triple the money.
+
+Welcome to Day 3 of explaining degrees, so you don't pick the wrong degree and start over without funding. Send this to your little brother, let's go.
+
+Today: BCom Accounting. Some places call it BAcc or Accounting Sciences. And if you want to be a CA, make sure it says CA stream.
+
+What is it? It's the language of business. You buy a R30 kota. Someone records that sale. Someone checks the books add up. Someone works out the tax for SARS. And someone audits the whole thing. All of them: accountants.
+
+But here's the catch nobody tells you. The degree is 3 years. Becoming a CA is about 7. 3 years of degree, 1 year of CTA, that's like honours, then about 3 years of articles, plus two board exams. And remember Day 2? I said feel sorry for BSc people. Accounting people? Feel sorry for 7 years.
+
+So why do people do it? Because CA is a title that opens every door. Auditor, tax consultant, financial manager, and one day, CFO, the person who controls the company's money. And companies fight over CAs.
+
+Don't want 7 years? There are shorter routes: professional accountant, management accounting or tax. Still accounting, still good money.
+
+One thing: you need real Maths, not Maths Lit. Check your uni's requirements.
+
+Comment the degree you want next. Tomorrow, Day 4: Data Science, the degree behind AI. Follow so you don't miss it.
