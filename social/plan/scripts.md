@@ -550,3 +550,60 @@ Written in the formula from `video-script-style.md`, adapted for filming alone, 
 **Film Parts 2 and 3 on the same day:**
 - **Part 2 · Results week: "Comment your APS, I'll tell you your options."** Post on results day. Every comment can become a reply video, so the sequels never run out.
 - **Part 3 · Replies to COURSE comments:** three of the most common courses, one reply video each.
+
+---
+
+## Script 13 · Degrees Explained Day 3: BCom Accounting
+
+**Post:** Tue 15 Dec, 17:00–18:00 · **Series:** Degrees Explained (burst mode) · **Length:** about 65 s, like Days 1 and 2 (64 s and 80 s)
+
+**Why BCom Accounting:** Day 2 ends with "The next degree we're going to cover is BCom Accounting", so viewers are waiting for it. BSc IT moves to Day 5.
+
+**Kept from your series:** a surprising-number hook (Day 2 opened with the salary), your intro line ("so you don't choose the wrong qualification… send this to your little brother"), an everyday example like Day 1's McDonald's screens, a callback to Day 2's "feel sorry for BSc people", the jobs it leads to, and a tease of the next degree.
+
+**Named answer:** "The language of business."
+
+**Openings to test:** A: "This degree takes 3 years. Becoming a CA takes about 7." · B: "Accountants, don't watch this. Everyone else: here's what you're signing up for."
+
+**Loop chain:**
+1. Why does a 3-year degree take 7 years?
+2. What is BCom Accounting? (the language of business)
+3. What does that mean? (the R30 kota, followed all the way to an audit)
+4. So why 7 years? (the CA route)
+5. Is it worth it? (the jobs)
+6. What if I don't want 7 years? (shorter routes)
+7. What's next? (Day 4: Data Science)
+
+**Before filming:** the CA route needs a degree in a SAICA-accredited CA stream, and entry rules (Maths marks, APS) differ by university. The video tells people to check; don't add numbers on camera.
+
+| Time | Who | Line | Visual |
+|---|---|---|---|
+| 0.0 | You | This degree / takes **3 years.** / Becoming a **CA** / takes about **7.** | Card: "• DEGREES EXPLAINED · DAY 3", green calculator chip, headline "BCom *Accounting*." Big counter ticks 3 → 7 |
+| 3.5 | Text | 7 YEARS?? 😭 | Bubble |
+| 4.0 | You | Welcome to **Day 3** / of explaining degrees, / so you don't pick / the **wrong one** / and start over / **without funding.** / Send this / to your **little brother.** | Series intro card (same as Days 1–2) |
+| 11.0 | You | Today: / **BCom Accounting.** / Some places / call it **BAcc** / or Accounting **Sciences.** | Tag row: BCom Accounting · BAcc · Accounting Sciences |
+| 15.0 | Text | Ok but what is it? | Bubble |
+| 15.5 | You | The **language** / of **business.** | Stamp: "THE LANGUAGE OF BUSINESS." |
+| 17.5 | Text | What does that mean? | Bubble |
+| 18.0 | You | You buy / a **R30 kota.** / Someone **records** / that sale. | Line-art timeline starts: kota icon, "SALE" |
+| 21.0 | You | Someone checks / the shop's **books** / add up. | Ledger icon, "BOOKS" |
+| 23.5 | You | Someone works out / the **tax** / for **SARS.** | Tax form icon, "SARS" |
+| 26.0 | You | And someone **audits** / the whole thing. / **All** of them: / **accountants.** | Magnifier icon, "AUDIT". Then all four light up |
+| 30.0 | Text | So why 7 years? | Bubble |
+| 30.5 | You | Because **CA** / is the top level. / **3 years:** / the degree. / **1 year:** / CTA, / like honours. | Progress bar fills: "Degree 3" + "CTA 1" |
+| 36.0 | You | Then about **3 years** / of **articles:** / you **work** / and **train** / at a firm. / Plus **two** / board exams. | Bar fills: "Articles 3". Two exam chips: ITC · APC |
+| 42.0 | You | Day 2, / I said / feel sorry / for **BSc** people. / Accounting people? / Feel sorry / for **7 years.** | Full-screen you (comedy beat). Stamp: "7 YEARS." |
+| 47.0 | Text | Is it worth it though? | Bubble |
+| 47.5 | You | CAs become / **auditors**, / **tax** consultants, / financial **managers**, / even **CFOs.** / That title / opens **doors.** | Pills build: Auditor · Tax · Financial manager · CFO |
+| 53.5 | Text | And if I don't want 7 years? | Bubble |
+| 54.0 | You | Then **shorter** routes: / professional accountant, / **management** accounting / or **tax.** / Still **accounting.** | Pills: SAIPA · CIMA · Tax |
+| 59.0 | You | You'll need / **real Maths**, / not Maths Lit. / Check your **uni's** / requirements. | Card: "Maths ✓ · Maths Lit ✗ · Check your uni" |
+| 62.0 | You | Comment the **degree** / you want **next.** / Tomorrow at 12: / Day 4, / **Data Science.** / **Follow** / so you don't **miss** it. | Comment chip "DEGREE", then the follow card (@mulanga_mj), "Tomorrow: *Day 4.*" |
+
+**Words:** about 190 · **Runtime:** about 65 s
+
+**Post kit**
+- **Caption:** Don't pick your degree blind 🎓 Day 3: BCom Accounting. 3 years for the degree, about 7 to become a CA. Day 4: Data Science 👀 #degreesexplained #bcomaccounting #charteredaccountant #matric2026 #university
+- **Pinned comment:** "Comment the degree you want next 👇🏾 Accountants in the comments: what did nobody tell you?"
+- **Comment word:** DEGREE. Reward: the most-asked degrees become Days 8–10.
+- **Paste only the TikTok caption.** No "Title:", "Description:" or #shorts (that's for the YouTube Short).
