@@ -47,7 +47,9 @@ The video teaches one idea, then proves it works on the viewer. Each line answer
 
 ## How to deliver a script
 
-When the user asks for a video script, give them:
+**In chat, give only the lines to say**, one per line, in plain text: no tables, visuals, captions or notes (the user's preference, 15 Dec 2026). Put the full version below in `social/plan/scripts.md`.
+
+The full version has:
 
 1. **Concept:** the topic, the named idea (the 5-words-or-fewer answer), the target length, and the loop chain listed as a numbered set of open questions.
 2. **Script table** with these columns: `Time | Who | Line | Visual`.
