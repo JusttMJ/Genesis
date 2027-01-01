@@ -452,6 +452,9 @@ open("compositions/captions.html", "w").write(f"""<template>
 F = 0.033  # sound lands one frame after the picture
 SFX = []
 def sfx(file, pic, onset, vol, rate=1, mstart=0, dur=None):
+    # lighter sound design (the user's note: the voice must always win)
+    if file in ("whoosh", "sparkle", "riser", "whoosh-cinematic"): return
+    vol = round(vol * {"pop": 0.35, "impact-bass-1": 0.25, "impact-bass-2": 0.25}.get(file, 0.5), 3)
     SFX.append((file, round(pic + F - (onset - mstart) / rate, 3), vol, rate, mstart, dur))
 sfx("whoosh", 0.12, 0.065, 0.28)
 sfx("pop", t_of("dumb", 3.0), 0.11, 0.55); sfx("pop", t_of("stupid", 3.38), 0.11, 0.5, 1.12)
