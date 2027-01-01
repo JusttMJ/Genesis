@@ -63,3 +63,44 @@ The older look (Jobmas Day 1–2, for reference only) was a small serif caption,
 ## How to build it
 
 Use HyperFrames or Remotion for the cards, captions and stamps over the footage. FFmpeg handles cutting and export, and `tools/transcribe.py` provides word timings so each card row and caption lands exactly on the spoken word. Build the cards as reusable components (GlassCard, Eyebrow, IconChip, CheckRow, StatPill, ProgressBar, Stamp, FollowCard) so every video stays consistent.
+
+## Cinematic layer (from a reference reel, Jan 2027)
+
+Studied from a 53-second "best year of my life" recap reel by another creator (`references/ref-a.mp4`, not committed). Take the techniques, never the look wholesale: the glass cards above stay the signature, and this layer adds cinema and sound on top of them.
+
+### What the reference does, second by second
+
+| Time | Picture | Sound |
+|---|---|---|
+| 0–3 s | Floating photo cards in 3D around the speaker; "2026" in huge glossy blue 3D type; "BEST" behind his head | Soft piano/pad bed under a dry voiceover |
+| 3.2 s | "I hit **100K** on Instagram" with a glass follower-count card | Bass impact exactly on "100k" |
+| 5–9 s | Glass ticket card ("international"), "collaborated with Apple" logo line | Bed continues, music ducked about 11 dB under the voice |
+| 9.6–12.5 s | "But behind all of it" printed onto the desk in perspective | **Music drops out** for the emotional turn |
+| 12.8–16 s | "Same room, same timeline": cuts every 0.2 s (desk, timeline, 4AM) | Impact plus a darker pulse starts |
+| 18–21 s | Childhood clip with camcorder HUD (PLAY ▶, date) and a white sticker outline | Bed swells in the gap; riser builds |
+| 22–27 s | "Situation", "Don't", "**Life** can switch": huge bold words behind the speaker | Riser crests |
+| 28–44 s | Travel montage, a cut on every beat or half-beat | **Beat drops on "switch"** (129 BPM), music takes over |
+| 45–49 s | 2026 rolls to 2027 like an odometer | Music fades |
+| 49.6 s | Big logo and handle end card | Logo hit |
+
+### Rules to take from it
+
+- **Kinetic type with a size hierarchy:** a small light word next to a huge heavy one ("just **Don't**", "when **Life**"), with one accent in the series blue (a gradient or italic). Use it for hero words only, 2–4 times a video. Our cards stay for information.
+- **Text behind the subject:** the hero word sits between the footage and a cutout of the speaker, 30–55% covered by the head.
+- **Cut on the word and on the beat:** talk sections cut on sentences; montage sections (no talking) cut on every beat, with speed ramps.
+- **A music arc, not a loop:** soft bed → drop to near-silence at the turn → riser → beat drop on the payoff line → montage → fade under the end card, then a logo sting.
+- **Sound effects, few and exact:** a bass impact on the big number or word, a whoosh on fast card moves or scene changes, a pop on chips and ticks, one riser into one impact per video.
+- **Persistent handle watermark:** a small, low-opacity @mulanga_mj in a top corner for the whole video.
+- **Texture for old or throwback footage:** camcorder HUD plus a white sticker outline.
+
+### Sound and mastering targets
+
+Measured from the reference: integrated **−13.9 LUFS**, loudness range **5.9 LU** (a tight, compressed mix). The voice sits **about 11 dB over the music** while talking, and the music comes back up **about 11 dB in the gaps** (ducking). The voice is dry (no room echo), warm (strong 80–300 Hz), with a soft top end, and is compressed (a crest factor of about 17 dB).
+
+Our chain for every video:
+1. Voice: high-pass at 80 Hz, noise reduction, de-reverb where the room echoes (bathrooms), a small cut around 300–400 Hz for boxiness, a presence lift around 3–5 kHz, a de-esser, then compression (about 3:1) and a limiter.
+2. Music: duck it about 10–12 dB under speech with a side-chain, and let it swell in gaps and montages.
+3. Sound effects: 3–6 dB over the bed, the transient one frame after the picture.
+4. Master: −14 LUFS integrated, true peak −1 dBTP, loudness range under 7 LU.
+
+The user's raw phone audio measured −27 LUFS with a 14 LU range, so it needs about 13 dB of gain and heavy levelling to match.
