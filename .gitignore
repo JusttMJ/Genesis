@@ -11,3 +11,5 @@
 *.aac
 node_modules/
 __pycache__/
+done/*.jpg
+done/*.png
