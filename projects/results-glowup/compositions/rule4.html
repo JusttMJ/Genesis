@@ -1,0 +1,59 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;font-family:Inter,sans-serif;color:#fff;}
+.card{position:absolute;left:84px;width:912px;top:300px;border-radius:36px;padding:30px 36px 32px;
+  background:rgba(14,16,24,.78);backdrop-filter:blur(26px) saturate(1.35);-webkit-backdrop-filter:blur(26px) saturate(1.35);
+  border:1.5px solid rgba(255,255,255,.22);box-shadow:0 26px 60px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.28);}
+.eyebrow{display:flex;align-items:center;gap:14px;font:600 28px 'JetBrains Mono',monospace;letter-spacing:.15em;text-transform:uppercase;color:#9CCBFF;}
+.eyebrow i{width:11px;height:11px;border-radius:50%;background:#4DA3FF;display:inline-block;box-shadow:0 0 12px #4DA3FF;}
+.row{display:flex;align-items:center;gap:22px;margin-top:20px;}
+.chip{width:88px;height:88px;border-radius:24px;flex:none;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 20px rgba(0,0,0,.25);}
+.chip svg{width:50px;height:50px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;}
+.head{font:800 62px/1.06 Inter,sans-serif;letter-spacing:-.025em;}
+.sub{font:500 30px/1.2 Inter,sans-serif;color:rgba(255,255,255,.7);margin-top:6px;}
+.serif{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;color:#4DA3FF;letter-spacing:-.01em;}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:999px;font:700 30px Inter,sans-serif;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);}
+.pill.bad{background:rgba(229,72,77,.92);border-color:rgba(255,255,255,.25);}
+.pill.good{background:rgba(36,160,70,.95);}
+.pill.blue{background:rgba(24,90,190,.96);}
+.tags{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px;}
+.stamp{position:absolute;padding:14px 28px;border-radius:14px;font:900 50px Inter,sans-serif;letter-spacing:.02em;text-transform:uppercase;
+  background:#E5484D;color:#fff;box-shadow:0 14px 34px rgba(0,0,0,.35);border:3px solid rgba(255,255,255,.9);white-space:nowrap;}
+.stamp.navy{background:#1F3A8A;} .stamp.grey{background:#6B7280;} .stamp.gold{background:#C98A00;} .stamp.green{background:#1E9E4A;}
+.check{display:flex;align-items:center;gap:16px;font:700 36px Inter,sans-serif;margin-top:10px;}
+.badge{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;font:900 30px Inter,sans-serif;}
+.badge.g{background:#34C759;} .badge.r{background:#E5484D;}
+
+.hsmall{position:absolute;left:0;right:0;text-align:center;font:800 64px Inter,sans-serif;letter-spacing:-.01em;-webkit-text-stroke:8px rgba(10,10,14,.75);paint-order:stroke fill;text-shadow:0 6px 24px rgba(0,0,0,.45);}
+.hbig{position:absolute;left:0;right:0;text-align:center;font:900 250px/1 Inter,sans-serif;letter-spacing:-.05em;
+  background:linear-gradient(180deg,#FFFFFF 0%,#CFE6FF 45%,#4DA3FF 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 14px 30px rgba(0,0,0,.35));white-space:nowrap;}
+.hbig.red{background-image:linear-gradient(180deg,#FFFFFF 0%,#FFD0D2 40%,#FF4D55 100%);}
+.hbig.purple{background-image:linear-gradient(180deg,#FFFFFF 0%,#E3D0FF 40%,#9B5CFF 100%);}
+.hbig.gold{background-image:linear-gradient(180deg,#FFFFFF 0%,#FFE9A8 40%,#F5B300 100%);}
+.hserif{position:absolute;left:0;right:0;text-align:center;font-family:'Playfair Display',serif;font-style:italic;font-weight:800;color:#8CC6FF;-webkit-text-stroke:7px rgba(10,10,14,.8);paint-order:stroke fill;text-shadow:0 6px 24px rgba(0,0,0,.45);}
+</style>
+  <div id="root" data-composition-id="rule4" data-width="1080" data-height="1920" data-layout-allow-overlap>
+
+    <div id="r4-s" class="hsmall" style="top:300px">rule number</div>
+    <div id="r4-b" class="hbig" style="top:370px;font-size:290px">#4</div>
+    <div id="r4-c" class="hbig red" style="top:370px;font-size:290px;opacity:0">#3?</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const IN = (sel, at, y = 26) => tl.fromTo(sel, { opacity: 0, y, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.28, ease: "power3.out" }, at);
+    const POP = (sel, at, r = 0) => tl.fromTo(sel, { opacity: 0, scale: 0.4, rotation: r - 8 }, { opacity: 1, scale: 1, rotation: r, duration: 0.32, ease: "back.out(2.4)" }, at);
+    const ROW = (sel, at) => tl.fromTo(sel, { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.26, ease: "power3.out" }, at);
+    const OUT = (sel, at) => tl.to(sel, { opacity: 0, y: -18, duration: 0.22, ease: "power2.in" }, at);
+    const GONE = (sel, at) => tl.to(sel, { opacity: 0, duration: 0.15 }, at);
+
+    tl.fromTo("#r4-s", {opacity:0,y:20}, {opacity:1,y:0,duration:.22,ease:"power3.out"}, 0.05);
+    tl.fromTo("#r4-b", {opacity:0,scale:1.4}, {opacity:1,scale:1,duration:.2,ease:"expo.out"}, 0.24);
+    tl.to("#r4-b", {x:-14,duration:.04,repeat:5,yoyo:true}, 0.9);
+    tl.set("#r4-b", {opacity:0}, 1.12);
+    tl.set("#r4-c", {opacity:1}, 1.12);
+    tl.fromTo("#r4-c", {scale:1.15}, {scale:1,duration:.2,ease:"expo.out"}, 1.12);
+    tl.to("#root > div", {opacity:0,duration:.12}, 2.07);
+    window.__timelines["rule4"] = tl;
+  </script>
+</template>

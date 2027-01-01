@@ -1,0 +1,45 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;font-family:Inter,sans-serif;color:#fff;}
+.card{position:absolute;left:84px;width:912px;top:300px;border-radius:36px;padding:30px 36px 32px;
+  background:rgba(14,16,24,.78);backdrop-filter:blur(26px) saturate(1.35);-webkit-backdrop-filter:blur(26px) saturate(1.35);
+  border:1.5px solid rgba(255,255,255,.22);box-shadow:0 26px 60px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.28);}
+.eyebrow{display:flex;align-items:center;gap:14px;font:600 28px 'JetBrains Mono',monospace;letter-spacing:.15em;text-transform:uppercase;color:#9CCBFF;}
+.eyebrow i{width:11px;height:11px;border-radius:50%;background:#4DA3FF;display:inline-block;box-shadow:0 0 12px #4DA3FF;}
+.row{display:flex;align-items:center;gap:22px;margin-top:20px;}
+.chip{width:88px;height:88px;border-radius:24px;flex:none;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 20px rgba(0,0,0,.25);}
+.chip svg{width:50px;height:50px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;}
+.head{font:800 62px/1.06 Inter,sans-serif;letter-spacing:-.025em;}
+.sub{font:500 30px/1.2 Inter,sans-serif;color:rgba(255,255,255,.7);margin-top:6px;}
+.serif{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;color:#4DA3FF;letter-spacing:-.01em;}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:999px;font:700 30px Inter,sans-serif;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);}
+.pill.bad{background:rgba(229,72,77,.92);border-color:rgba(255,255,255,.25);}
+.pill.good{background:rgba(36,160,70,.95);}
+.pill.blue{background:rgba(24,90,190,.96);}
+.tags{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px;}
+.stamp{position:absolute;padding:14px 28px;border-radius:14px;font:900 50px Inter,sans-serif;letter-spacing:.02em;text-transform:uppercase;
+  background:#E5484D;color:#fff;box-shadow:0 14px 34px rgba(0,0,0,.35);border:3px solid rgba(255,255,255,.9);white-space:nowrap;}
+.stamp.navy{background:#1F3A8A;} .stamp.grey{background:#6B7280;} .stamp.gold{background:#C98A00;} .stamp.green{background:#1E9E4A;}
+.check{display:flex;align-items:center;gap:16px;font:700 36px Inter,sans-serif;margin-top:10px;}
+.badge{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;font:900 30px Inter,sans-serif;}
+.badge.g{background:#34C759;} .badge.r{background:#E5484D;}
+</style>
+  <div id="root" data-composition-id="part2" data-width="1080" data-height="1920" data-layout-allow-overlap>
+
+    <div id="p2" class="card">
+      <div class="eyebrow"><i></i>Coming next</div>
+      <div class="row"><div class="chip" style="background:#34C759"><svg viewBox="0 0 50 50"><path d="M16 16a9 9 0 0 1 18 2c0 6-14 12-18 20h18"/></svg></div><div class="head">Part 2:<br><span class="serif">the obvious things.</span></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const IN = (sel, at, y = 26) => tl.fromTo(sel, { opacity: 0, y, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.28, ease: "power3.out" }, at);
+    const POP = (sel, at, r = 0) => tl.fromTo(sel, { opacity: 0, scale: 0.4, rotation: r - 8 }, { opacity: 1, scale: 1, rotation: r, duration: 0.32, ease: "back.out(2.4)" }, at);
+    const ROW = (sel, at) => tl.fromTo(sel, { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.26, ease: "power3.out" }, at);
+    const OUT = (sel, at) => tl.to(sel, { opacity: 0, y: -18, duration: 0.22, ease: "power2.in" }, at);
+    const GONE = (sel, at) => tl.to(sel, { opacity: 0, duration: 0.15 }, at);
+
+    IN("#p2", 0); tl.fromTo("#p2 .row", {opacity:.35}, {opacity:1,duration:.3}, 2.36); OUT("#p2", 3.68);
+    window.__timelines["part2"] = tl;
+  </script>
+</template>

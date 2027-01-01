@@ -23,13 +23,25 @@ SEGS = [
     (89.95, 92.70, 1, True),  # thank CeraVe
     (94.80, 99.95, 1, True),  # clear skin, nothing more to ask for
 ]
+# Lip sync: every piece is cut on whole frames and the voice at exactly the same sample
+# (44100 / 30 = 1470 samples a frame), so picture and voice can't drift apart across cuts.
+import math
+FPS, SPF = 30, 1470
+snapped = []
+for a, b, s, keep in SEGS:
+    # the same frames v1's picture used (first frame at or after each cut), so the graphics still line up
+    fs, fe = int(math.ceil(a * FPS - 1e-6)), int(math.ceil(b * FPS - 1e-6))
+    snapped.append((fs, fe, s, keep))
+SEGS = [(fs / FPS, fe / FPS, s, k) for fs, fe, s, k in snapped]
 words = json.load(open("../../references/ref-b.words.json"))["words"]
 vf, af, out, t = [], [], [], 0.0
-for i, (a, b, s, keep) in enumerate(SEGS):
-    d = (b - a) / s
-    vf.append(f"[0:v]trim={a}:{b},setpts=(PTS-STARTPTS)/{s}[v{i}]")
+for i, ((a, b, s, keep), (fs, fe, _, _)) in enumerate(zip(SEGS, snapped)):
+    d = round((fe - fs) / s) / FPS
+    n_out = round((fe - fs) / s)
+    sel = "" if s == 1 else f",select='lt(mod(n*{n_out},{fe-fs}),{n_out})'"   # keep exactly n_out evenly spaced frames
+    vf.append(f"[0:v]trim=start_frame={fs}:end_frame={fe}{sel},setpts=N/{FPS}/TB,trim=end_frame={n_out}[v{i}]")
     if keep:
-        af.append(f"[1:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={d-0.015:.3f}:d=0.015[a{i}]")
+        af.append(f"[1:a]atrim=start_sample={fs*SPF}:end_sample={fe*SPF},asetpts=PTS-STARTPTS,afade=t=in:d=0.008,afade=t=out:st={d-0.010:.4f}:d=0.010[a{i}]")
     else:
         af.append(f"anullsrc=r=44100:cl=stereo,atrim=0:{d:.4f}[a{i}]")
     for w in words:

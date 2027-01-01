@@ -530,6 +530,7 @@ open("index.html", "w").write(f"""<!doctype html>
         data-track-index="6" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:30"></div>
       <div id="wm" class="clip" data-start="0" data-duration="{DUR}" data-track-index="7" data-layout-ignore><i></i>@mulanga_mj</div>
       <audio id="voice" src="assets/voice.wav" data-start="0" data-duration="{round(E['duration'], 2)}" data-track-index="10" data-volume="1"></audio>
+      <audio id="music" src="assets/music.wav" data-start="0" data-duration="{DUR}" data-track-index="11" data-volume="1"></audio>
 {chr(10).join(sfx_html)}
     </div>
     <script>

@@ -1,0 +1,3787 @@
+{
+ "duration": 174.9,
+ "segments": [
+  {
+   "in": 0.0,
+   "out": 12.6,
+   "at": 0.0,
+   "label": "all"
+  },
+  {
+   "in": 13.0,
+   "out": 25.333333333333332,
+   "at": 12.6,
+   "label": "all"
+  },
+  {
+   "in": 26.0,
+   "out": 30.9,
+   "at": 24.933,
+   "label": "all"
+  },
+  {
+   "in": 31.1,
+   "out": 32.3,
+   "at": 29.833,
+   "label": "all"
+  },
+  {
+   "in": 32.53333333333333,
+   "out": 33.1,
+   "at": 31.033,
+   "label": "all"
+  },
+  {
+   "in": 33.266666666666666,
+   "out": 35.53333333333333,
+   "at": 31.6,
+   "label": "all"
+  },
+  {
+   "in": 35.86666666666667,
+   "out": 50.9,
+   "at": 33.867,
+   "label": "all"
+  },
+  {
+   "in": 51.266666666666666,
+   "out": 52.36666666666667,
+   "at": 48.9,
+   "label": "all"
+  },
+  {
+   "in": 52.666666666666664,
+   "out": 54.2,
+   "at": 50.0,
+   "label": "all"
+  },
+  {
+   "in": 54.43333333333333,
+   "out": 64.33333333333333,
+   "at": 51.533,
+   "label": "all"
+  },
+  {
+   "in": 64.46666666666667,
+   "out": 66.0,
+   "at": 61.433,
+   "label": "all"
+  },
+  {
+   "in": 66.53333333333333,
+   "out": 67.4,
+   "at": 62.967,
+   "label": "all"
+  },
+  {
+   "in": 68.0,
+   "out": 86.73333333333333,
+   "at": 63.833,
+   "label": "all"
+  },
+  {
+   "in": 86.96666666666667,
+   "out": 105.8,
+   "at": 82.567,
+   "label": "all"
+  },
+  {
+   "in": 106.16666666666667,
+   "out": 116.2,
+   "at": 101.4,
+   "label": "all"
+  },
+  {
+   "in": 116.96666666666667,
+   "out": 124.83333333333333,
+   "at": 111.433,
+   "label": "all"
+  },
+  {
+   "in": 124.96666666666667,
+   "out": 127.03333333333333,
+   "at": 119.3,
+   "label": "all"
+  },
+  {
+   "in": 127.23333333333333,
+   "out": 128.73333333333332,
+   "at": 121.367,
+   "label": "all"
+  },
+  {
+   "in": 129.03333333333333,
+   "out": 131.5,
+   "at": 122.867,
+   "label": "all"
+  },
+  {
+   "in": 131.63333333333333,
+   "out": 131.9,
+   "at": 125.333,
+   "label": "all"
+  },
+  {
+   "in": 132.63333333333333,
+   "out": 144.9,
+   "at": 125.6,
+   "label": "all"
+  },
+  {
+   "in": 145.06666666666666,
+   "out": 148.36666666666667,
+   "at": 137.867,
+   "label": "all"
+  },
+  {
+   "in": 148.63333333333333,
+   "out": 150.5,
+   "at": 141.167,
+   "label": "all"
+  },
+  {
+   "in": 151.03333333333333,
+   "out": 155.93333333333334,
+   "at": 143.033,
+   "label": "all"
+  },
+  {
+   "in": 156.5,
+   "out": 163.53333333333333,
+   "at": 147.933,
+   "label": "all"
+  },
+  {
+   "in": 164.0,
+   "out": 165.53333333333333,
+   "at": 154.967,
+   "label": "all"
+  },
+  {
+   "in": 166.0,
+   "out": 166.56666666666666,
+   "at": 156.5,
+   "label": "all"
+  },
+  {
+   "in": 166.7,
+   "out": 175.1,
+   "at": 157.067,
+   "label": "all"
+  },
+  {
+   "in": 175.56666666666666,
+   "out": 185.0,
+   "at": 165.467,
+   "label": "all"
+  }
+ ],
+ "words": [
+  {
+   "word": "This",
+   "start": 0.0,
+   "end": 0.18,
+   "label": "all"
+  },
+  {
+   "word": "is",
+   "start": 0.18,
+   "end": 0.32,
+   "label": "all"
+  },
+  {
+   "word": "how",
+   "start": 0.32,
+   "end": 0.38,
+   "label": "all"
+  },
+  {
+   "word": "you're",
+   "start": 0.38,
+   "end": 0.46,
+   "label": "all"
+  },
+  {
+   "word": "gonna",
+   "start": 0.46,
+   "end": 0.8,
+   "label": "all"
+  },
+  {
+   "word": "fail",
+   "start": 0.8,
+   "end": 1.1,
+   "label": "all"
+  },
+  {
+   "word": "your",
+   "start": 1.1,
+   "end": 1.32,
+   "label": "all"
+  },
+  {
+   "word": "first",
+   "start": 1.32,
+   "end": 1.52,
+   "label": "all"
+  },
+  {
+   "word": "year.",
+   "start": 1.52,
+   "end": 1.74,
+   "label": "all"
+  },
+  {
+   "word": "Yes,",
+   "start": 1.94,
+   "end": 2.28,
+   "label": "all"
+  },
+  {
+   "word": "your",
+   "start": 2.62,
+   "end": 2.74,
+   "label": "all"
+  },
+  {
+   "word": "first",
+   "start": 2.74,
+   "end": 2.98,
+   "label": "all"
+  },
+  {
+   "word": "year",
+   "start": 2.98,
+   "end": 3.12,
+   "label": "all"
+  },
+  {
+   "word": "is",
+   "start": 3.12,
+   "end": 3.32,
+   "label": "all"
+  },
+  {
+   "word": "a",
+   "start": 3.32,
+   "end": 3.4,
+   "label": "all"
+  },
+  {
+   "word": "lesson",
+   "start": 3.4,
+   "end": 3.58,
+   "label": "all"
+  },
+  {
+   "word": "up.",
+   "start": 3.58,
+   "end": 4.0,
+   "label": "all"
+  },
+  {
+   "word": "Welcome",
+   "start": 4.34,
+   "end": 4.6,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 4.6,
+   "end": 4.78,
+   "label": "all"
+  },
+  {
+   "word": "university.",
+   "start": 4.78,
+   "end": 5.16,
+   "label": "all"
+  },
+  {
+   "word": "Congratulations",
+   "start": 5.68,
+   "end": 6.08,
+   "label": "all"
+  },
+  {
+   "word": "on",
+   "start": 6.08,
+   "end": 6.3,
+   "label": "all"
+  },
+  {
+   "word": "making",
+   "start": 6.3,
+   "end": 6.52,
+   "label": "all"
+  },
+  {
+   "word": "it.",
+   "start": 6.52,
+   "end": 6.74,
+   "label": "all"
+  },
+  {
+   "word": "If",
+   "start": 7.0,
+   "end": 7.4,
+   "label": "all"
+  },
+  {
+   "word": "you're",
+   "start": 7.4,
+   "end": 7.58,
+   "label": "all"
+  },
+  {
+   "word": "watching",
+   "start": 7.58,
+   "end": 7.72,
+   "label": "all"
+  },
+  {
+   "word": "this,",
+   "start": 7.72,
+   "end": 7.9,
+   "label": "all"
+  },
+  {
+   "word": "you've",
+   "start": 7.94,
+   "end": 8.16,
+   "label": "all"
+  },
+  {
+   "word": "made",
+   "start": 8.16,
+   "end": 8.28,
+   "label": "all"
+  },
+  {
+   "word": "it",
+   "start": 8.28,
+   "end": 8.48,
+   "label": "all"
+  },
+  {
+   "word": "and",
+   "start": 8.48,
+   "end": 8.64,
+   "label": "all"
+  },
+  {
+   "word": "believe",
+   "start": 8.64,
+   "end": 8.86,
+   "label": "all"
+  },
+  {
+   "word": "it.",
+   "start": 8.86,
+   "end": 9.2,
+   "label": "all"
+  },
+  {
+   "word": "Hello",
+   "start": 9.34,
+   "end": 9.48,
+   "label": "all"
+  },
+  {
+   "word": "there,",
+   "start": 9.48,
+   "end": 9.68,
+   "label": "all"
+  },
+  {
+   "word": "I'm",
+   "start": 9.76,
+   "end": 9.88,
+   "label": "all"
+  },
+  {
+   "word": "MJ",
+   "start": 9.88,
+   "end": 10.04,
+   "label": "all"
+  },
+  {
+   "word": "and",
+   "start": 10.04,
+   "end": 10.24,
+   "label": "all"
+  },
+  {
+   "word": "this",
+   "start": 10.24,
+   "end": 10.44,
+   "label": "all"
+  },
+  {
+   "word": "is",
+   "start": 10.44,
+   "end": 10.58,
+   "label": "all"
+  },
+  {
+   "word": "how",
+   "start": 10.58,
+   "end": 10.68,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 10.68,
+   "end": 10.8,
+   "label": "all"
+  },
+  {
+   "word": "go",
+   "start": 10.8,
+   "end": 10.94,
+   "label": "all"
+  },
+  {
+   "word": "from",
+   "start": 10.94,
+   "end": 11.18,
+   "label": "all"
+  },
+  {
+   "word": "average",
+   "start": 11.18,
+   "end": 11.62,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 11.62,
+   "end": 12.04,
+   "label": "all"
+  },
+  {
+   "word": "great.",
+   "start": 12.04,
+   "end": 12.58,
+   "label": "all"
+  },
+  {
+   "word": "Do",
+   "start": 13.16,
+   "end": 13.38,
+   "label": "all"
+  },
+  {
+   "word": "you",
+   "start": 13.38,
+   "end": 13.76,
+   "label": "all"
+  },
+  {
+   "word": "see",
+   "start": 13.76,
+   "end": 14.02,
+   "label": "all"
+  },
+  {
+   "word": "what",
+   "start": 14.02,
+   "end": 14.24,
+   "label": "all"
+  },
+  {
+   "word": "I",
+   "start": 14.24,
+   "end": 14.52,
+   "label": "all"
+  },
+  {
+   "word": "did",
+   "start": 14.52,
+   "end": 14.64,
+   "label": "all"
+  },
+  {
+   "word": "there?",
+   "start": 14.64,
+   "end": 14.92,
+   "label": "all"
+  },
+  {
+   "word": "Okay,",
+   "start": 15.28,
+   "end": 15.48,
+   "label": "all"
+  },
+  {
+   "word": "excuse",
+   "start": 15.56,
+   "end": 15.76,
+   "label": "all"
+  },
+  {
+   "word": "the",
+   "start": 15.76,
+   "end": 15.98,
+   "label": "all"
+  },
+  {
+   "word": "pun,",
+   "start": 15.98,
+   "end": 16.06,
+   "label": "all"
+  },
+  {
+   "word": "this",
+   "start": 16.06,
+   "end": 16.22,
+   "label": "all"
+  },
+  {
+   "word": "is",
+   "start": 16.22,
+   "end": 16.24,
+   "label": "all"
+  },
+  {
+   "word": "not",
+   "start": 16.24,
+   "end": 16.38,
+   "label": "all"
+  },
+  {
+   "word": "about",
+   "start": 16.38,
+   "end": 16.56,
+   "label": "all"
+  },
+  {
+   "word": "football",
+   "start": 16.56,
+   "end": 16.82,
+   "label": "all"
+  },
+  {
+   "word": "at",
+   "start": 16.82,
+   "end": 16.98,
+   "label": "all"
+  },
+  {
+   "word": "all.",
+   "start": 16.98,
+   "end": 17.12,
+   "label": "all"
+  },
+  {
+   "word": "These",
+   "start": 17.34,
+   "end": 17.48,
+   "label": "all"
+  },
+  {
+   "word": "are",
+   "start": 17.48,
+   "end": 17.58,
+   "label": "all"
+  },
+  {
+   "word": "my",
+   "start": 17.58,
+   "end": 17.7,
+   "label": "all"
+  },
+  {
+   "word": "marks",
+   "start": 17.7,
+   "end": 17.8,
+   "label": "all"
+  },
+  {
+   "word": "in",
+   "start": 17.8,
+   "end": 17.96,
+   "label": "all"
+  },
+  {
+   "word": "first",
+   "start": 17.96,
+   "end": 18.14,
+   "label": "all"
+  },
+  {
+   "word": "year",
+   "start": 18.14,
+   "end": 18.52,
+   "label": "all"
+  },
+  {
+   "word": "and",
+   "start": 18.52,
+   "end": 18.92,
+   "label": "all"
+  },
+  {
+   "word": "these",
+   "start": 18.92,
+   "end": 19.26,
+   "label": "all"
+  },
+  {
+   "word": "are",
+   "start": 19.26,
+   "end": 19.42,
+   "label": "all"
+  },
+  {
+   "word": "my",
+   "start": 19.42,
+   "end": 19.56,
+   "label": "all"
+  },
+  {
+   "word": "marks",
+   "start": 19.56,
+   "end": 19.82,
+   "label": "all"
+  },
+  {
+   "word": "right",
+   "start": 19.82,
+   "end": 20.12,
+   "label": "all"
+  },
+  {
+   "word": "now",
+   "start": 20.12,
+   "end": 20.44,
+   "label": "all"
+  },
+  {
+   "word": "in",
+   "start": 20.44,
+   "end": 20.6,
+   "label": "all"
+  },
+  {
+   "word": "my",
+   "start": 20.6,
+   "end": 20.74,
+   "label": "all"
+  },
+  {
+   "word": "final",
+   "start": 20.74,
+   "end": 20.94,
+   "label": "all"
+  },
+  {
+   "word": "year.",
+   "start": 20.94,
+   "end": 21.1,
+   "label": "all"
+  },
+  {
+   "word": "I've",
+   "start": 21.14,
+   "end": 21.24,
+   "label": "all"
+  },
+  {
+   "word": "just",
+   "start": 21.24,
+   "end": 21.32,
+   "label": "all"
+  },
+  {
+   "word": "completed",
+   "start": 21.32,
+   "end": 21.54,
+   "label": "all"
+  },
+  {
+   "word": "my",
+   "start": 21.54,
+   "end": 21.72,
+   "label": "all"
+  },
+  {
+   "word": "degree",
+   "start": 21.72,
+   "end": 22.02,
+   "label": "all"
+  },
+  {
+   "word": "and",
+   "start": 22.02,
+   "end": 22.34,
+   "label": "all"
+  },
+  {
+   "word": "it's",
+   "start": 22.34,
+   "end": 22.6,
+   "label": "all"
+  },
+  {
+   "word": "amazing.",
+   "start": 22.6,
+   "end": 22.94,
+   "label": "all"
+  },
+  {
+   "word": "Distinctions",
+   "start": 23.18,
+   "end": 23.5,
+   "label": "all"
+  },
+  {
+   "word": "on",
+   "start": 23.5,
+   "end": 23.72,
+   "label": "all"
+  },
+  {
+   "word": "distinctions",
+   "start": 23.72,
+   "end": 24.04,
+   "label": "all"
+  },
+  {
+   "word": "on",
+   "start": 24.04,
+   "end": 24.22,
+   "label": "all"
+  },
+  {
+   "word": "distinctions.",
+   "start": 24.22,
+   "end": 24.7,
+   "label": "all"
+  },
+  {
+   "word": "And",
+   "start": 25.113,
+   "end": 25.413,
+   "label": "all"
+  },
+  {
+   "word": "if",
+   "start": 25.413,
+   "end": 25.753,
+   "label": "all"
+  },
+  {
+   "word": "you're",
+   "start": 25.753,
+   "end": 25.913,
+   "label": "all"
+  },
+  {
+   "word": "a",
+   "start": 25.913,
+   "end": 25.993,
+   "label": "all"
+  },
+  {
+   "word": "first",
+   "start": 25.993,
+   "end": 26.153,
+   "label": "all"
+  },
+  {
+   "word": "year,",
+   "start": 26.153,
+   "end": 26.353,
+   "label": "all"
+  },
+  {
+   "word": "this",
+   "start": 26.393,
+   "end": 26.573,
+   "label": "all"
+  },
+  {
+   "word": "is",
+   "start": 26.573,
+   "end": 26.733,
+   "label": "all"
+  },
+  {
+   "word": "very",
+   "start": 26.733,
+   "end": 26.913,
+   "label": "all"
+  },
+  {
+   "word": "important",
+   "start": 26.913,
+   "end": 27.153,
+   "label": "all"
+  },
+  {
+   "word": "that",
+   "start": 27.153,
+   "end": 27.293,
+   "label": "all"
+  },
+  {
+   "word": "you",
+   "start": 27.293,
+   "end": 27.353,
+   "label": "all"
+  },
+  {
+   "word": "listen",
+   "start": 27.353,
+   "end": 27.553,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 27.553,
+   "end": 27.693,
+   "label": "all"
+  },
+  {
+   "word": "this",
+   "start": 27.693,
+   "end": 27.793,
+   "label": "all"
+  },
+  {
+   "word": "video",
+   "start": 27.793,
+   "end": 28.073,
+   "label": "all"
+  },
+  {
+   "word": "and",
+   "start": 28.073,
+   "end": 28.253,
+   "label": "all"
+  },
+  {
+   "word": "listen",
+   "start": 28.253,
+   "end": 28.513,
+   "label": "all"
+  },
+  {
+   "word": "with",
+   "start": 28.513,
+   "end": 28.693,
+   "label": "all"
+  },
+  {
+   "word": "an",
+   "start": 28.693,
+   "end": 28.793,
+   "label": "all"
+  },
+  {
+   "word": "open",
+   "start": 28.793,
+   "end": 28.933,
+   "label": "all"
+  },
+  {
+   "word": "mind",
+   "start": 28.933,
+   "end": 29.193,
+   "label": "all"
+  },
+  {
+   "word": "because",
+   "start": 29.193,
+   "end": 29.833,
+   "label": "all"
+  },
+  {
+   "word": "no",
+   "start": 29.833,
+   "end": 30.113,
+   "label": "all"
+  },
+  {
+   "word": "one's",
+   "start": 30.113,
+   "end": 30.253,
+   "label": "all"
+  },
+  {
+   "word": "gonna",
+   "start": 30.253,
+   "end": 30.353,
+   "label": "all"
+  },
+  {
+   "word": "tell",
+   "start": 30.353,
+   "end": 30.533,
+   "label": "all"
+  },
+  {
+   "word": "you",
+   "start": 30.533,
+   "end": 30.653,
+   "label": "all"
+  },
+  {
+   "word": "this.",
+   "start": 30.653,
+   "end": 31.033,
+   "label": "all"
+  },
+  {
+   "word": "the",
+   "start": 31.853,
+   "end": 31.973,
+   "label": "all"
+  },
+  {
+   "word": "only",
+   "start": 31.973,
+   "end": 32.193,
+   "label": "all"
+  },
+  {
+   "word": "one",
+   "start": 32.193,
+   "end": 32.513,
+   "label": "all"
+  },
+  {
+   "word": "that",
+   "start": 32.513,
+   "end": 32.773,
+   "label": "all"
+  },
+  {
+   "word": "can",
+   "start": 32.773,
+   "end": 32.933,
+   "label": "all"
+  },
+  {
+   "word": "save",
+   "start": 32.933,
+   "end": 33.173,
+   "label": "all"
+  },
+  {
+   "word": "you.",
+   "start": 33.173,
+   "end": 33.867,
+   "label": "all"
+  },
+  {
+   "word": "I",
+   "start": 34.08,
+   "end": 34.16,
+   "label": "all"
+  },
+  {
+   "word": "am",
+   "start": 34.16,
+   "end": 34.38,
+   "label": "all"
+  },
+  {
+   "word": "your",
+   "start": 34.38,
+   "end": 34.56,
+   "label": "all"
+  },
+  {
+   "word": "Thanos.",
+   "start": 34.56,
+   "end": 35.06,
+   "label": "all"
+  },
+  {
+   "word": "Rule",
+   "start": 36.62,
+   "end": 36.76,
+   "label": "all"
+  },
+  {
+   "word": "number",
+   "start": 36.76,
+   "end": 37.06,
+   "label": "all"
+  },
+  {
+   "word": "one",
+   "start": 37.06,
+   "end": 37.36,
+   "label": "all"
+  },
+  {
+   "word": "is",
+   "start": 37.36,
+   "end": 37.68,
+   "label": "all"
+  },
+  {
+   "word": "that",
+   "start": 37.68,
+   "end": 37.9,
+   "label": "all"
+  },
+  {
+   "word": "you're",
+   "start": 37.9,
+   "end": 38.12,
+   "label": "all"
+  },
+  {
+   "word": "gonna",
+   "start": 38.12,
+   "end": 38.22,
+   "label": "all"
+  },
+  {
+   "word": "have",
+   "start": 38.22,
+   "end": 38.4,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 38.4,
+   "end": 38.56,
+   "label": "all"
+  },
+  {
+   "word": "cut",
+   "start": 38.56,
+   "end": 38.68,
+   "label": "all"
+  },
+  {
+   "word": "off",
+   "start": 38.68,
+   "end": 38.82,
+   "label": "all"
+  },
+  {
+   "word": "all",
+   "start": 38.82,
+   "end": 39.02,
+   "label": "all"
+  },
+  {
+   "word": "the",
+   "start": 39.02,
+   "end": 39.14,
+   "label": "all"
+  },
+  {
+   "word": "distractions.",
+   "start": 39.14,
+   "end": 39.5,
+   "label": "all"
+  },
+  {
+   "word": "Yes,",
+   "start": 39.82,
+   "end": 40.0,
+   "label": "all"
+  },
+  {
+   "word": "no",
+   "start": 40.12,
+   "end": 40.26,
+   "label": "all"
+  },
+  {
+   "word": "negotiations.",
+   "start": 40.26,
+   "end": 40.92,
+   "label": "all"
+  },
+  {
+   "word": "If",
+   "start": 41.3,
+   "end": 41.6,
+   "label": "all"
+  },
+  {
+   "word": "you",
+   "start": 41.6,
+   "end": 41.8,
+   "label": "all"
+  },
+  {
+   "word": "play",
+   "start": 41.8,
+   "end": 41.88,
+   "label": "all"
+  },
+  {
+   "word": "sport,",
+   "start": 41.88,
+   "end": 42.16,
+   "label": "all"
+  },
+  {
+   "word": "you're",
+   "start": 42.18,
+   "end": 42.38,
+   "label": "all"
+  },
+  {
+   "word": "gonna",
+   "start": 42.38,
+   "end": 42.44,
+   "label": "all"
+  },
+  {
+   "word": "have",
+   "start": 42.44,
+   "end": 42.56,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 42.56,
+   "end": 42.66,
+   "label": "all"
+  },
+  {
+   "word": "let",
+   "start": 42.66,
+   "end": 42.74,
+   "label": "all"
+  },
+  {
+   "word": "it",
+   "start": 42.74,
+   "end": 42.98,
+   "label": "all"
+  },
+  {
+   "word": "go.",
+   "start": 42.98,
+   "end": 43.16,
+   "label": "all"
+  },
+  {
+   "word": "If",
+   "start": 43.52,
+   "end": 43.78,
+   "label": "all"
+  },
+  {
+   "word": "you",
+   "start": 43.78,
+   "end": 44.18,
+   "label": "all"
+  },
+  {
+   "word": "are",
+   "start": 44.18,
+   "end": 44.92,
+   "label": "all"
+  },
+  {
+   "word": "into",
+   "start": 44.92,
+   "end": 45.88,
+   "label": "all"
+  },
+  {
+   "word": "whatever",
+   "start": 45.88,
+   "end": 46.56,
+   "label": "all"
+  },
+  {
+   "word": "it",
+   "start": 46.56,
+   "end": 46.78,
+   "label": "all"
+  },
+  {
+   "word": "is",
+   "start": 46.78,
+   "end": 46.88,
+   "label": "all"
+  },
+  {
+   "word": "that",
+   "start": 46.88,
+   "end": 47.08,
+   "label": "all"
+  },
+  {
+   "word": "takes",
+   "start": 47.08,
+   "end": 47.38,
+   "label": "all"
+  },
+  {
+   "word": "up",
+   "start": 47.38,
+   "end": 47.86,
+   "label": "all"
+  },
+  {
+   "word": "time",
+   "start": 47.86,
+   "end": 48.28,
+   "label": "all"
+  },
+  {
+   "word": "and",
+   "start": 48.28,
+   "end": 48.44,
+   "label": "all"
+  },
+  {
+   "word": "it's",
+   "start": 48.44,
+   "end": 48.9,
+   "label": "all"
+  },
+  {
+   "word": "not",
+   "start": 48.913,
+   "end": 49.033,
+   "label": "all"
+  },
+  {
+   "word": "academic,",
+   "start": 49.033,
+   "end": 49.653,
+   "label": "all"
+  },
+  {
+   "word": "it",
+   "start": 50.0,
+   "end": 50.353,
+   "label": "all"
+  },
+  {
+   "word": "has",
+   "start": 50.353,
+   "end": 50.573,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 50.573,
+   "end": 50.753,
+   "label": "all"
+  },
+  {
+   "word": "stop.",
+   "start": 50.753,
+   "end": 51.113,
+   "label": "all"
+  },
+  {
+   "word": "I",
+   "start": 51.56,
+   "end": 51.82,
+   "label": "all"
+  },
+  {
+   "word": "know",
+   "start": 51.82,
+   "end": 52.1,
+   "label": "all"
+  },
+  {
+   "word": "that",
+   "start": 52.1,
+   "end": 52.3,
+   "label": "all"
+  },
+  {
+   "word": "some",
+   "start": 52.3,
+   "end": 52.5,
+   "label": "all"
+  },
+  {
+   "word": "people",
+   "start": 52.5,
+   "end": 52.7,
+   "label": "all"
+  },
+  {
+   "word": "will",
+   "start": 52.7,
+   "end": 52.88,
+   "label": "all"
+  },
+  {
+   "word": "go",
+   "start": 52.88,
+   "end": 53.02,
+   "label": "all"
+  },
+  {
+   "word": "against",
+   "start": 53.02,
+   "end": 53.28,
+   "label": "all"
+  },
+  {
+   "word": "this",
+   "start": 53.28,
+   "end": 53.5,
+   "label": "all"
+  },
+  {
+   "word": "advice",
+   "start": 53.5,
+   "end": 53.76,
+   "label": "all"
+  },
+  {
+   "word": "because",
+   "start": 53.76,
+   "end": 54.28,
+   "label": "all"
+  },
+  {
+   "word": "it's",
+   "start": 54.28,
+   "end": 54.58,
+   "label": "all"
+  },
+  {
+   "word": "good",
+   "start": 54.58,
+   "end": 54.8,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 54.8,
+   "end": 55.04,
+   "label": "all"
+  },
+  {
+   "word": "have",
+   "start": 55.04,
+   "end": 55.58,
+   "label": "all"
+  },
+  {
+   "word": "a",
+   "start": 55.58,
+   "end": 55.74,
+   "label": "all"
+  },
+  {
+   "word": "life,",
+   "start": 55.74,
+   "end": 55.96,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 56.1,
+   "end": 56.18,
+   "label": "all"
+  },
+  {
+   "word": "do",
+   "start": 56.18,
+   "end": 56.36,
+   "label": "all"
+  },
+  {
+   "word": "something.",
+   "start": 56.36,
+   "end": 56.72,
+   "label": "all"
+  },
+  {
+   "word": "But",
+   "start": 57.28,
+   "end": 57.46,
+   "label": "all"
+  },
+  {
+   "word": "for",
+   "start": 57.46,
+   "end": 57.66,
+   "label": "all"
+  },
+  {
+   "word": "some",
+   "start": 57.66,
+   "end": 57.84,
+   "label": "all"
+  },
+  {
+   "word": "degrees,",
+   "start": 57.84,
+   "end": 58.3,
+   "label": "all"
+  },
+  {
+   "word": "it's",
+   "start": 58.74,
+   "end": 58.86,
+   "label": "all"
+  },
+  {
+   "word": "very",
+   "start": 58.86,
+   "end": 59.08,
+   "label": "all"
+  },
+  {
+   "word": "important",
+   "start": 59.08,
+   "end": 59.44,
+   "label": "all"
+  },
+  {
+   "word": "not",
+   "start": 59.44,
+   "end": 59.72,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 59.72,
+   "end": 59.96,
+   "label": "all"
+  },
+  {
+   "word": "have",
+   "start": 59.96,
+   "end": 60.14,
+   "label": "all"
+  },
+  {
+   "word": "a",
+   "start": 60.14,
+   "end": 60.24,
+   "label": "all"
+  },
+  {
+   "word": "life,",
+   "start": 60.24,
+   "end": 60.52,
+   "label": "all"
+  },
+  {
+   "word": "especially",
+   "start": 60.76,
+   "end": 60.94,
+   "label": "all"
+  },
+  {
+   "word": "the",
+   "start": 60.94,
+   "end": 61.1,
+   "label": "all"
+  },
+  {
+   "word": "very",
+   "start": 61.1,
+   "end": 61.433,
+   "label": "all"
+  },
+  {
+   "word": "difficult",
+   "start": 61.433,
+   "end": 62.087,
+   "label": "all"
+  },
+  {
+   "word": "degrees.",
+   "start": 62.087,
+   "end": 62.547,
+   "label": "all"
+  },
+  {
+   "word": "Yeah,",
+   "start": 63.273,
+   "end": 63.713,
+   "label": "all"
+  },
+  {
+   "word": "and",
+   "start": 64.273,
+   "end": 64.353,
+   "label": "all"
+  },
+  {
+   "word": "then",
+   "start": 64.353,
+   "end": 64.513,
+   "label": "all"
+  },
+  {
+   "word": "rule",
+   "start": 64.513,
+   "end": 64.573,
+   "label": "all"
+  },
+  {
+   "word": "number",
+   "start": 64.573,
+   "end": 64.833,
+   "label": "all"
+  },
+  {
+   "word": "two",
+   "start": 64.833,
+   "end": 65.053,
+   "label": "all"
+  },
+  {
+   "word": "is",
+   "start": 65.053,
+   "end": 65.293,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 65.293,
+   "end": 65.413,
+   "label": "all"
+  },
+  {
+   "word": "not",
+   "start": 65.413,
+   "end": 65.573,
+   "label": "all"
+  },
+  {
+   "word": "have",
+   "start": 65.573,
+   "end": 65.753,
+   "label": "all"
+  },
+  {
+   "word": "a",
+   "start": 65.753,
+   "end": 65.833,
+   "label": "all"
+  },
+  {
+   "word": "life.",
+   "start": 65.833,
+   "end": 65.953,
+   "label": "all"
+  },
+  {
+   "word": "I",
+   "start": 66.053,
+   "end": 66.153,
+   "label": "all"
+  },
+  {
+   "word": "know,",
+   "start": 66.153,
+   "end": 66.273,
+   "label": "all"
+  },
+  {
+   "word": "I",
+   "start": 66.373,
+   "end": 66.373,
+   "label": "all"
+  },
+  {
+   "word": "just",
+   "start": 66.373,
+   "end": 66.573,
+   "label": "all"
+  },
+  {
+   "word": "said",
+   "start": 66.573,
+   "end": 66.613,
+   "label": "all"
+  },
+  {
+   "word": "that's",
+   "start": 66.613,
+   "end": 66.873,
+   "label": "all"
+  },
+  {
+   "word": "rule",
+   "start": 66.873,
+   "end": 66.953,
+   "label": "all"
+  },
+  {
+   "word": "number",
+   "start": 66.953,
+   "end": 67.213,
+   "label": "all"
+  },
+  {
+   "word": "one,",
+   "start": 67.213,
+   "end": 67.333,
+   "label": "all"
+  },
+  {
+   "word": "but",
+   "start": 67.393,
+   "end": 67.553,
+   "label": "all"
+  },
+  {
+   "word": "in",
+   "start": 67.553,
+   "end": 67.733,
+   "label": "all"
+  },
+  {
+   "word": "a",
+   "start": 67.733,
+   "end": 67.873,
+   "label": "all"
+  },
+  {
+   "word": "different",
+   "start": 67.873,
+   "end": 68.093,
+   "label": "all"
+  },
+  {
+   "word": "context",
+   "start": 68.093,
+   "end": 68.533,
+   "label": "all"
+  },
+  {
+   "word": "right",
+   "start": 68.533,
+   "end": 68.793,
+   "label": "all"
+  },
+  {
+   "word": "now.",
+   "start": 68.793,
+   "end": 69.073,
+   "label": "all"
+  },
+  {
+   "word": "The",
+   "start": 69.713,
+   "end": 69.973,
+   "label": "all"
+  },
+  {
+   "word": "partying",
+   "start": 69.973,
+   "end": 70.373,
+   "label": "all"
+  },
+  {
+   "word": "has",
+   "start": 70.373,
+   "end": 70.533,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 70.533,
+   "end": 70.693,
+   "label": "all"
+  },
+  {
+   "word": "stop.",
+   "start": 70.693,
+   "end": 71.073,
+   "label": "all"
+  },
+  {
+   "word": "You",
+   "start": 71.593,
+   "end": 71.813,
+   "label": "all"
+  },
+  {
+   "word": "can't",
+   "start": 71.813,
+   "end": 72.133,
+   "label": "all"
+  },
+  {
+   "word": "be",
+   "start": 72.133,
+   "end": 72.253,
+   "label": "all"
+  },
+  {
+   "word": "going",
+   "start": 72.253,
+   "end": 72.353,
+   "label": "all"
+  },
+  {
+   "word": "out",
+   "start": 72.353,
+   "end": 72.533,
+   "label": "all"
+  },
+  {
+   "word": "every",
+   "start": 72.533,
+   "end": 72.753,
+   "label": "all"
+  },
+  {
+   "word": "weekend.",
+   "start": 72.753,
+   "end": 73.053,
+   "label": "all"
+  },
+  {
+   "word": "You",
+   "start": 73.113,
+   "end": 73.233,
+   "label": "all"
+  },
+  {
+   "word": "can't",
+   "start": 73.233,
+   "end": 73.433,
+   "label": "all"
+  },
+  {
+   "word": "be",
+   "start": 73.433,
+   "end": 73.553,
+   "label": "all"
+  },
+  {
+   "word": "going",
+   "start": 73.553,
+   "end": 73.653,
+   "label": "all"
+  },
+  {
+   "word": "out",
+   "start": 73.653,
+   "end": 73.893,
+   "label": "all"
+  },
+  {
+   "word": "any",
+   "start": 73.893,
+   "end": 74.113,
+   "label": "all"
+  },
+  {
+   "word": "weekend,",
+   "start": 74.113,
+   "end": 74.453,
+   "label": "all"
+  },
+  {
+   "word": "in",
+   "start": 74.453,
+   "end": 74.693,
+   "label": "all"
+  },
+  {
+   "word": "fact.",
+   "start": 74.693,
+   "end": 74.953,
+   "label": "all"
+  },
+  {
+   "word": "If",
+   "start": 75.693,
+   "end": 76.133,
+   "label": "all"
+  },
+  {
+   "word": "you're",
+   "start": 76.133,
+   "end": 76.413,
+   "label": "all"
+  },
+  {
+   "word": "gonna",
+   "start": 76.413,
+   "end": 76.413,
+   "label": "all"
+  },
+  {
+   "word": "go",
+   "start": 76.413,
+   "end": 76.593,
+   "label": "all"
+  },
+  {
+   "word": "out,",
+   "start": 76.593,
+   "end": 76.793,
+   "label": "all"
+  },
+  {
+   "word": "it's",
+   "start": 77.133,
+   "end": 77.313,
+   "label": "all"
+  },
+  {
+   "word": "okay",
+   "start": 77.313,
+   "end": 77.533,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 77.533,
+   "end": 77.773,
+   "label": "all"
+  },
+  {
+   "word": "go",
+   "start": 77.773,
+   "end": 77.833,
+   "label": "all"
+  },
+  {
+   "word": "out",
+   "start": 77.833,
+   "end": 77.913,
+   "label": "all"
+  },
+  {
+   "word": "for",
+   "start": 77.913,
+   "end": 78.053,
+   "label": "all"
+  },
+  {
+   "word": "the",
+   "start": 78.053,
+   "end": 78.213,
+   "label": "all"
+  },
+  {
+   "word": "casual",
+   "start": 78.213,
+   "end": 78.473,
+   "label": "all"
+  },
+  {
+   "word": "lunch,",
+   "start": 78.473,
+   "end": 78.993,
+   "label": "all"
+  },
+  {
+   "word": "breakfast",
+   "start": 79.113,
+   "end": 79.653,
+   "label": "all"
+  },
+  {
+   "word": "on",
+   "start": 79.653,
+   "end": 80.353,
+   "label": "all"
+  },
+  {
+   "word": "a",
+   "start": 80.353,
+   "end": 80.453,
+   "label": "all"
+  },
+  {
+   "word": "weekend",
+   "start": 80.453,
+   "end": 80.853,
+   "label": "all"
+  },
+  {
+   "word": "and",
+   "start": 80.853,
+   "end": 81.313,
+   "label": "all"
+  },
+  {
+   "word": "stuff",
+   "start": 81.313,
+   "end": 81.393,
+   "label": "all"
+  },
+  {
+   "word": "like",
+   "start": 81.393,
+   "end": 81.613,
+   "label": "all"
+  },
+  {
+   "word": "that,",
+   "start": 81.613,
+   "end": 82.273,
+   "label": "all"
+  },
+  {
+   "word": "okay?",
+   "start": 82.273,
+   "end": 82.567,
+   "label": "all"
+  },
+  {
+   "word": "Rule",
+   "start": 83.02,
+   "end": 83.02,
+   "label": "all"
+  },
+  {
+   "word": "number",
+   "start": 83.02,
+   "end": 83.26,
+   "label": "all"
+  },
+  {
+   "word": "three",
+   "start": 83.26,
+   "end": 83.58,
+   "label": "all"
+  },
+  {
+   "word": "is",
+   "start": 83.58,
+   "end": 84.04,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 84.04,
+   "end": 84.3,
+   "label": "all"
+  },
+  {
+   "word": "have",
+   "start": 84.3,
+   "end": 84.52,
+   "label": "all"
+  },
+  {
+   "word": "hobbies",
+   "start": 84.52,
+   "end": 85.02,
+   "label": "all"
+  },
+  {
+   "word": "that",
+   "start": 85.02,
+   "end": 85.48,
+   "label": "all"
+  },
+  {
+   "word": "stimulate",
+   "start": 85.48,
+   "end": 86.0,
+   "label": "all"
+  },
+  {
+   "word": "your",
+   "start": 86.0,
+   "end": 86.34,
+   "label": "all"
+  },
+  {
+   "word": "brain",
+   "start": 86.34,
+   "end": 86.66,
+   "label": "all"
+  },
+  {
+   "word": "because",
+   "start": 86.66,
+   "end": 87.0,
+   "label": "all"
+  },
+  {
+   "word": "your",
+   "start": 87.0,
+   "end": 87.26,
+   "label": "all"
+  },
+  {
+   "word": "brain",
+   "start": 87.26,
+   "end": 87.48,
+   "label": "all"
+  },
+  {
+   "word": "is",
+   "start": 87.48,
+   "end": 87.7,
+   "label": "all"
+  },
+  {
+   "word": "your",
+   "start": 87.7,
+   "end": 87.94,
+   "label": "all"
+  },
+  {
+   "word": "superpower",
+   "start": 87.94,
+   "end": 88.34,
+   "label": "all"
+  },
+  {
+   "word": "and",
+   "start": 88.34,
+   "end": 88.6,
+   "label": "all"
+  },
+  {
+   "word": "it's",
+   "start": 88.6,
+   "end": 88.82,
+   "label": "all"
+  },
+  {
+   "word": "how",
+   "start": 88.82,
+   "end": 88.94,
+   "label": "all"
+  },
+  {
+   "word": "you're",
+   "start": 88.94,
+   "end": 89.2,
+   "label": "all"
+  },
+  {
+   "word": "gonna",
+   "start": 89.2,
+   "end": 89.22,
+   "label": "all"
+  },
+  {
+   "word": "get",
+   "start": 89.22,
+   "end": 89.46,
+   "label": "all"
+  },
+  {
+   "word": "through",
+   "start": 89.46,
+   "end": 89.7,
+   "label": "all"
+  },
+  {
+   "word": "uni.",
+   "start": 89.7,
+   "end": 89.94,
+   "label": "all"
+  },
+  {
+   "word": "So",
+   "start": 89.98,
+   "end": 90.2,
+   "label": "all"
+  },
+  {
+   "word": "you",
+   "start": 90.2,
+   "end": 90.4,
+   "label": "all"
+  },
+  {
+   "word": "gotta",
+   "start": 90.4,
+   "end": 91.02,
+   "label": "all"
+  },
+  {
+   "word": "take",
+   "start": 91.02,
+   "end": 91.54,
+   "label": "all"
+  },
+  {
+   "word": "up",
+   "start": 91.54,
+   "end": 91.68,
+   "label": "all"
+  },
+  {
+   "word": "things",
+   "start": 91.68,
+   "end": 91.84,
+   "label": "all"
+  },
+  {
+   "word": "like",
+   "start": 91.84,
+   "end": 92.1,
+   "label": "all"
+  },
+  {
+   "word": "chess.",
+   "start": 92.1,
+   "end": 92.54,
+   "label": "all"
+  },
+  {
+   "word": "You",
+   "start": 92.82,
+   "end": 92.92,
+   "label": "all"
+  },
+  {
+   "word": "gotta",
+   "start": 92.92,
+   "end": 93.04,
+   "label": "all"
+  },
+  {
+   "word": "take",
+   "start": 93.04,
+   "end": 93.24,
+   "label": "all"
+  },
+  {
+   "word": "up",
+   "start": 93.24,
+   "end": 93.36,
+   "label": "all"
+  },
+  {
+   "word": "things",
+   "start": 93.36,
+   "end": 93.62,
+   "label": "all"
+  },
+  {
+   "word": "like",
+   "start": 93.62,
+   "end": 94.28,
+   "label": "all"
+  },
+  {
+   "word": "computer",
+   "start": 94.28,
+   "end": 94.62,
+   "label": "all"
+  },
+  {
+   "word": "science,",
+   "start": 94.62,
+   "end": 94.94,
+   "label": "all"
+  },
+  {
+   "word": "robotics,",
+   "start": 95.1,
+   "end": 95.52,
+   "label": "all"
+  },
+  {
+   "word": "societies.",
+   "start": 95.74,
+   "end": 96.32,
+   "label": "all"
+  },
+  {
+   "word": "Read",
+   "start": 97.04,
+   "end": 97.24,
+   "label": "all"
+  },
+  {
+   "word": "books",
+   "start": 97.24,
+   "end": 97.54,
+   "label": "all"
+  },
+  {
+   "word": "from",
+   "start": 97.54,
+   "end": 97.74,
+   "label": "all"
+  },
+  {
+   "word": "the",
+   "start": 97.74,
+   "end": 97.9,
+   "label": "all"
+  },
+  {
+   "word": "level",
+   "start": 97.9,
+   "end": 98.04,
+   "label": "all"
+  },
+  {
+   "word": "of",
+   "start": 98.04,
+   "end": 98.24,
+   "label": "all"
+  },
+  {
+   "word": "reading",
+   "start": 98.24,
+   "end": 98.44,
+   "label": "all"
+  },
+  {
+   "word": "and",
+   "start": 98.44,
+   "end": 98.64,
+   "label": "all"
+  },
+  {
+   "word": "train",
+   "start": 98.64,
+   "end": 98.92,
+   "label": "all"
+  },
+  {
+   "word": "your",
+   "start": 98.92,
+   "end": 99.24,
+   "label": "all"
+  },
+  {
+   "word": "brain",
+   "start": 99.24,
+   "end": 99.44,
+   "label": "all"
+  },
+  {
+   "word": "not",
+   "start": 99.44,
+   "end": 99.68,
+   "label": "all"
+  },
+  {
+   "word": "just",
+   "start": 99.68,
+   "end": 99.9,
+   "label": "all"
+  },
+  {
+   "word": "on",
+   "start": 99.9,
+   "end": 100.12,
+   "label": "all"
+  },
+  {
+   "word": "academic",
+   "start": 100.12,
+   "end": 101.14,
+   "label": "all"
+  },
+  {
+   "word": "data",
+   "start": 101.14,
+   "end": 101.4,
+   "label": "all"
+  },
+  {
+   "word": "or",
+   "start": 101.793,
+   "end": 102.033,
+   "label": "all"
+  },
+  {
+   "word": "academic",
+   "start": 102.033,
+   "end": 102.813,
+   "label": "all"
+  },
+  {
+   "word": "info,",
+   "start": 102.813,
+   "end": 103.253,
+   "label": "all"
+  },
+  {
+   "word": "but",
+   "start": 103.273,
+   "end": 103.513,
+   "label": "all"
+  },
+  {
+   "word": "also",
+   "start": 103.513,
+   "end": 104.173,
+   "label": "all"
+  },
+  {
+   "word": "just",
+   "start": 104.173,
+   "end": 104.713,
+   "label": "all"
+  },
+  {
+   "word": "learning",
+   "start": 104.713,
+   "end": 104.973,
+   "label": "all"
+  },
+  {
+   "word": "about",
+   "start": 104.973,
+   "end": 105.293,
+   "label": "all"
+  },
+  {
+   "word": "geopolitics,",
+   "start": 105.293,
+   "end": 106.273,
+   "label": "all"
+  },
+  {
+   "word": "spend",
+   "start": 106.453,
+   "end": 106.573,
+   "label": "all"
+  },
+  {
+   "word": "a",
+   "start": 106.573,
+   "end": 106.713,
+   "label": "all"
+  },
+  {
+   "word": "lot",
+   "start": 106.713,
+   "end": 106.813,
+   "label": "all"
+  },
+  {
+   "word": "of",
+   "start": 106.813,
+   "end": 107.073,
+   "label": "all"
+  },
+  {
+   "word": "time",
+   "start": 107.073,
+   "end": 107.453,
+   "label": "all"
+  },
+  {
+   "word": "learning,",
+   "start": 107.453,
+   "end": 108.053,
+   "label": "all"
+  },
+  {
+   "word": "okay?",
+   "start": 108.353,
+   "end": 108.573,
+   "label": "all"
+  },
+  {
+   "word": "You're",
+   "start": 108.573,
+   "end": 109.033,
+   "label": "all"
+  },
+  {
+   "word": "gonna",
+   "start": 109.033,
+   "end": 109.173,
+   "label": "all"
+  },
+  {
+   "word": "have",
+   "start": 109.173,
+   "end": 109.333,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 109.333,
+   "end": 109.493,
+   "label": "all"
+  },
+  {
+   "word": "master",
+   "start": 109.493,
+   "end": 109.873,
+   "label": "all"
+  },
+  {
+   "word": "the",
+   "start": 109.873,
+   "end": 110.153,
+   "label": "all"
+  },
+  {
+   "word": "art",
+   "start": 110.153,
+   "end": 110.593,
+   "label": "all"
+  },
+  {
+   "word": "of",
+   "start": 110.593,
+   "end": 110.913,
+   "label": "all"
+  },
+  {
+   "word": "learning,",
+   "start": 110.913,
+   "end": 111.373,
+   "label": "all"
+  },
+  {
+   "word": "okay?",
+   "start": 111.807,
+   "end": 111.807,
+   "label": "all"
+  },
+  {
+   "word": "I",
+   "start": 112.207,
+   "end": 112.207,
+   "label": "all"
+  },
+  {
+   "word": "give",
+   "start": 112.207,
+   "end": 112.447,
+   "label": "all"
+  },
+  {
+   "word": "out",
+   "start": 112.447,
+   "end": 112.587,
+   "label": "all"
+  },
+  {
+   "word": "advice",
+   "start": 112.587,
+   "end": 112.827,
+   "label": "all"
+  },
+  {
+   "word": "like",
+   "start": 112.827,
+   "end": 112.987,
+   "label": "all"
+  },
+  {
+   "word": "this",
+   "start": 112.987,
+   "end": 113.187,
+   "label": "all"
+  },
+  {
+   "word": "a",
+   "start": 113.187,
+   "end": 113.307,
+   "label": "all"
+  },
+  {
+   "word": "lot",
+   "start": 113.307,
+   "end": 113.387,
+   "label": "all"
+  },
+  {
+   "word": "of",
+   "start": 113.387,
+   "end": 113.507,
+   "label": "all"
+  },
+  {
+   "word": "time",
+   "start": 113.507,
+   "end": 113.587,
+   "label": "all"
+  },
+  {
+   "word": "on",
+   "start": 113.587,
+   "end": 113.747,
+   "label": "all"
+  },
+  {
+   "word": "my",
+   "start": 113.747,
+   "end": 113.907,
+   "label": "all"
+  },
+  {
+   "word": "YouTube",
+   "start": 113.907,
+   "end": 114.147,
+   "label": "all"
+  },
+  {
+   "word": "channel,",
+   "start": 114.147,
+   "end": 114.467,
+   "label": "all"
+  },
+  {
+   "word": "so",
+   "start": 114.467,
+   "end": 114.647,
+   "label": "all"
+  },
+  {
+   "word": "make",
+   "start": 114.647,
+   "end": 114.807,
+   "label": "all"
+  },
+  {
+   "word": "sure",
+   "start": 114.807,
+   "end": 114.927,
+   "label": "all"
+  },
+  {
+   "word": "you",
+   "start": 114.927,
+   "end": 115.067,
+   "label": "all"
+  },
+  {
+   "word": "go",
+   "start": 115.067,
+   "end": 115.147,
+   "label": "all"
+  },
+  {
+   "word": "check",
+   "start": 115.147,
+   "end": 115.267,
+   "label": "all"
+  },
+  {
+   "word": "it",
+   "start": 115.267,
+   "end": 115.427,
+   "label": "all"
+  },
+  {
+   "word": "out.",
+   "start": 115.427,
+   "end": 115.607,
+   "label": "all"
+  },
+  {
+   "word": "Also,",
+   "start": 115.727,
+   "end": 115.907,
+   "label": "all"
+  },
+  {
+   "word": "the",
+   "start": 116.107,
+   "end": 116.207,
+   "label": "all"
+  },
+  {
+   "word": "longer",
+   "start": 116.207,
+   "end": 116.327,
+   "label": "all"
+  },
+  {
+   "word": "version",
+   "start": 116.327,
+   "end": 116.547,
+   "label": "all"
+  },
+  {
+   "word": "of",
+   "start": 116.547,
+   "end": 116.707,
+   "label": "all"
+  },
+  {
+   "word": "this",
+   "start": 116.707,
+   "end": 116.867,
+   "label": "all"
+  },
+  {
+   "word": "video",
+   "start": 116.867,
+   "end": 117.027,
+   "label": "all"
+  },
+  {
+   "word": "is",
+   "start": 117.027,
+   "end": 117.227,
+   "label": "all"
+  },
+  {
+   "word": "already",
+   "start": 117.227,
+   "end": 117.547,
+   "label": "all"
+  },
+  {
+   "word": "up",
+   "start": 117.547,
+   "end": 117.827,
+   "label": "all"
+  },
+  {
+   "word": "there.",
+   "start": 117.827,
+   "end": 118.127,
+   "label": "all"
+  },
+  {
+   "word": "Yeah,",
+   "start": 118.687,
+   "end": 119.087,
+   "label": "all"
+  },
+  {
+   "word": "so",
+   "start": 119.453,
+   "end": 119.593,
+   "label": "all"
+  },
+  {
+   "word": "go",
+   "start": 119.593,
+   "end": 119.713,
+   "label": "all"
+  },
+  {
+   "word": "check",
+   "start": 119.713,
+   "end": 119.833,
+   "label": "all"
+  },
+  {
+   "word": "it",
+   "start": 119.833,
+   "end": 119.973,
+   "label": "all"
+  },
+  {
+   "word": "out.",
+   "start": 119.973,
+   "end": 120.413,
+   "label": "all"
+  },
+  {
+   "word": "Number",
+   "start": 120.713,
+   "end": 121.013,
+   "label": "all"
+  },
+  {
+   "word": "four,",
+   "start": 121.013,
+   "end": 121.353,
+   "label": "all"
+  },
+  {
+   "word": "number",
+   "start": 121.473,
+   "end": 121.693,
+   "label": "all"
+  },
+  {
+   "word": "three,",
+   "start": 121.693,
+   "end": 122.053,
+   "label": "all"
+  },
+  {
+   "word": "number",
+   "start": 122.073,
+   "end": 122.293,
+   "label": "all"
+  },
+  {
+   "word": "three,",
+   "start": 122.293,
+   "end": 122.533,
+   "label": "all"
+  },
+  {
+   "word": "yes.",
+   "start": 122.593,
+   "end": 122.867,
+   "label": "all"
+  },
+  {
+   "word": "Stay",
+   "start": 123.113,
+   "end": 123.313,
+   "label": "all"
+  },
+  {
+   "word": "away",
+   "start": 123.313,
+   "end": 123.793,
+   "label": "all"
+  },
+  {
+   "word": "from",
+   "start": 123.793,
+   "end": 124.273,
+   "label": "all"
+  },
+  {
+   "word": "comrades,",
+   "start": 124.273,
+   "end": 124.733,
+   "label": "all"
+  },
+  {
+   "word": "okay?",
+   "start": 125.053,
+   "end": 125.253,
+   "label": "all"
+  },
+  {
+   "word": "Yeah,",
+   "start": 125.727,
+   "end": 126.007,
+   "label": "all"
+  },
+  {
+   "word": "stay",
+   "start": 126.307,
+   "end": 126.507,
+   "label": "all"
+  },
+  {
+   "word": "away",
+   "start": 126.507,
+   "end": 126.707,
+   "label": "all"
+  },
+  {
+   "word": "from",
+   "start": 126.707,
+   "end": 126.927,
+   "label": "all"
+  },
+  {
+   "word": "the",
+   "start": 126.927,
+   "end": 127.107,
+   "label": "all"
+  },
+  {
+   "word": "rugby",
+   "start": 127.107,
+   "end": 127.307,
+   "label": "all"
+  },
+  {
+   "word": "guys,",
+   "start": 127.307,
+   "end": 127.607,
+   "label": "all"
+  },
+  {
+   "word": "the",
+   "start": 127.647,
+   "end": 127.807,
+   "label": "all"
+  },
+  {
+   "word": "football",
+   "start": 127.807,
+   "end": 128.047,
+   "label": "all"
+  },
+  {
+   "word": "guys,",
+   "start": 128.047,
+   "end": 128.327,
+   "label": "all"
+  },
+  {
+   "word": "the",
+   "start": 128.947,
+   "end": 129.147,
+   "label": "all"
+  },
+  {
+   "word": "cheerleaders",
+   "start": 129.147,
+   "end": 129.647,
+   "label": "all"
+  },
+  {
+   "word": "if",
+   "start": 129.647,
+   "end": 129.787,
+   "label": "all"
+  },
+  {
+   "word": "you're",
+   "start": 129.787,
+   "end": 130.047,
+   "label": "all"
+  },
+  {
+   "word": "a",
+   "start": 130.047,
+   "end": 130.147,
+   "label": "all"
+  },
+  {
+   "word": "guy.",
+   "start": 130.147,
+   "end": 130.347,
+   "label": "all"
+  },
+  {
+   "word": "Stay",
+   "start": 130.567,
+   "end": 130.787,
+   "label": "all"
+  },
+  {
+   "word": "away",
+   "start": 130.787,
+   "end": 130.927,
+   "label": "all"
+  },
+  {
+   "word": "from",
+   "start": 130.927,
+   "end": 131.127,
+   "label": "all"
+  },
+  {
+   "word": "all",
+   "start": 131.127,
+   "end": 131.267,
+   "label": "all"
+  },
+  {
+   "word": "that",
+   "start": 131.267,
+   "end": 131.427,
+   "label": "all"
+  },
+  {
+   "word": "stuff.",
+   "start": 131.427,
+   "end": 131.647,
+   "label": "all"
+  },
+  {
+   "word": "Stay",
+   "start": 131.807,
+   "end": 131.987,
+   "label": "all"
+  },
+  {
+   "word": "away",
+   "start": 131.987,
+   "end": 132.147,
+   "label": "all"
+  },
+  {
+   "word": "from",
+   "start": 132.147,
+   "end": 132.407,
+   "label": "all"
+  },
+  {
+   "word": "politics,",
+   "start": 132.407,
+   "end": 132.827,
+   "label": "all"
+  },
+  {
+   "word": "university",
+   "start": 133.027,
+   "end": 133.347,
+   "label": "all"
+  },
+  {
+   "word": "politics.",
+   "start": 133.347,
+   "end": 133.847,
+   "label": "all"
+  },
+  {
+   "word": "Stay",
+   "start": 134.387,
+   "end": 134.627,
+   "label": "all"
+  },
+  {
+   "word": "away",
+   "start": 134.627,
+   "end": 134.867,
+   "label": "all"
+  },
+  {
+   "word": "from",
+   "start": 134.867,
+   "end": 135.087,
+   "label": "all"
+  },
+  {
+   "word": "all",
+   "start": 135.087,
+   "end": 135.307,
+   "label": "all"
+  },
+  {
+   "word": "the",
+   "start": 135.307,
+   "end": 135.447,
+   "label": "all"
+  },
+  {
+   "word": "drama",
+   "start": 135.447,
+   "end": 135.747,
+   "label": "all"
+  },
+  {
+   "word": "that",
+   "start": 135.747,
+   "end": 135.987,
+   "label": "all"
+  },
+  {
+   "word": "happens",
+   "start": 135.987,
+   "end": 136.547,
+   "label": "all"
+  },
+  {
+   "word": "in",
+   "start": 136.547,
+   "end": 136.747,
+   "label": "all"
+  },
+  {
+   "word": "university",
+   "start": 136.747,
+   "end": 137.207,
+   "label": "all"
+  },
+  {
+   "word": "every",
+   "start": 137.207,
+   "end": 137.567,
+   "label": "all"
+  },
+  {
+   "word": "day",
+   "start": 137.567,
+   "end": 137.867,
+   "label": "all"
+  },
+  {
+   "word": "because",
+   "start": 138.04,
+   "end": 138.4,
+   "label": "all"
+  },
+  {
+   "word": "in",
+   "start": 138.4,
+   "end": 138.58,
+   "label": "all"
+  },
+  {
+   "word": "university,",
+   "start": 138.58,
+   "end": 138.94,
+   "label": "all"
+  },
+  {
+   "word": "a",
+   "start": 139.02,
+   "end": 139.02,
+   "label": "all"
+  },
+  {
+   "word": "lot",
+   "start": 139.02,
+   "end": 139.18,
+   "label": "all"
+  },
+  {
+   "word": "of",
+   "start": 139.18,
+   "end": 139.36,
+   "label": "all"
+  },
+  {
+   "word": "things",
+   "start": 139.36,
+   "end": 139.52,
+   "label": "all"
+  },
+  {
+   "word": "happen",
+   "start": 139.52,
+   "end": 139.98,
+   "label": "all"
+  },
+  {
+   "word": "except",
+   "start": 139.98,
+   "end": 140.38,
+   "label": "all"
+  },
+  {
+   "word": "your",
+   "start": 140.38,
+   "end": 140.62,
+   "label": "all"
+  },
+  {
+   "word": "academics",
+   "start": 140.62,
+   "end": 141.04,
+   "label": "all"
+  },
+  {
+   "word": "and",
+   "start": 141.04,
+   "end": 141.167,
+   "label": "all"
+  },
+  {
+   "word": "I'm",
+   "start": 141.633,
+   "end": 142.253,
+   "label": "all"
+  },
+  {
+   "word": "being",
+   "start": 142.253,
+   "end": 142.473,
+   "label": "all"
+  },
+  {
+   "word": "for",
+   "start": 142.473,
+   "end": 142.733,
+   "label": "all"
+  },
+  {
+   "word": "real.",
+   "start": 142.733,
+   "end": 143.033,
+   "label": "all"
+  },
+  {
+   "word": "In",
+   "start": 143.7,
+   "end": 143.7,
+   "label": "all"
+  },
+  {
+   "word": "university,",
+   "start": 143.7,
+   "end": 144.1,
+   "label": "all"
+  },
+  {
+   "word": "there's",
+   "start": 144.18,
+   "end": 144.32,
+   "label": "all"
+  },
+  {
+   "word": "a",
+   "start": 144.32,
+   "end": 144.4,
+   "label": "all"
+  },
+  {
+   "word": "new",
+   "start": 144.4,
+   "end": 144.58,
+   "label": "all"
+  },
+  {
+   "word": "story,",
+   "start": 144.58,
+   "end": 144.88,
+   "label": "all"
+  },
+  {
+   "word": "there's",
+   "start": 145.14,
+   "end": 145.16,
+   "label": "all"
+  },
+  {
+   "word": "a",
+   "start": 145.16,
+   "end": 145.28,
+   "label": "all"
+  },
+  {
+   "word": "new,",
+   "start": 145.28,
+   "end": 145.66,
+   "label": "all"
+  },
+  {
+   "word": "there's",
+   "start": 145.72,
+   "end": 146.04,
+   "label": "all"
+  },
+  {
+   "word": "something",
+   "start": 146.04,
+   "end": 146.38,
+   "label": "all"
+  },
+  {
+   "word": "going",
+   "start": 146.38,
+   "end": 146.68,
+   "label": "all"
+  },
+  {
+   "word": "on",
+   "start": 146.68,
+   "end": 147.04,
+   "label": "all"
+  },
+  {
+   "word": "every",
+   "start": 147.04,
+   "end": 147.62,
+   "label": "all"
+  },
+  {
+   "word": "day",
+   "start": 147.62,
+   "end": 147.933,
+   "label": "all"
+  },
+  {
+   "word": "and",
+   "start": 148.093,
+   "end": 148.573,
+   "label": "all"
+  },
+  {
+   "word": "I",
+   "start": 148.573,
+   "end": 148.793,
+   "label": "all"
+  },
+  {
+   "word": "bet",
+   "start": 148.793,
+   "end": 148.973,
+   "label": "all"
+  },
+  {
+   "word": "you",
+   "start": 148.973,
+   "end": 149.173,
+   "label": "all"
+  },
+  {
+   "word": "a",
+   "start": 149.173,
+   "end": 149.253,
+   "label": "all"
+  },
+  {
+   "word": "kitchen",
+   "start": 149.253,
+   "end": 149.473,
+   "label": "all"
+  },
+  {
+   "word": "knot",
+   "start": 149.473,
+   "end": 149.573,
+   "label": "all"
+  },
+  {
+   "word": "it's",
+   "start": 149.573,
+   "end": 149.833,
+   "label": "all"
+  },
+  {
+   "word": "not",
+   "start": 149.833,
+   "end": 149.953,
+   "label": "all"
+  },
+  {
+   "word": "academic.",
+   "start": 149.953,
+   "end": 150.413,
+   "label": "all"
+  },
+  {
+   "word": "So",
+   "start": 150.753,
+   "end": 150.913,
+   "label": "all"
+  },
+  {
+   "word": "those",
+   "start": 150.913,
+   "end": 151.033,
+   "label": "all"
+  },
+  {
+   "word": "are",
+   "start": 151.033,
+   "end": 151.153,
+   "label": "all"
+  },
+  {
+   "word": "things",
+   "start": 151.153,
+   "end": 151.273,
+   "label": "all"
+  },
+  {
+   "word": "you're",
+   "start": 151.273,
+   "end": 151.453,
+   "label": "all"
+  },
+  {
+   "word": "gonna",
+   "start": 151.453,
+   "end": 151.533,
+   "label": "all"
+  },
+  {
+   "word": "have",
+   "start": 151.533,
+   "end": 151.773,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 151.773,
+   "end": 151.973,
+   "label": "all"
+  },
+  {
+   "word": "ignore.",
+   "start": 151.973,
+   "end": 152.193,
+   "label": "all"
+  },
+  {
+   "word": "Go",
+   "start": 152.273,
+   "end": 152.493,
+   "label": "all"
+  },
+  {
+   "word": "to",
+   "start": 152.493,
+   "end": 152.613,
+   "label": "all"
+  },
+  {
+   "word": "your",
+   "start": 152.613,
+   "end": 152.773,
+   "label": "all"
+  },
+  {
+   "word": "classes,",
+   "start": 152.773,
+   "end": 152.973,
+   "label": "all"
+  },
+  {
+   "word": "attend",
+   "start": 153.073,
+   "end": 153.293,
+   "label": "all"
+  },
+  {
+   "word": "your",
+   "start": 153.293,
+   "end": 153.533,
+   "label": "all"
+  },
+  {
+   "word": "lectures,",
+   "start": 153.533,
+   "end": 153.773,
+   "label": "all"
+  },
+  {
+   "word": "do",
+   "start": 153.913,
+   "end": 153.993,
+   "label": "all"
+  },
+  {
+   "word": "your",
+   "start": 153.993,
+   "end": 154.233,
+   "label": "all"
+  },
+  {
+   "word": "tutorials,",
+   "start": 154.233,
+   "end": 154.933,
+   "label": "all"
+  },
+  {
+   "word": "do",
+   "start": 155.507,
+   "end": 155.627,
+   "label": "all"
+  },
+  {
+   "word": "your",
+   "start": 155.627,
+   "end": 155.907,
+   "label": "all"
+  },
+  {
+   "word": "homework,",
+   "start": 155.907,
+   "end": 156.5,
+   "label": "all"
+  },
+  {
+   "word": "okay?",
+   "start": 156.58,
+   "end": 157.02,
+   "label": "all"
+  },
+  {
+   "word": "And",
+   "start": 157.467,
+   "end": 157.767,
+   "label": "all"
+  },
+  {
+   "word": "those",
+   "start": 157.767,
+   "end": 158.007,
+   "label": "all"
+  },
+  {
+   "word": "are",
+   "start": 158.007,
+   "end": 158.227,
+   "label": "all"
+  },
+  {
+   "word": "the",
+   "start": 158.227,
+   "end": 158.647,
+   "label": "all"
+  },
+  {
+   "word": "golden",
+   "start": 158.647,
+   "end": 158.907,
+   "label": "all"
+  },
+  {
+   "word": "rules.",
+   "start": 158.907,
+   "end": 159.187,
+   "label": "all"
+  },
+  {
+   "word": "There's",
+   "start": 159.187,
+   "end": 159.547,
+   "label": "all"
+  },
+  {
+   "word": "still",
+   "start": 159.547,
+   "end": 159.687,
+   "label": "all"
+  },
+  {
+   "word": "obvious",
+   "start": 159.687,
+   "end": 159.987,
+   "label": "all"
+  },
+  {
+   "word": "things",
+   "start": 159.987,
+   "end": 160.347,
+   "label": "all"
+  },
+  {
+   "word": "that",
+   "start": 160.347,
+   "end": 160.647,
+   "label": "all"
+  },
+  {
+   "word": "I",
+   "start": 160.647,
+   "end": 160.827,
+   "label": "all"
+  },
+  {
+   "word": "will",
+   "start": 160.827,
+   "end": 160.967,
+   "label": "all"
+  },
+  {
+   "word": "mention",
+   "start": 160.967,
+   "end": 161.247,
+   "label": "all"
+  },
+  {
+   "word": "in",
+   "start": 161.247,
+   "end": 161.727,
+   "label": "all"
+  },
+  {
+   "word": "part",
+   "start": 161.727,
+   "end": 161.927,
+   "label": "all"
+  },
+  {
+   "word": "two",
+   "start": 161.927,
+   "end": 162.147,
+   "label": "all"
+  },
+  {
+   "word": "of",
+   "start": 162.147,
+   "end": 162.307,
+   "label": "all"
+  },
+  {
+   "word": "this",
+   "start": 162.307,
+   "end": 162.507,
+   "label": "all"
+  },
+  {
+   "word": "video.",
+   "start": 162.507,
+   "end": 162.907,
+   "label": "all"
+  },
+  {
+   "word": "Now,",
+   "start": 163.347,
+   "end": 163.567,
+   "label": "all"
+  },
+  {
+   "word": "make",
+   "start": 163.647,
+   "end": 163.827,
+   "label": "all"
+  },
+  {
+   "word": "sure",
+   "start": 163.827,
+   "end": 163.967,
+   "label": "all"
+  },
+  {
+   "word": "you",
+   "start": 163.967,
+   "end": 164.547,
+   "label": "all"
+  },
+  {
+   "word": "following",
+   "start": 164.547,
+   "end": 164.827,
+   "label": "all"
+  },
+  {
+   "word": "so",
+   "start": 164.827,
+   "end": 165.087,
+   "label": "all"
+  },
+  {
+   "word": "that,",
+   "start": 165.087,
+   "end": 165.387,
+   "label": "all"
+  },
+  {
+   "word": "I",
+   "start": 165.68,
+   "end": 165.86,
+   "label": "all"
+  },
+  {
+   "word": "don't",
+   "start": 165.86,
+   "end": 166.02,
+   "label": "all"
+  },
+  {
+   "word": "know,",
+   "start": 166.02,
+   "end": 166.18,
+   "label": "all"
+  },
+  {
+   "word": "if",
+   "start": 166.34,
+   "end": 166.44,
+   "label": "all"
+  },
+  {
+   "word": "you're",
+   "start": 166.44,
+   "end": 166.58,
+   "label": "all"
+  },
+  {
+   "word": "not",
+   "start": 166.58,
+   "end": 166.68,
+   "label": "all"
+  },
+  {
+   "word": "into",
+   "start": 166.68,
+   "end": 166.8,
+   "label": "all"
+  },
+  {
+   "word": "tips",
+   "start": 166.8,
+   "end": 167.02,
+   "label": "all"
+  },
+  {
+   "word": "like",
+   "start": 167.02,
+   "end": 167.24,
+   "label": "all"
+  },
+  {
+   "word": "this,",
+   "start": 167.24,
+   "end": 167.36,
+   "label": "all"
+  },
+  {
+   "word": "then",
+   "start": 167.42,
+   "end": 167.56,
+   "label": "all"
+  },
+  {
+   "word": "maybe",
+   "start": 167.56,
+   "end": 167.84,
+   "label": "all"
+  },
+  {
+   "word": "don't",
+   "start": 167.84,
+   "end": 168.22,
+   "label": "all"
+  },
+  {
+   "word": "follow.",
+   "start": 168.22,
+   "end": 168.44,
+   "label": "all"
+  },
+  {
+   "word": "If",
+   "start": 168.58,
+   "end": 168.72,
+   "label": "all"
+  },
+  {
+   "word": "you're",
+   "start": 168.72,
+   "end": 168.9,
+   "label": "all"
+  },
+  {
+   "word": "into",
+   "start": 168.9,
+   "end": 168.92,
+   "label": "all"
+  },
+  {
+   "word": "dancing,",
+   "start": 168.92,
+   "end": 169.22,
+   "label": "all"
+  },
+  {
+   "word": "then",
+   "start": 169.36,
+   "end": 169.46,
+   "label": "all"
+  },
+  {
+   "word": "go",
+   "start": 169.46,
+   "end": 169.58,
+   "label": "all"
+  },
+  {
+   "word": "follow",
+   "start": 169.58,
+   "end": 169.72,
+   "label": "all"
+  },
+  {
+   "word": "Dancing",
+   "start": 169.72,
+   "end": 170.0,
+   "label": "all"
+  },
+  {
+   "word": "Channel.",
+   "start": 170.0,
+   "end": 170.22,
+   "label": "all"
+  },
+  {
+   "word": "Okay,",
+   "start": 170.4,
+   "end": 170.52,
+   "label": "all"
+  },
+  {
+   "word": "bye",
+   "start": 170.62,
+   "end": 170.72,
+   "label": "all"
+  },
+  {
+   "word": "bye",
+   "start": 170.72,
+   "end": 170.86,
+   "label": "all"
+  },
+  {
+   "word": "shop.",
+   "start": 170.86,
+   "end": 171.04,
+   "label": "all"
+  },
+  {
+   "word": "Dear",
+   "start": 171.56,
+   "end": 171.66,
+   "label": "all"
+  },
+  {
+   "word": "Lord,",
+   "start": 171.66,
+   "end": 171.8,
+   "label": "all"
+  },
+  {
+   "word": "when",
+   "start": 171.88,
+   "end": 171.98,
+   "label": "all"
+  },
+  {
+   "word": "do",
+   "start": 171.98,
+   "end": 172.1,
+   "label": "all"
+  },
+  {
+   "word": "I",
+   "start": 172.1,
+   "end": 172.2,
+   "label": "all"
+  },
+  {
+   "word": "take",
+   "start": 172.2,
+   "end": 172.34,
+   "label": "all"
+  },
+  {
+   "word": "off",
+   "start": 172.34,
+   "end": 172.48,
+   "label": "all"
+  },
+  {
+   "word": "this",
+   "start": 172.48,
+   "end": 172.72,
+   "label": "all"
+  },
+  {
+   "word": "jersey?",
+   "start": 172.72,
+   "end": 172.92,
+   "label": "all"
+  },
+  {
+   "word": "I",
+   "start": 173.04,
+   "end": 173.3,
+   "label": "all"
+  },
+  {
+   "word": "don't",
+   "start": 173.3,
+   "end": 174.0,
+   "label": "all"
+  },
+  {
+   "word": "like",
+   "start": 174.0,
+   "end": 174.28,
+   "label": "all"
+  },
+  {
+   "word": "this",
+   "start": 174.28,
+   "end": 174.6,
+   "label": "all"
+  },
+  {
+   "word": "team.",
+   "start": 174.6,
+   "end": 174.8,
+   "label": "all"
+  }
+ ]
+}

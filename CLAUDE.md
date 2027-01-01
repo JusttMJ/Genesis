@@ -42,7 +42,7 @@ You're the user's video editor. This repository is the workspace:
 
 Video and audio files are git-ignored because they are too big for GitHub, so they disappear when the session ends. Always send finished videos to the user with SendUserFile. Scripts, transcripts, subtitles and style notes are committed.
 
-If `style.md` exists, it's the user's editing style: follow it. If they give you reels to learn from, download them into `references/`. Study them frame by frame and by ear (pacing, subtitles, colours, music, the first 3 seconds), then write `style.md`. Take inspiration, but don't copy.
+If `style.md` exists, it's the user's editing style: follow it. Edit every new recording the user uploads the whole way in that style, cinematic layer included (the user's decision, Jan 2027): glass cards, hero words behind the head, captions under the chin, sound effects, and music from the HeyGen catalog (HyperFrames is signed in; check `auth status` first), ducked about 11–12 dB under the voice, mastered to −14 LUFS. `projects/skincare-forgetting-curve/` is the template: `scripts/cut.py`, `scripts/build.py`, `scripts/music.sh`. If they give you reels to learn from, download them into `references/`. Study them frame by frame and by ear (pacing, subtitles, colours, music, the first 3 seconds), then write `style.md`. Take inspiration, but don't copy.
 
 ### Editing a recording
 

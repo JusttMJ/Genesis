@@ -41,8 +41,8 @@
     const POP = (sel, at, r = 0) => tl.fromTo(sel, { opacity: 0, scale: 0.4, rotation: r - 8 }, { opacity: 1, scale: 1, rotation: r, duration: 0.32, ease: "back.out(2.4)" }, at);
     const OUT = (sel, at) => tl.to(sel, { opacity: 0, y: -18, duration: 0.22, ease: "power2.in" }, at);
 
-    tl.fromTo("#h3-s", {opacity:0,y:20}, {opacity:1,y:0,duration:.22,ease:"power3.out"}, 0.358);
-    tl.fromTo("#h3-b", {opacity:0,scale:1.35}, {opacity:1,scale:1,duration:.2,ease:"expo.out"}, 0.737);
+    tl.fromTo("#h3-s", {opacity:0,y:20}, {opacity:1,y:0,duration:.22,ease:"power3.out"}, 0.367);
+    tl.fromTo("#h3-b", {opacity:0,scale:1.35}, {opacity:1,scale:1,duration:.2,ease:"expo.out"}, 0.747);
     tl.to(["#h3-s","#h3-b"], {opacity:0,duration:.12}, 1.69);
     window.__timelines["hero3"] = tl;
   </script>
