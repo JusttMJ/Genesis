@@ -100,7 +100,7 @@ Measured from the reference: integrated **−13.9 LUFS**, loudness range **5.9 L
 
 Our chain for every video:
 1. Voice: high-pass at 80 Hz, noise reduction, de-reverb where the room echoes (bathrooms), a small cut around 300–400 Hz for boxiness, a presence lift around 3–5 kHz, a de-esser, then compression (about 3:1) and a limiter.
-2. Music: duck it about 10–12 dB under speech with a side-chain, and let it swell in gaps and montages.
+2. Music: **the user's own videos keep music about 20 dB under the voice while they talk** (the user's note, Jan 2027: at 11–12 dB it buried the message), with a side-chain, a dip around 1–3 kHz, and a small swell in gaps. One track per video, chosen for that video. Sound effects: few and quiet, punctuation only.
 3. Sound effects: 3–6 dB over the bed, the transient one frame after the picture.
 4. Master: −14 LUFS integrated, true peak −1 dBTP, loudness range under 7 LU.
 

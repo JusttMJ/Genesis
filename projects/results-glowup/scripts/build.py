@@ -116,6 +116,9 @@ LEN = {"whoosh": 0.57, "swoosh": 0.95, "pop": 0.72, "impact-bass-1": 2.12, "impa
        "glitch": 0.86, "scratch": 1.19, "click-soft": 0.37, "sparkle": 1.8, "riser": 10.03, "whoosh-cinematic": 5.54, "crowd": 9.76}
 def sfx(f, at, vol, rate=1.0, mstart=0.0, dur=None):
     """Place sound `f` so its hit lands on picture time `at` (one frame late, like a real hit)."""
+    # lighter sound design (the user's note: the voice must always win)
+    if f in ("swoosh", "sparkle", "crowd", "riser", "whoosh", "whoosh-cinematic"): return
+    vol = round(vol * {"pop": 0.35, "boom": 0.25, "impact-bass-1": 0.25, "impact-bass-2": 0.25}.get(f, 0.5), 3)
     start = round(at + 0.033 - (ONSET[f] - mstart) / rate, 3)
     if start < 0: mstart += -start * rate; start = 0.0
     SFX.append((f, start, vol, rate, round(mstart, 3), dur if dur else round((LEN[f] - mstart) / rate, 3)))
