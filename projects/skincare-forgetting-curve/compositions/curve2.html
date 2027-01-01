@@ -1,0 +1,75 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;font-family:Inter,sans-serif;color:#fff;}
+.card{position:absolute;left:84px;width:912px;top:300px;border-radius:36px;padding:30px 36px 32px;
+  background:rgba(14,16,24,.78);backdrop-filter:blur(26px) saturate(1.35);-webkit-backdrop-filter:blur(26px) saturate(1.35);
+  border:1.5px solid rgba(255,255,255,.22);box-shadow:0 26px 60px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.28);}
+.eyebrow{display:flex;align-items:center;gap:14px;font:600 28px 'JetBrains Mono',monospace;letter-spacing:.15em;text-transform:uppercase;color:#9CCBFF;}
+.eyebrow i{width:11px;height:11px;border-radius:50%;background:#4DA3FF;display:inline-block;box-shadow:0 0 12px #4DA3FF;}
+.row{display:flex;align-items:center;gap:22px;margin-top:20px;}
+.chip{width:88px;height:88px;border-radius:24px;flex:none;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 20px rgba(0,0,0,.25);}
+.chip svg{width:50px;height:50px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;}
+.head{font:800 62px/1.06 Inter,sans-serif;letter-spacing:-.025em;}
+.sub{font:500 30px/1.2 Inter,sans-serif;color:rgba(255,255,255,.68);margin-top:6px;}
+.serif{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;color:#4DA3FF;letter-spacing:-.01em;}
+.red{color:#FF6B70;}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:999px;font:700 30px Inter,sans-serif;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);}
+.pill.bad{background:rgba(229,72,77,.9);border-color:rgba(255,255,255,.25);}
+.pill.good{background:rgba(52,199,89,.92);}
+.pill.blue{background:rgba(77,163,255,.95);}
+.stamp{position:absolute;padding:14px 28px;border-radius:14px;font:900 50px Inter,sans-serif;letter-spacing:.02em;text-transform:uppercase;
+  background:#E5484D;color:#fff;box-shadow:0 14px 34px rgba(0,0,0,.35);border:3px solid rgba(255,255,255,.9);}
+.stamp.navy{background:#1F3A8A;}
+.check{display:flex;align-items:center;gap:18px;font:700 40px Inter,sans-serif;margin-top:16px;}
+.badge{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;font:900 30px Inter,sans-serif;}
+.badge.g{background:#34C759;} .badge.r{background:#E5484D;}
+
+.cv{position:absolute;left:84px;width:912px;top:296px;height:400px;}
+.stat{position:absolute;right:36px;top:22px;text-align:right;}
+.stat b{display:block;font:900 92px/1 Inter,sans-serif;color:#4DA3FF;letter-spacing:-.04em;}
+.stat em{font:600 28px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.7);font-style:normal;}
+.axis{stroke:rgba(255,255,255,.35);stroke-width:2;fill:none;}
+.cp{stroke:#4DA3FF;stroke-width:7;fill:none;stroke-linecap:round;filter:drop-shadow(0 0 10px rgba(77,163,255,.7));}
+.pt{fill:#fff;stroke:#4DA3FF;stroke-width:5;}
+.tk{font:600 32px 'JetBrains Mono',monospace;fill:rgba(255,255,255,.75);letter-spacing:.06em;}
+.pv{font:800 36px Inter,sans-serif;fill:#fff;}
+.who{position:absolute;left:36px;top:84px;}
+</style>
+  <div id="root" data-composition-id="curve2" data-width="1080" data-height="1920" data-layout-allow-overlap>
+
+    <div id="c2" class="card cv">
+      <div class="eyebrow"><i></i>The forgetting curve</div>
+      <div id="c2-stat" class="stat"><b id="c2-n">50%</b><em id="c2-lab">after 1 hour</em></div>
+      <svg viewBox="-20 -20 800 300" style="position:absolute;left:46px;top:116px;width:820px;height:270px;overflow:visible">
+        <path class="axis" d="M0,0 V220 H760"/>
+        <path id="c2-p1" class="cp" d="M0,-0.0 C60,44.0 120,105.6 190,110.0" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"/>
+        <path id="c2-p2" class="cp" d="M190,110.0 C290,123.2 380,151.8 470,154.0" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <path id="c2-p3" class="cp" d="M470,154.0 C570,160.6 660,173.8 740,176.0" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <circle id="c2-c0" class="pt" cx="0" cy="-0.0" r="11"/><text class="tk" x="0" y="262" text-anchor="start">now</text><circle id="c2-c1" class="pt" cx="190" cy="110.0" r="11"/><text class="tk" x="190" y="262" text-anchor="middle">1 HR</text><text id="c2-v1" class="pv" x="204" y="90.0">50%</text><circle id="c2-c2" class="pt" cx="470" cy="154.0" r="11"/><text class="tk" x="470" y="262" text-anchor="middle">1 DAY</text><text id="c2-v2" class="pv" x="484" y="134.0">30%</text><circle id="c2-c3" class="pt" cx="740" cy="176.0" r="11"/><text class="tk" x="740" y="262" text-anchor="middle">1 WEEK</text><text id="c2-v3" class="pv" x="754" y="156.0">20%</text></svg>
+    </div>
+    <div id="tel" class="card" style="opacity:0">
+      <div class="eyebrow"><i></i>Same thing, every time</div>
+      <div class="row"><div class="chip" style="background:#34C759"><svg viewBox="0 0 50 50"><path d="M14 7h8l3 9-5 3a24 24 0 0 0 11 11l3-5 9 3v8a4 4 0 0 1-4 4C21 40 10 29 10 11a4 4 0 0 1 4-4z"/></svg></div><div class="head">That&rsquo;s why<br><span class="serif">broken telephone</span> exists.</div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const IN = (sel, at, y = 26) => tl.fromTo(sel, { opacity: 0, y, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.28, ease: "power3.out" }, at);
+    const POP = (sel, at, r = 0) => tl.fromTo(sel, { opacity: 0, scale: 0.4, rotation: r - 8 }, { opacity: 1, scale: 1, rotation: r, duration: 0.32, ease: "back.out(2.4)" }, at);
+    const OUT = (sel, at) => tl.to(sel, { opacity: 0, y: -18, duration: 0.22, ease: "power2.in" }, at);
+
+    IN("#c2", 0);
+    tl.to("#c2-p2", {strokeDashoffset:0,duration:.55,ease:"power2.out"}, 0.778);
+    POP("#c2-c2", 2.828); POP("#c2-v2", 2.878);
+    tl.set("#c2-n", {textContent:"30%"}, 2.878); tl.set("#c2-lab", {textContent:"after 1 day"}, 2.878);
+    tl.fromTo("#c2-n", {scale:1.3}, {scale:1,duration:.3,ease:"back.out(2)"}, 2.878);
+    tl.to("#c2-p3", {strokeDashoffset:0,duration:.6,ease:"power2.out"}, 5.418);
+    POP("#c2-c3", 6.848); POP("#c2-v3", 6.898);
+    tl.set("#c2-n", {textContent:"20%"}, 6.898); tl.set("#c2-lab", {textContent:"after 1 week"}, 6.898);
+    tl.fromTo("#c2-n", {scale:1.3}, {scale:1,duration:.3,ease:"back.out(2)"}, 6.898);
+    tl.to("#c2", {opacity:0,y:-18,duration:.22,ease:"power2.in"}, 8.417);
+    IN("#tel", 8.597);
+    OUT("#tel", 10.44);
+    window.__timelines["curve2"] = tl;
+  </script>
+</template>

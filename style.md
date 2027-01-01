@@ -37,6 +37,7 @@ Use the current style (the newest videos):
 
 - Bold white sans-serif with a dark outline or shadow, centred, in the lower-middle of the frame (below the face, around 65–70% down). 2–4 words at a time.
 - Word-by-word highlight: the key words in a series accent colour. Blue (#4DA3FF-ish) is current; yellow/amber (#FFC83D-ish) was used for the Jobmas car videos. Pick one per video.
+- **Never on the face** (the user's note, Jan 2027): place captions just under the chin, one fixed line per shot, worked out from a face track of the footage (about 1250–1500 px down on 1080×1920). Only a full-frame close-up may put them over the jaw.
 - Keep the speaker's own phrasing, slang and repetition ("Ulele", "you're playing, you're playing").
 
 The older look (Jobmas Day 1–2, for reference only) was a small serif caption, sentence case, black text in a white box.
